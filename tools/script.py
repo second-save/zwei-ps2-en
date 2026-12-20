@@ -27,7 +27,7 @@ MAX_LINES = 6       # body lines (the window allows 7 with the speaker line)
 MAX_BYTES = 250     # message buffer is 256 bytes, head included
 # symbols kept as Shift-JIS double-byte characters (full width). The game's font draws ㈱ as a heart, ㍾ and ￥ as the
 # penne sign; ＃＃＃＃ and ○○○○ are replaced by the heroes' names, ＠＠＠＠ by the pet's
-SJIS_OK = '♪★☆→←↑↓○●×△□…㈱㍾￥■＃＠'
+SJIS_OK = '　♪★☆→←↑↓○●×△□…㈱㍾￥■＃＠'
 HEAD = re.compile(r'L?w?[nT]w?Rw?Lw?')
 
 

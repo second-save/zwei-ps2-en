@@ -119,6 +119,40 @@
 .org 0x525B28
     addiu   a1, zero, 148
 
+; Lists of elements and ailments (gear panel, Bestiary, Item Catalog, 0x540xxx): one kanji each became words
+.macro @elem,@@site
+    .org @@site
+        jal     elem_cat            ; was jal 0x126738 (strcat)
+.endmacro
+    @elem 0x177538
+    @elem 0x1775B0
+    @elem 0x177670
+    @elem 0x177730
+    @elem 0x1777F0
+    @elem 0x177848
+    @elem 0x1778A0
+    @elem 0x525910
+    @elem 0x525968
+    @elem 0x5259C0
+    @elem 0x525A48
+    @elem 0x525AA0
+    @elem 0x525AF8
+    @elem 0x527288
+    @elem 0x5272E0
+    @elem 0x527338
+    @elem 0x5273E0
+    @elem 0x527438
+    @elem 0x527490
+    @elem 0x527538
+    @elem 0x527590
+    @elem 0x5275E8
+    @elem 0x540C08
+    @elem 0x540CF8
+    @elem 0x540DE8
+    @elem 0x540ED8
+    @elem 0x540F38
+    @elem 0x540F98
+
 ; --- Proportional English font (VWF) ------------------------------------------------------------
 ; A single-byte character used to take half the font width. It now takes its own width from vwf_widths
 ; (tools/vwf.py: 256 bytes for the 20-px font, then 256 for the 18-px font).
@@ -221,6 +255,72 @@ vwf_glyph_b:
     vwf_width
     j       0x44CBD0
     sw      v1, 0xb0(sp)
+
+; strcat(a0, a1) for element / ailment names: adds a space after the name, then shortens a complete set of six
+; to one word (elem_sets, written by tools/build.py: two records of length, 44 bytes names, 16 bytes short word).
+; The nops keep the loops longer than the EE's short-loop bug.
+elem_cat:
+    move    t0, a0
+@@end:
+    lbu     t1, (t0)
+    nop
+    nop
+    nop
+    nop
+    bnez    t1, @@end
+    addiu   t0, t0, 1
+    addiu   t0, t0, -1
+@@copy:
+    lbu     t1, (a1)
+    addiu   a1, a1, 1
+    sb      t1, (t0)
+    nop
+    nop
+    bnez    t1, @@copy
+    addiu   t0, t0, 1
+    addiu   t1, zero, 0xA0
+    sb      t1, -1(t0)
+    sb      zero, (t0)              ; t0 = end of the list
+    lui     t2, elem_sets >> 16
+    ori     t2, t2, elem_sets & 0xFFFF
+    addiu   t3, zero, 2
+@@set:
+    lw      t4, (t2)
+    subu    t5, t0, t4              ; the set would start here
+    sltu    t1, t5, a0
+    bnez    t1, @@next
+    move    t6, t5
+    addiu   t7, t2, 4
+@@compare:
+    lbu     t1, (t6)
+    lbu     t8, (t7)
+    addiu   t6, t6, 1
+    addiu   t7, t7, 1
+    bne     t1, t8, @@next
+    nop
+    bnez    t1, @@compare
+    nop
+    addiu   t7, t2, 48
+@@short:
+    lbu     t1, (t7)
+    addiu   t7, t7, 1
+    sb      t1, (t5)
+    nop
+    nop
+    bnez    t1, @@short
+    addiu   t5, t5, 1
+    jr      ra
+    nop
+@@next:
+    addiu   t3, t3, -1
+    bnez    t3, @@set
+    addiu   t2, t2, 64
+    jr      ra
+    nop
+
+    .align 4
+elem_sets:
+    .incbin "build/elem_sets.bin"
 
 vwf_widths:
     .incbin "build/vwf_widths.bin"

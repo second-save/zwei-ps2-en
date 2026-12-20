@@ -3,6 +3,7 @@ in its current English, so script fixes can be looked at without a rebuild. Talk
 usage: warp.py FILE CHUNK        e.g. `warp.py myhome 8` = the developers' debug menu
        warp.py raw 'i005_i006'   raw script commands (_ = space); iNNN gives item NNN
        warp.py call 29FAD0       opens the storage; `call 29FAC0=60,61,250` a shop with those items
+       warp.py map 120           goes to map 120 (numbers: docs/re/README.md)
 Every script passes 0x2A23D0, which copies its text to a work buffer: a small stub swaps the source once."""
 import functools, json, os, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -10,6 +11,7 @@ import lzs, script
 from pine import Pine
 
 HOOK, STRCPY = 0x2A2420, 0x126B40
+MAP_ID = 0x5E1690                                                   # -0x7760(gp)
 SLOT, STUB, TEXT, END = 0x5AC2F0, 0x5AC300, 0x5AC400, 0x5AF200      # unused strings of the original: works on both discs
 CODE = (0x3C08005B, 0x8D09C2F0, 0x11200003, 0, 0x01202825, 0xAD00C2F0, 0x08000000 | STRCPY >> 2, 0)
 
@@ -34,7 +36,10 @@ def call(p, func, arg=0):
 
 
 def warp(p, name, chunk):
-    if name == 'call':                                              # 29FAD0 = storage; 29FAC0=id,id.. = shop selling those items
+    if name == 'map':                                               # the developers' "next map" event 0xC3B4
+        p.write(MAP_ID, struct.pack('<H', int(chunk) - 1))
+        return call(p, 0x13FAE0, 0xC3B4)
+    if name == 'call':                                             # 29FAD0 = storage; 29FAC0=id,id.. = shop selling those items
         func, _, ids = chunk.partition('=')
         return call(p, int(func, 16), struct.pack('<512I', *[int(i) | 0xF0000 for i in ids.split(',')] + [0] * (512 - len(ids.split(',')))) if ids else 0)
     raw = chunk.replace('_', ' ').encode() if name == 'raw' else chunks(name)[int(chunk)][1].rstrip(b'\0')

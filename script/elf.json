@@ -38,42 +38,42 @@
   "id": "elf/562CC8",
   "jp": "地",
   "w": 140,
-  "en": "Earth ",
+  "en": "Earth",
   "max": 7
  },
  {
   "id": "elf/562CD0",
   "jp": "水",
   "w": 140,
-  "en": "Water ",
+  "en": "Water",
   "max": 7
  },
  {
   "id": "elf/562CD8",
   "jp": "火",
   "w": 140,
-  "en": "Fire ",
+  "en": "Fire",
   "max": 7
  },
  {
   "id": "elf/562CE0",
   "jp": "風",
   "w": 140,
-  "en": "Wind ",
+  "en": "Wind",
   "max": 7
  },
  {
   "id": "elf/562CE8",
   "jp": "闇",
   "w": 140,
-  "en": "Dark ",
+  "en": "Dark",
   "max": 7
  },
  {
   "id": "elf/562CF0",
   "jp": "光",
   "w": 140,
-  "en": "Light ",
+  "en": "Light",
   "max": 7
  },
  {
@@ -852,28 +852,28 @@
   "id": "elf/590250",
   "jp": "{L01}----プラチナ",
   "w": 140,
-  "en": "{L01}----Platinum",
+  "en": "{L01}　　Platinum",
   "max": 15
  },
  {
   "id": "elf/590260",
   "jp": "{L01}----ゴールド",
   "w": 140,
-  "en": "{L01}----Gold",
+  "en": "{L01}　　Gold",
   "max": 15
  },
  {
   "id": "elf/590270",
   "jp": "{L01}----シルバー",
   "w": 140,
-  "en": "{L01}----Silver",
+  "en": "{L01}　　Silver",
   "max": 15
  },
  {
   "id": "elf/590280",
   "jp": "{L01}----ブロンズ",
   "w": 140,
-  "en": "{L01}----Bronze",
+  "en": "{L01}　　Bronze",
   "max": 15
  },
  {
@@ -1180,7 +1180,7 @@
   "id": "elf/5920DB",
   "jp": "{L01}吸収",
   "w": 220,
-  "en": "{L01}Absorb"
+  "en": "{L01}Drain"
  },
  {
   "id": "elf/5920E3",
@@ -2726,13 +2726,13 @@
   "id": "elf/598E65",
   "jp": "{L01}いくら預ける？",
   "w": 280,
-  "en": "{L01}How much to deposit?"
+  "en": "{L01}Deposit how much?"
  },
  {
   "id": "elf/598E77",
   "jp": "{L01}いくら引き出す？",
   "w": 280,
-  "en": "{L01}How much to withdraw?"
+  "en": "{L01}Withdraw how much?"
  },
  {
   "id": "elf/59913C",
@@ -35841,25 +35841,25 @@
   "id": "elf/5D67E4",
   "jp": "{L01}消費アイテム：%3d個×-30秒-＝-+%4d秒",
   "w": 480,
-  "en": "{L01}Items used:        %3d x   30 s = +%4d s"
+  "en": "{L01}Items used:         %3d x   30 s  = +%4d s"
  },
  {
   "id": "elf/5D680C",
   "jp": "{L01}ため撃ち----：%3d回×120秒-＝-+%4d秒",
   "w": 480,
-  "en": "{L01}Charged shots: %3d x 120 s = +%4d s"
+  "en": "{L01}Charged shots:  %3d x 120 s = +%4d s"
  },
  {
   "id": "elf/5D6834",
   "jp": "{L01}被ダメージ--：%3d----------",
   "w": 480,
-  "en": "{L01}Damage taken:   %3d"
+  "en": "{L01}Damage taken:    %3d"
  },
  {
   "id": "elf/5D6853",
   "jp": "{L01}---------------------------＝-_%4d秒",
   "w": 480,
-  "en": "{L01}                                                  = -%4d s"
+  "en": "{L01}                                                     = -%4d s"
  },
  {
   "id": "elf/5D688E",

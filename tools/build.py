@@ -90,6 +90,13 @@ def build_elf():
     print(f'ELF strings: {len(strings)} changed, {used} of {SEG_SIZE - SEG_CODE} segment bytes used')
     open('build/SLPM_656.63', 'wb').write(elf)
     open('build/vwf_widths.bin', 'wb').write(vwf.table())
+    en = {e['id']: e['en'] for e in entries}                                 # element table 0x562CC0, 8 bytes per name
+    sets = [([1, 2, 3, 4, 5, 6], 'Elements '), ([8, 9, 10, 11, 12, 13], 'Ailments ')]
+    with open('build/elem_sets.bin', 'wb') as f:                              # read by elem_cat in asm/main.asm
+        for ids, short in sets:
+            full = elfstr.plain_encode(''.join(en[f'elf/{0x562CC0 + i * 8:06X}'] + ' ' for i in ids))
+            assert len(full) < 44, full
+            f.write(struct.pack('<I44s16s', len(full), full, elfstr.plain_encode(short)))
     r = subprocess.run(['tools/armips/build/armips', 'asm/main.asm', '-sym', 'build/main.sym',
                         '-equ', 'SEG_ADDR', str(SEG_ADDR), '-equ', 'SEG_SIZE', str(SEG_SIZE), '-equ', 'SEG_FILE', str(SEG_FILE),
                         '-equ', 'SEG_CODE', str(SEG_CODE)],
