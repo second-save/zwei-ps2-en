@@ -49,14 +49,39 @@
 .org 0x55E6D4                       ; sbrk's heap pointer, initialised to the end of bss
     .word   SEG_ADDR + SEG_SIZE
 
+; --- Name entry (0x50DD10): one byte per letter ---------------------------------------------------
+; The character tables at 0x57DC40 / 0x57DEC0 (2 bytes per cell) are rewritten by tools/build.py with
+; letter | 0x80 in the first byte. Cursor = -0x74f0(gp), name = 0x66EF00.
+.org 0x50E128                       ; page 0 insert: second byte store and second cursor step
+    nop
+.org 0x50E134
+    nop
+.org 0x50E478                       ; page 1 insert
+    nop
+.org 0x50E484
+    nop
+.org 0x50E550                       ; backspace: drop the last byte
+    lb      v1, -0x74f0(gp)
+    blez    v1, 0x50E5C8
+    addiu   v1, v1, -1
+    sb      v1, -0x74f0(gp)
+    lui     a2, 0x67
+    addu    a2, a2, v1
+    b       0x50E5C8
+    sb      zero, -0x1100(a2)
+
 ; --- Window set-text (0x14B530): the line counter stepped 2 bytes per character -----------------
 .org 0x14B6D0
     j       linecount_step
     addiu   s3, s3, 1
 
 ; --- Proportional English font (VWF) ------------------------------------------------------------
-; A single-byte character used to take half the font width. Bytes >= 0xA0 in the 20-px font now take
-; their own width from vwf_widths (tools/vwf.py); everything else keeps the half width.
+; A single-byte character used to take half the font width. It now takes its own width from vwf_widths
+; (tools/vwf.py: 256 bytes for the 20-px font, then 256 for the 18-px font).
+
+; Glyph lookup 0x44CBD0, 18-px font: cell = (c & 0x7F) - 0x20, so English letters use the ASCII cells
+.org 0x44CBF8
+    andi    v1, a1, 0x7f            ; was andi v1, a1, 0xff
 
 ; String draw 0x44E660 (float advance f21, f20 = single-byte advance, 0xb0(sp) = source width)
 .org 0x44EAB8
@@ -87,7 +112,7 @@
 ; === New segment ================================================================================
 .headersize SEG_ADDR - SEG_FILE
 .org SEG_ADDR
-.area SEG_SIZE
+.area SEG_CODE
     .fill 0x10                      ; crt0's bss clear loop zeroes one 16-byte block past the end of bss
 
 ; v1 = current message byte (signed), s5 = index. Step 1 for bytes >= 0xA0, else 2.
@@ -110,34 +135,28 @@ vwf_adv:
     sll     at, at, 4               ; * 0xD0
     addu    a1, a1, at
     lw      a1, -0x6830+0xc0(a1)    ; font width (18 or 20)
-    sltiu   at, a0, 0xa0
-    bnez    at, @@half
-    addiu   at, zero, 20
-    bne     a1, at, @@half
+    xori    a1, a1, 20
+    sltu    a1, zero, a1
+    sll     a1, a1, 8               ; second table for the 18-px font
+    addu    a0, a0, a1
     lui     at, vwf_widths >> 16
     ori     at, at, vwf_widths & 0xFFFF
     addu    at, at, a0
     jr      ra
     lbu     v1, (at)
-@@half:
-    jr      ra
-    sra     v1, a1, 1
 
 ; a0 = font object, a1 = character -> v1 = advance. Uses only v1, a2 (0x44CBD0 clobbers both anyway).
 .macro vwf_width
     lw      v1, 0xc0(a0)
-    sltiu   a2, a1, 0xa0
-    bnez    a2, @@half
-    addiu   a2, zero, 20
-    bne     v1, a2, @@half
+    xori    v1, v1, 20
+    sltu    v1, zero, v1
+    sll     v1, v1, 8               ; second table for the 18-px font
+    andi    a2, a1, 0xff
+    addu    v1, v1, a2
     lui     a2, vwf_widths >> 16
     ori     a2, a2, vwf_widths & 0xFFFF
-    addu    a2, a2, a1
-    b       @@done
+    addu    a2, a2, v1
     lbu     v1, (a2)
-@@half:
-    sra     v1, v1, 1
-@@done:
 .endmacro
 
 ; Sets the source width and f20 (advance), then does the glyph lookup.

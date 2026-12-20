@@ -13,7 +13,7 @@ import hashlib, json, glob, os, struct, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, 'tools')
-import lzs, pak, vcd, script, vwf
+import lzs, pak, vcd, script, vwf, elfstr
 
 ROM, OUT = 'rom/zwei.iso', 'build/zwei_en.iso'
 ELF_NAME = b'SLPM_656.63;1'
@@ -22,6 +22,10 @@ SECTOR = 2048
 
 # New ELF segment: placed where the heap used to start (end of bss); crt0's SetupHeap is moved up in asm/main.asm.
 SEG_ADDR, SEG_SIZE, SEG_FILE = 0x1B78480, 0x40000, 0x4E1800
+SYMBOLS = '.\'-!0123456789?&,:;()/*+"#$%=<>@~ '
+NAME_PAGES = ((0x57DC40, 'abcdefghijklmnopqrstuvwxyz' + SYMBOLS),     # (code table, cells): was hiragana, katakana
+              (0x57DEC0, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ' + SYMBOLS))
+SEG_CODE = 0x4000                          # first part of the segment: code from asm/main.asm; strings follow
 
 # `slti x, c, 0xE0` in every inline "is this a Shift-JIS lead byte" test: 0xE0 -> 0x100, so that 0xA0-0xFF
 # are all single-byte characters. (0x44CD18, the SJIS->JIS converter, keeps its own test.)
@@ -44,6 +48,15 @@ def check_rom():
 def off(addr): return addr - 0x100000 + 0x80
 
 
+def marker(entries):
+    """ZWEI_MARKER=1: every dialogue segment shows its id (and keeps its codes) instead of its translation."""
+    if os.environ.get('ZWEI_MARKER'):
+        for e in entries:
+            if 'w' not in e:
+                e['en'] = f'[{e["id"]}] ' + ''.join(c for c in script.CODE.findall(e['jp']) if c[:2] != '{L') + ' The quick brown fox.'
+    return entries
+
+
 def build_elf():
     elf = bytearray(open('work/iso/SLPM_656.63', 'rb').read())
     for a in LEAD_SITES:
@@ -54,10 +67,32 @@ def build_elf():
     ph = 52 + 32                                                             # second program header (empty PT_LOAD)
     assert struct.unpack_from('<IIIIII', elf, ph)[:3] == (1, 0x4E1600, SEG_ADDR)
     struct.pack_into('<IIIIIIII', elf, ph, 1, SEG_FILE, SEG_ADDR, SEG_ADDR, SEG_SIZE, SEG_SIZE, 7, 0x10)
+    # translated strings: in place when they fit, else into the segment after the code area
+    problems = []
+    entries = marker(json.load(open('script/elf.json', encoding='utf-8')))
+    speakers = json.load(open('script/speakers.json', encoding='utf-8'))
+    strings = elfstr.build_strings(entries, speakers, problems)
+    # name entry: 6 rows of 10 cells per page. The code table gets letter | 0x80; on screen a row is two 5-cell
+    # strings, stored per row as page 0 left, page 0 right, page 1 left, page 1 right, 0x12 bytes each
+    for page, (table, cells) in enumerate(NAME_PAGES):
+        assert len(cells) == 60
+        elf[off(table):off(table) + 0x80] = b''.join(bytes([ord(c) | 0x80, 0]) for c in cells).ljust(0x80, b'\0')
+        for half in range(12):
+            s = b'L01'
+            for c in cells[half * 5:half * 5 + 5]:
+                c = '_' if c == ' ' else c
+                lead = (18 - vwf.width(c, 18)) // 2        # centred in an 18-px cell, 27 px from cell to cell
+                s += vwf.SPACER * lead + bytes([ord(c) | 0x80]) + vwf.SPACER * (27 - lead - vwf.width(c, 18))
+            strings[0x5C0272 + (half // 2 * 4 + page * 2 + half % 2) * 0x12] = s
+    used = elfstr.insert(elf, strings, SEG_ADDR, SEG_FILE, SEG_ADDR + SEG_CODE, SEG_SIZE, problems)
+    for p in problems: print('elf:', p)
+    if problems: raise SystemExit(f'{len(problems)} ELF string problems')
+    print(f'ELF strings: {len(strings)} changed, {used} of {SEG_SIZE - SEG_CODE} segment bytes used')
     open('build/SLPM_656.63', 'wb').write(elf)
     open('build/vwf_widths.bin', 'wb').write(vwf.table())
     r = subprocess.run(['tools/armips/build/armips', 'asm/main.asm', '-sym', 'build/main.sym',
-                        '-equ', 'SEG_ADDR', str(SEG_ADDR), '-equ', 'SEG_SIZE', str(SEG_SIZE), '-equ', 'SEG_FILE', str(SEG_FILE)],
+                        '-equ', 'SEG_ADDR', str(SEG_ADDR), '-equ', 'SEG_SIZE', str(SEG_SIZE), '-equ', 'SEG_FILE', str(SEG_FILE),
+                        '-equ', 'SEG_CODE', str(SEG_CODE)],
                        capture_output=True, text=True)
     if r.returncode: raise SystemExit('armips failed:\n' + r.stdout + r.stderr)
     return open('build/SLPM_656.63', 'rb').read()
@@ -69,13 +104,8 @@ def build_text():
     out = {}; problems = []
     for f in sorted(glob.glob('script/*.json')):
         name = os.path.basename(f)[:-5]
-        if name == 'speakers': continue
-        entries = json.load(open(f, encoding='utf-8'))
-        if os.environ.get('ZWEI_MARKER'):        # marker build: every segment shows its id and keeps its codes
-            import re
-            for e in entries:
-                e['en'] = f'[{e["id"]}] ' + ''.join(c for c in re.findall(r'\{[A-Za-z]\d+\}', e['jp']) if c[1] != 'L') \
-                          + ' The quick brown fox jumps over the lazy dog.'
+        if name in ('speakers', 'elf'): continue
+        entries = marker(json.load(open(f, encoding='utf-8')))
         if not any(e.get('en') for e in entries) and not any(speakers.values()): continue
         raw = script.build_file(name, entries, speakers, problems)
         out[name + '.lzs'] = lzs.compress(raw)
@@ -91,8 +121,10 @@ def build_paks(orig):
     if text: out['TEXT.pak'] = pak.build(orig('TEXT.pak'), text)
     for name in ('FONT.pak', 'boot1.pak', '_boot1.pak'):
         d = orig(name)
-        fi = next(d[o:o + s] for n, o, s, _ in pak.entries(d) if n == 'font20.fi')
-        out[name] = pak.build(d, {'font20.fi': vwf.patch_font(fi)})   # English glyphs in cells 0xA0-0xFE
+        fi = {n: d[o:o + s] for n, o, s, _ in pak.entries(d)}
+        new = {'font20.fi': vwf.patch_font(fi['font20.fi'])}
+        if name != 'FONT.pak': new['font18.fi'] = vwf.patch_font(fi['font18.fi'], 18)   # FONT.pak's is an older layout without ASCII cells
+        out[name] = pak.build(d, new)
     return out
 
 
