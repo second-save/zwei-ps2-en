@@ -106,18 +106,20 @@ class Picture:
 
     def write(self, buf, im):
         """Put an edited RGBA image into `buf` (bytearray of the whole file); unchanged pixels keep their index."""
-        assert im.size == (self.w, self.h) and self.pal, 'same size, paletted images only'
+        assert im.size == (self.w, self.h) and (self.pal or self.bpp == 4), 'same size, paletted images only'
         new, old = list(im.convert('RGBA').getdata()), list(self.image().getdata())
-        pal = [(r, g, b, min(255, a * 2)) for r, g, b, a in self.pal]
+        pals = [[(r, g, b, min(255, a * 2)) for r, g, b, a in p] for p in ([self.pal] if self.pal else self.tile_pals)]
         near = {}
         for i, (n, o) in enumerate(zip(new, old)):
             if n == o or n[3] == 0 and o[3] == 0: continue
-            if n not in near:                      # distance on premultiplied colour, plus alpha
-                near[n] = min(range(len(pal)), key=lambda k: sum((n[c] * n[3] - pal[k][c] * pal[k][3]) ** 2 for c in range(3))
-                              + 3 * (255 * (n[3] - pal[k][3])) ** 2)
-            a = self.at(i % self.w, i // self.w)
-            assert a, f'pixel {i % self.w},{i // self.w} is in a tile the file does not store'
-            v = near[n]
+            x, y = i % self.w, i // self.w; a = self.at(x, y)
+            assert a, f'pixel {x},{y} is in a tile the file does not store'
+            t = 0 if self.pal else self.tile(x, y)
+            if (t, n) not in near:                 # distance on premultiplied colour, plus alpha
+                pal = pals[t]
+                near[t, n] = min(range(len(pal)), key=lambda k: sum((n[c] * n[3] - pal[k][c] * pal[k][3]) ** 2 for c in range(3))
+                                 + 3 * (255 * (n[3] - pal[k][3])) ** 2)
+            v = near[t, n]
             if self.bpp == 4: buf[a[0]] = buf[a[0]] & 0x0F | v << 4 if a[1] else buf[a[0]] & 0xF0 | v
             else: buf[a[0]] = v
 

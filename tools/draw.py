@@ -1,5 +1,5 @@
 """Redraw the Japanese lettering of the still pictures in English: originals (work/vcd/PAK) -> gfx/png/*.png, which
-tools/build.py packs (gfx.edits). gfx/png cannot hold 4-bit .hik files, so option1/fmap.hik goes to gfx/raw.
+tools/build.py packs (gfx.edits).
 
 usage: draw.py [name part ...]     all pictures, or those whose PAK__name holds one of the words
 Font: fonts/MPLUSRounded1c-Bold.ttf (OFL, licence beside it); a few tiny labels use the pixel letters in BITS.
@@ -261,9 +261,26 @@ def opgamen(ident):
     return repair(im, hole, avoid=rect(im, (0, 60, 260, 200), (336, 50, 640, 200), (270, 118, 400, 200)), r=3, reach=30)
 
 
+def shrine(im):
+    """Map prologue, "... arrived at Aplyes temple,": all after "Apl" again, in the tones each row had there."""
+    mask, b = letters('ieste Shrine,', 8); add = 130 + mask.width + 2 - 165; end = im.crop((165, 72, 171, 82))
+    for y in range(72, 82):
+        row = sorted((im.getpixel((x, y)) for x in range(129, 163)), key=sum); ink = row[-1]
+        if y in (72, 81): continue
+        for x in range(129 if 73 < y < 80 else 163, 165 + add): im.putpixel((x, y), row[3 + (x * 7 + y * 5) % 7])      # mottled glow
+        line = Image.new('RGBA', im.size); stamp(line, mask, 130, 79 - b, ink)
+        im.alpha_composite(line.crop((0, y, im.width, y + 1)), (0, y))
+    im.paste(end.crop((0, 1, 6, 9)), (165 + add, 73))
+    return im
+
+
+@job('mona/bg.tm2')
+def mona_bg(ident): return shrine(original(ident))
+
+
 @job('option1/fmap.hik')
 def fmap(ident):
-    im = original(ident); hole = rect(im, (444, 317, 502, 333)) & ~rect(im, (444, 326, 447, 333))
+    im = shrine(original(ident)); hole = rect(im, (444, 317, 502, 333)) & ~rect(im, (444, 326, 447, 333))
     return repair(im, hole, avoid=rect(im, (0, 290, 446, 400), (503, 290, 640, 400), (463, 337, 560, 400)), reach=40)
 
 
@@ -385,6 +402,44 @@ def mona_score(ident):
     for x, y, y1, x1, text in SPEECH:
         clear(im, x, y, x1, y1 + 1)
         write(im, text, 20, x + 1, y + 18, x1 - x - 3, ((13, 146, 240), (145, 208, 245), y + 3, y + 19), shadow=(1, 1, .75, 0))
+    clear(im, 189, 0, 330, 31); m, b = letters('Endless!', 32, 133); g = grow(m, 1)
+    for dx, dy, c in (2, 2, (92, 66, 46, 255)), (0, 0, (190, 165, 135, 255)): stamp(im, g, 190 + dx, 24 - b + dy, c)
+    stamp(im, m, 191, 25 - b, ((79, 120, 216), (205, 236, 248), 5, 21))
+    return im
+
+
+def stretch(im, box, rows=(), cols=()):
+    """A piece of the sheet, taking only these rows and columns of it (repeated or left out)."""
+    a = np.array(im.crop(box)); return Image.fromarray(a[list(rows) or slice(None)][:, list(cols) or slice(None)], 'RGBA')
+
+
+@job('mona/title_00.tm2', 'mona/title_01.tm2')
+def mona_title(ident):
+    """TOKOTON! -> ENDLESS!, from the letters of END, EASY, NORMAL, HARD and HI-SCORE. Each piece ends with its 3 shadow rows."""
+    im = original(ident); ell = (95, 198, 108, 218)
+    big = [im.crop((0, 64, 22, 95)), im.crop((119, 137, 138, 162)), im.crop((41, 70, 60, 95)),
+           stretch(im, ell, [*range(8), *[8] * 5, *range(8, 20)], [*range(4), 4, 4, 4, *range(5, 13)]), im.crop((122, 104, 138, 127)), im.crop((50, 103, 65, 127))]
+    small = [im.crop((0, 163, 17, 187)), im.crop((164, 237, 179, 256)), im.crop((56, 225, 72, 242)), im.crop(ell).crop((0, 0, 13, 19)),
+             stretch(im, (122, 104, 138, 127), [0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 16, 17, 19, 20, 21, 22], [0, 1, 2, 3, 4, 6, 7, *range(9, 16)]),
+             im.crop((36, 169, 49, 187))]
+    for x0, y0, x1, y1, parts in (0, 129, 139, 162, big), (73, 230, 179, 256, small):
+        clear(im, x0, y0, x1, y1); parts.append(parts[-1]); room = x1 - x0 - sum(p.width for p in parts); x = x0
+        for i, p in enumerate(parts): im.paste(p, (x + room * i // len(parts), y1 - p.height)); x += p.width
+    return im
+
+
+@job('mona/title_bg.tm2')
+def mona_title_bg(ident):
+    """LOVERY MONAKUN -> LOVELY MONA, with the original letters, flush right like the line below."""
+    im = original(ident); a = np.array(im).astype(int); full = np.array((102, 170, 222))
+    ink = (np.clip((a[..., 2] - a[..., 0] - 10) / 100, 0, 1) * 255 * rect(im, (424, 33, 602, 49))).astype(np.uint8)
+    wide = dilate(ink > 40, 1); hole = wide | np.roll(wide, (2, 2), (0, 1)) | np.roll(wide, (3, 3), (0, 1)); ink = Image.fromarray(ink)
+    g = Image.new('L', im.size); ImageDraw.Draw(g).polygon([(330, 0), (564, 0), (564, 44), (551, 47), (534, 52), (410, 67), (330, 77)], 255)
+    green = np.array(g) > 0; off = rect(im, (0, 0, 640, 33), (606, 0, 640, 480), (464, 52, 640, 75)) | hole
+    for zone in (green, ~green): im = repair(im, hole & zone, avoid=off | ~zone, r=2)
+    line = Image.new('L', im.size); line.paste(ink.crop((424, 32, 563, 52)), (462, 32))
+    line.paste(0, (513, 32, 526, 52)); line.paste(ink.crop((425, 32, 437, 52)), (514, 32))
+    stamp(im, line, 2, 2, (24, 17, 12, 255), .6, .9); stamp(im, line, 0, 0, (*full.tolist(), 255))
     return im
 
 
@@ -467,28 +522,29 @@ def stop(ident):
     return im
 
 
-def encode4(ident, im):
-    """A 4-bit .hik (16 colours for each 64x64 tile), which gfx.Picture.write cannot do -> new file bytes."""
-    data, p = gfx.load(ident); buf = bytearray(data); old = p.image()
-    new, was = im.load(), old.load(); seen = {}
-    for y in range(p.h):
-        for x in range(p.w):
-            if new[x, y] == was[x, y]: continue
-            t = p.tile(x, y); o, hi = p.at(x, y); c = new[x, y]
-            if (t, c) not in seen: seen[t, c] = min(range(16), key=lambda k: sum((p.tile_pals[t][k][i] - c[i]) ** 2 for i in range(3)))
-            v = seen[t, c]; buf[o] = buf[o] & 0x0F | v << 4 if hi else buf[o] & 0xF0 | v
-    return bytes(buf)
+# score book: card number: (columns of the old name, name as in script/elf.json). 48, "Path to the Dragon", stays.
+CARDS = {39: (33, 97, 'Klopp Caverns'), 40: (28, 99, 'Pavel Gardens'), 41: (24, 104, 'Mt. St. Kenopi'), 42: (26, 102, 'Caiaphas Woods'),
+         43: (27, 102, 'Aplieste Shrine'), 44: (6, 121, 'Espina Temple'), 45: (13, 115, "Psyche's Mansion"), 46: (3, 125, 'Spiri Labyrinth'),
+         47: (3, 126, 'Mythical Land Serpentina')}
+
+
+@job(*(f'BOOK_SCORE/nikki{n}.tm2' for n in CARDS))
+def card(ident):
+    im = original(ident); x0, x1, text = CARDS[int(ident[-6:-4])]
+    a = np.array(im).astype(int); box = rect(im, (x0, 39, x1, 60))
+    old = dilate((a[..., 0] - a[..., 2] > 50) & (a[..., :3].sum(2) < 400) & box, 3) & box
+    im = repair(im, old, avoid=box | rect(im, (0, 0, 128, 3), (0, 92, 128, 128), (0, 0, 3, 128), (125, 0, 128, 128)), r=2)
+    w = min(117, round(.74 * letters(text, 17)[0].width)); mask, b = letters(text, 17, w); x, y = (128 - w) // 2, 54 - b
+    stamp(im, grow(mask, 2), x - 2, y - 2, (255, 243, 205, 255), .9); stamp(im, mask, x, y, (146, 68, 34, 255))
+    return im
 
 
 def main(words):
-    for d in ('gfx/png', 'gfx/raw'): os.makedirs(d, exist_ok=True)
+    os.makedirs('gfx/png', exist_ok=True)
     for ident, f in JOBS.items():
         name = ident.replace('/', '__').replace('#', '_')
         if words and not any(w in name for w in words): continue
-        im = f(ident)
-        if ident == 'option1/fmap.hik': open(f'gfx/raw/{name}', 'wb').write(encode4(ident, im))
-        else: im.save(f'gfx/png/{name}.png')
-        print(name, flush=True)
+        f(ident).save(f'gfx/png/{name}.png'); print(name, flush=True)
 
 
 if __name__ == '__main__': main(sys.argv[1:])
