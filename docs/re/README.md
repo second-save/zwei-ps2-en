@@ -42,6 +42,21 @@ Each finding is marked **verified** (how) or **guess**.
   every inline "is SJIS lead byte" test has its second range (0xE0-0xFC) disabled (`slti x, c, 0xE0` -> `0x100`).
 - Font: English glyphs live in font20 cells 0xA0-0xFF.
 
+- Letters have their own widths (`tools/vwf.py`, `vwf_widths` in asm/main.asm). Plain space and plain `-` are spacers as wide
+  as a digit; `-` is drawn blank by the game.
+
+## Book records **verified**
+- Item / monster / character records are built in code and copied with strncpy (0x127070, 0x3024D0): names 12 bytes, lines 30.
+  `script/elf_limits.tsv` lists every limited string; the build fails when one is too long.
+- "Known" bits: characters 0x608280, monsters 0x6082C0, items 0x6083C0 (bit = id). Pages are drawn at 0x524000-0x52A000.
+- Element masks: 2 bits per entry of the name table 0x562CC0 (8 bytes a name): 1 = halve, 2 = block, 3 = absorb.
+
+## Maps and menus by code **verified** (`tools/warp.py`)
+- gp = 0x5E8DF0. Current map id: u16 at 0x5E1690. Map table: 0x579400, 64 bytes an entry (pak name, ..., ids at +0x18).
+  400-411 = village and its houses (401 = home), 1 = overworld field, 298 = Salamander Village.
+- 0x13FAE0(event) runs a global event: 0xC3B4 = go to the next map. 0x29FAC0(list) = shop, 0x29FAD0() = storage.
+- Safe at home: script `F1551000 E03410` deposits, `F1551001 E03410` withdraws.
+
 ## QA harness
 - PCSX2 2.6.3 copy in `tools/pcsx2/` (portable, own settings: `tools/pcsx2_setup.py`), driven by `tools/ps2.py`:
   PINE socket for memory, savestates for screenshots (`Screenshot.png` inside the .p2s zip) and RAM dumps (`eeMemory.bin`).

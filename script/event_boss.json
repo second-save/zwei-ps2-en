@@ -1185,7 +1185,7 @@
   "id": "event_boss/30/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "女神の祝福を受けた人物だ。",
-  "en": "She had the blessing of the goddess."
+  "en": "She had the blessing of the Goddess."
  },
  {
   "id": "event_boss/30/3",
@@ -2583,7 +2583,7 @@
   "id": "event_boss/72/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "えーと…",
-  "en": "Uh..."
+  "en": "Um..."
  },
  {
   "id": "event_boss/72/8",

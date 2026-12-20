@@ -6,6 +6,7 @@ PS2 is not covered by the skill's `emu.py`: QA goes through `tools/ps2.py` (PCSX
 ## Commands (run from repo root; Python = `.venv/bin/python -X utf8`, it has capstone + Pillow)
 - Build:   `.venv/bin/python -X utf8 tools/build.py`  -> `build/zwei_en.iso` (checks `rom.sha1` first)
 - Check:   `.venv/bin/python -X utf8 tools/check.py`   (tests + lint; pre-commit hook runs it)
+- Release: `.venv/bin/python -X utf8 tools/release.py VERSION`  -> `dist/*.zip` (patch + README, patch re-applied as a check)
 - Emulator: `python3 tools/ps2.py start [ISO]` / `press circle wait:2 ...` / `shot OUT.png` / `ram OUT.bin` / `save N` / `load N` / `stop`
 - Live experiments: `tools/livepatch.py` (push built ELF changes into RAM), `tools/livetext.py` (swap a running script line)
 - Disassembly: `.venv/bin/python tools/mips.py dis ADDR [N]` / `calls ADDR`; whole-ELF listing in `work/all.asm`
