@@ -1,9 +1,9 @@
 """Press buttons in the running game, take shots on the way and tile them into one sheet.
 usage: tour.py OUT.png [--boot ISO] [--load N] [--save N] [--cols C] TOKEN...
-TOKEN: a ps2.py press token (circle, wait:2, ...), `shot`, `@route` (tools/routes/route.txt), or `N*(a b c)` as one quoted word."""
-import os, re, sys, time
+TOKEN: a ps2.py press token (circle, wait:2, ...), `shot`, `warp:myhome/8` (the next script loaded is that one), `@route` (tools/routes/route.txt), or `N*(a b c)` as one quoted word."""
+import os, re, shlex, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ps2
+import ps2, warp
 from pine import Pine
 from PIL import Image
 
@@ -14,7 +14,7 @@ def expand(tokens):
         if m:
             for _ in range(int(m[1])): yield from expand(m[2].split())
         elif t.startswith('@'):
-            yield from expand(open(os.path.join(ps2.ROOT, 'tools/routes', t[1:] + '.txt')).read().split())
+            yield from expand(shlex.split(open(os.path.join(ps2.ROOT, 'tools/routes', t[1:] + '.txt')).read()))
         else:
             yield t
 
@@ -37,8 +37,10 @@ def main(a):
     p, files = Pine(), []
     if '--load' in opt: p.load(int(opt['--load'])); time.sleep(1.5)
     for t in expand(a):
-        if t == 'shot': files.append(f'{out[:-4]}_{len(files):02d}.png'); ps2.shot(p, files[-1])
+        if t.startswith('warp:'): warp.warp(p, *t[5:].split('/'))
+        elif t == 'shot': files.append(f'{out[:-4]}_{len(files):02d}.png'); ps2.shot(p, files[-1])
         elif t.startswith('wait:'): time.sleep(float(t[5:]))
+        elif ':' in t: ps2.press(p, t.split(':')[0], hold=float(t.split(':')[1]))      # up:1.5 = hold
         else: ps2.press(p, t)
     if files: sheet(files, out, int(opt['--cols']))
     if '--save' in opt: p.save(int(opt['--save']))

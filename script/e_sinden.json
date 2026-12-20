@@ -21,7 +21,7 @@
   "id": "e_sinden/1/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "『冒険の翼』は落としたし…",
-  "en": "I dropped my Adventurer's Wing..."
+  "en": "I dropped my Adventure Wing..."
  },
  {
   "id": "e_sinden/1/2",
@@ -207,7 +207,7 @@
   "id": "e_sinden/3/21",
   "head": "{L03}{n21}\n{L02}",
   "jp": "『冒険の翼』は\n落としちまったんだ…",
-  "en": "I dropped my Adventurer's Wing...!"
+  "en": "I dropped my Adventure Wing...!"
  },
  {
   "id": "e_sinden/3/22",
@@ -327,7 +327,7 @@
   "id": "e_sinden/3/41",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あたしらは態勢を立て直す。\nここで『冒険の翼』を使うよ。",
-  "en": "We're pulling back to regroup. I'll use an Adventurer's Wing here."
+  "en": "We're pulling back to regroup. I'll use an Adventure Wing here."
  },
  {
   "id": "e_sinden/3/42",

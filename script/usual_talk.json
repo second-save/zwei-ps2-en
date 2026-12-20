@@ -2718,7 +2718,7 @@
   "id": "usual_talk/101/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "冒険の翼を使ったから\nわりと簡単に到着できたよ。",
-  "en": "I used an Adventurer's Wing, so getting here was pretty easy."
+  "en": "I used an Adventure Wing, so getting here was pretty easy."
  },
  {
   "id": "usual_talk/101/1",
@@ -2802,7 +2802,7 @@
   "id": "usual_talk/103/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "冒険の翼を使えば\n安全に移動できるだろうし。",
-  "en": "With an Adventurer's Wing, I could get there safely enough."
+  "en": "With an Adventure Wing, I could get there safely enough."
  },
  {
   "id": "usual_talk/104/0",
@@ -3479,7 +3479,7 @@
   "id": "usual_talk/128/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "冒険の翼は４人が定員らしくて\nそれで私は、お留守番ってわけ。",
-  "en": "It seems an Adventurer's Wing only carries four, so I'm stuck minding the house."
+  "en": "It seems an Adventure Wing only carries four, so I'm stuck minding the house."
  },
  {
   "id": "usual_talk/128/3",

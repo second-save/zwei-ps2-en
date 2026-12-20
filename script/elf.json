@@ -816,19 +816,19 @@
   "id": "elf/590191",
   "jp": "攻",
   "w": 140,
-  "en": "Attack"
+  "en": "ATK"
  },
  {
   "id": "elf/590194",
   "jp": "防",
   "w": 140,
-  "en": "Defense"
+  "en": "DEF"
  },
  {
   "id": "elf/590197",
   "jp": "精",
   "w": 140,
-  "en": "Spirit"
+  "en": "SPR"
  },
  {
   "id": "elf/59019D",
@@ -6782,12 +6782,12 @@
   "id": "elf/5A2E4F/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "このアルミの小手をやるぞ。",
-  "en": "Here, take these aluminum gauntlets."
+  "en": "Here, take these aluminum gloves."
  },
  {
   "id": "elf/5A2E4F/2",
   "jp": "{L96}アルミのこて{L33}を手に入れた！",
-  "en": "Got the {L96}Aluminum Gauntlets{L33}!"
+  "en": "Got the {L96}Aluminum Gloves{L33}!"
  },
  {
   "id": "elf/5A2F07/0",
@@ -9560,7 +9560,7 @@
   "id": "elf/5AF9F1/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ダンジョンに入っても\n冒険の翼を使うと\nすぐに村に帰れるんだ。",
-  "en": "Even deep in a dungeon, an Adventurer's Wing will take you straight back to the village."
+  "en": "Even deep in a dungeon, an Adventure Wing will take you straight back to the village."
  },
  {
   "id": "elf/5AF9F1/2",
@@ -9812,7 +9812,7 @@
   "id": "elf/5B0530/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "回復できるものとか\n冒険の翼、交代の笛\nなんかは必需品だねー。",
-  "en": "Healing items, an Adventurer's Wing, a Swap Whistle... You really can't go without those."
+  "en": "Healing items, an Adventure Wing, a Swap Whistle... You really can't go without those."
  },
  {
   "id": "elf/5B05E5/0",
@@ -11692,7 +11692,7 @@
  {
   "id": "elf/5B5E58/3",
   "jp": "{L96}アイテム事典{L33}を手に入れた！",
-  "en": "Got the {L96}Item Encyclopedia{L33}!"
+  "en": "Got the {L96}Item Catalog{L33}!"
  },
  {
   "id": "elf/5B5E58/4",
@@ -11739,7 +11739,7 @@
  {
   "id": "elf/5B6146/2",
   "jp": "{L96}アイテム事典{L33}を手に入れた！",
-  "en": "Got the {L96}Item Encyclopedia{L33}!"
+  "en": "Got the {L96}Item Catalog{L33}!"
  },
  {
   "id": "elf/5B6146/3",
@@ -11786,7 +11786,7 @@
  {
   "id": "elf/5B63F8/2",
   "jp": "{L96}アイテム事典{L33}を手に入れた！",
-  "en": "Got the {L96}Item Encyclopedia{L33}!"
+  "en": "Got the {L96}Item Catalog{L33}!"
  },
  {
   "id": "elf/5B63F8/3",
@@ -13084,13 +13084,13 @@
   "id": "elf/5C15C0",
   "jp": "石化予防薬",
   "w": 220,
-  "en": "Anti-Stone Potion"
+  "en": "Anti-Stone"
  },
  {
   "id": "elf/5C15CB",
   "jp": "せきかよぼうやく",
   "w": 220,
-  "en": "Anti-Stone Potion"
+  "en": "Anti-Stone"
  },
  {
   "id": "elf/5C15DC",
@@ -13120,13 +13120,13 @@
   "id": "elf/5C1646",
   "jp": "氷結予防薬",
   "w": 220,
-  "en": "Anti-Freeze Potion"
+  "en": "Anti-Freeze"
  },
  {
   "id": "elf/5C1651",
   "jp": "ひょうけつよぼうやく",
   "w": 220,
-  "en": "Anti-Freeze Potion"
+  "en": "Anti-Freeze"
  },
  {
   "id": "elf/5C1666",
@@ -13150,13 +13150,13 @@
   "id": "elf/5C16B9",
   "jp": "毒予防薬",
   "w": 220,
-  "en": "Anti-Poison Potion"
+  "en": "Anti-Poison"
  },
  {
   "id": "elf/5C16C2",
   "jp": "どくよぼうやく",
   "w": 220,
-  "en": "Anti-Poison Potion"
+  "en": "Anti-Poison"
  },
  {
   "id": "elf/5C16D1",
@@ -13180,13 +13180,13 @@
   "id": "elf/5C171E",
   "jp": "マヒ予防薬",
   "w": 220,
-  "en": "Anti-Paralysis Potion"
+  "en": "Anti-Paralysis"
  },
  {
   "id": "elf/5C1729",
   "jp": "まひよぼうやく",
   "w": 220,
-  "en": "Anti-Paralysis Potion"
+  "en": "Anti-Paralysis"
  },
  {
   "id": "elf/5C1738",
@@ -13492,13 +13492,13 @@
   "id": "elf/5C1B2E",
   "jp": "磯辺巻き",
   "w": 220,
-  "en": "Seaweed Rice Cake"
+  "en": "Nori Rice Cake"
  },
  {
   "id": "elf/5C1B37",
   "jp": "いそべまき",
   "w": 220,
-  "en": "Seaweed Rice Cake"
+  "en": "Nori Rice Cake"
  },
  {
   "id": "elf/5C1B42",
@@ -13930,13 +13930,13 @@
   "id": "elf/5C20AD",
   "jp": "どら焼き",
   "w": 220,
-  "en": "Bean Jam Pancake"
+  "en": "Bean Pancake"
  },
  {
   "id": "elf/5C20B6",
   "jp": "どらやき",
   "w": 220,
-  "en": "Bean Jam Pancake"
+  "en": "Bean Pancake"
  },
  {
   "id": "elf/5C20BF",
@@ -14104,13 +14104,13 @@
   "id": "elf/5C22F2",
   "jp": "海老天㌍",
   "w": 220,
-  "en": "Shrimp Tempura Bowl"
+  "en": "Tempura Bowl"
  },
  {
   "id": "elf/5C22FB",
   "jp": "えびてんどん",
   "w": 220,
-  "en": "Shrimp Tempura Bowl"
+  "en": "Tempura Bowl"
  },
  {
   "id": "elf/5C2308",
@@ -14356,13 +14356,13 @@
   "id": "elf/5C2620",
   "jp": "たこ焼き",
   "w": 220,
-  "en": "Octopus Dumplings"
+  "en": "Takoyaki"
  },
  {
   "id": "elf/5C2629",
   "jp": "たこやき",
   "w": 220,
-  "en": "Octopus Dumplings"
+  "en": "Takoyaki"
  },
  {
   "id": "elf/5C2632",
@@ -15262,13 +15262,13 @@
   "id": "elf/5C316B",
   "jp": "龍神のお守り",
   "w": 240,
-  "en": "Dragon God Charm"
+  "en": "Dragon Charm"
  },
  {
   "id": "elf/5C3178",
   "jp": "りゅうじんのおまもり",
   "w": 240,
-  "en": "Dragon God Charm"
+  "en": "Dragon Charm"
  },
  {
   "id": "elf/5C318D",
@@ -15550,13 +15550,13 @@
   "id": "elf/5C3518",
   "jp": "呪いのお守り",
   "w": 240,
-  "en": "Curse Ward Charm"
+  "en": "Curse Ward"
  },
  {
   "id": "elf/5C3525",
   "jp": "のろいのおまもり",
   "w": 240,
-  "en": "Curse Ward Charm"
+  "en": "Curse Ward"
  },
  {
   "id": "elf/5C3536",
@@ -15586,13 +15586,13 @@
   "id": "elf/5C3592",
   "jp": "混乱のお守り",
   "w": 240,
-  "en": "Confusion Ward Charm"
+  "en": "Confusion Ward"
  },
  {
   "id": "elf/5C359F",
   "jp": "こんらんのおまもり",
   "w": 240,
-  "en": "Confusion Ward Charm"
+  "en": "Confusion Ward"
  },
  {
   "id": "elf/5C35B2",
@@ -15622,13 +15622,13 @@
   "id": "elf/5C3612",
   "jp": "石化のお守り",
   "w": 240,
-  "en": "Stone Ward Charm"
+  "en": "Stone Ward"
  },
  {
   "id": "elf/5C361F",
   "jp": "せきかのおまもり",
   "w": 240,
-  "en": "Stone Ward Charm"
+  "en": "Stone Ward"
  },
  {
   "id": "elf/5C3630",
@@ -15652,13 +15652,13 @@
   "id": "elf/5C3679",
   "jp": "氷結のお守り",
   "w": 240,
-  "en": "Freeze Ward Charm"
+  "en": "Freeze Ward"
  },
  {
   "id": "elf/5C3686",
   "jp": "ひょうけつのおまもり",
   "w": 240,
-  "en": "Freeze Ward Charm"
+  "en": "Freeze Ward"
  },
  {
   "id": "elf/5C369B",
@@ -15682,13 +15682,13 @@
   "id": "elf/5C36E4",
   "jp": "毒のお守り",
   "w": 240,
-  "en": "Poison Ward Charm"
+  "en": "Poison Ward"
  },
  {
   "id": "elf/5C36EF",
   "jp": "どくのおまもり",
   "w": 240,
-  "en": "Poison Ward Charm"
+  "en": "Poison Ward"
  },
  {
   "id": "elf/5C36FE",
@@ -15712,13 +15712,13 @@
   "id": "elf/5C374B",
   "jp": "マヒのお守り",
   "w": 240,
-  "en": "Paralysis Ward Charm"
+  "en": "Paralysis Ward"
  },
  {
   "id": "elf/5C3758",
   "jp": "まひのおまもり",
   "w": 240,
-  "en": "Paralysis Ward Charm"
+  "en": "Paralysis Ward"
  },
  {
   "id": "elf/5C3767",
@@ -16198,13 +16198,13 @@
   "id": "elf/5C3D51",
   "jp": "アイテム事典",
   "w": 240,
-  "en": "Item Encyclopedia"
+  "en": "Item Catalog"
  },
  {
   "id": "elf/5C3D5E",
   "jp": "あいてむじてん",
   "w": 240,
-  "en": "Item Encyclopedia"
+  "en": "Item Catalog"
  },
  {
   "id": "elf/5C3D6D",
@@ -17554,13 +17554,13 @@
   "id": "elf/5C5301",
   "jp": "龍神の靴",
   "w": 220,
-  "en": "Dragon God Boots"
+  "en": "Dragon Boots"
  },
  {
   "id": "elf/5C530A",
   "jp": "りゅうじんのくつ",
   "w": 220,
-  "en": "Dragon God Boots"
+  "en": "Dragon Boots"
  },
  {
   "id": "elf/5C531B",
@@ -18010,13 +18010,13 @@
   "id": "elf/5C58C5",
   "jp": "ペアルック",
   "w": 220,
-  "en": "Matching Outfits"
+  "en": "Matching Set"
  },
  {
   "id": "elf/5C58D0",
   "jp": "ぺあるっく",
   "w": 220,
-  "en": "Matching Outfits"
+  "en": "Matching Set"
  },
  {
   "id": "elf/5C58DB",
@@ -18196,13 +18196,13 @@
   "id": "elf/5C5B0A",
   "jp": "龍神の鎧",
   "w": 220,
-  "en": "Dragon God Armor"
+  "en": "Dragon Armor"
  },
  {
   "id": "elf/5C5B13",
   "jp": "りゅうじんのよろい",
   "w": 220,
-  "en": "Dragon God Armor"
+  "en": "Dragon Armor"
  },
  {
   "id": "elf/5C5B26",
@@ -18634,19 +18634,19 @@
   "id": "elf/5C60A0",
   "jp": "アルミリスト",
   "w": 240,
-  "en": "Aluminum Gauntlets"
+  "en": "Aluminum Gloves"
  },
  {
   "id": "elf/5C60AD",
   "jp": "あるみりすと",
   "w": 240,
-  "en": "Aluminum Gauntlets"
+  "en": "Aluminum Gloves"
  },
  {
   "id": "elf/5C60BA",
   "jp": "軽くて頑丈なこて。",
   "w": 240,
-  "en": "light but sturdy gauntlets."
+  "en": "light but sturdy gloves."
  },
  {
   "id": "elf/5C60CD",
@@ -18724,13 +18724,13 @@
   "id": "elf/5C61F1",
   "jp": "龍神のこて",
   "w": 240,
-  "en": "Dragon God Gauntlets"
+  "en": "Dragon Gloves"
  },
  {
   "id": "elf/5C61FC",
   "jp": "りゅうじんのこて",
   "w": 240,
-  "en": "Dragon God Gauntlets"
+  "en": "Dragon Gloves"
  },
  {
   "id": "elf/5C620D",
@@ -18814,13 +18814,13 @@
   "id": "elf/5C6335",
   "jp": "ヘビーリスト",
   "w": 240,
-  "en": "Heavy Gauntlets"
+  "en": "Heavy Gloves"
  },
  {
   "id": "elf/5C6342",
   "jp": "へびーりすと",
   "w": 240,
-  "en": "Heavy Gauntlets"
+  "en": "Heavy Gloves"
  },
  {
   "id": "elf/5C634F",
@@ -18838,19 +18838,19 @@
   "id": "elf/5C6379",
   "jp": "腕の装備品。\n防御アップの\n魔法のリスト。",
   "w": 140,
-  "en": "Hand gear. Magic\ngauntlets that\nraise defense."
+  "en": "Hand gear. Magic\ngloves that\nraise defense."
  },
  {
   "id": "elf/5C63A2",
   "jp": "闘士のこて",
   "w": 240,
-  "en": "Fighter Gauntlets"
+  "en": "Fighter Gloves"
  },
  {
   "id": "elf/5C63AD",
   "jp": "とうしのこて",
   "w": 240,
-  "en": "Fighter Gauntlets"
+  "en": "Fighter Gloves"
  },
  {
   "id": "elf/5C63BA",
@@ -18874,151 +18874,151 @@
   "id": "elf/5C63F3",
   "jp": "腕の装備品。\n筋力アップの\n魔法のこて。",
   "w": 140,
-  "en": "Hand gear. Magic\ngauntlets that\nraise strength."
+  "en": "Hand gear. Magic\ngloves that\nraise strength."
  },
  {
   "id": "elf/5C641A",
   "jp": "暗黒のこて",
   "w": 240,
-  "en": "Shadow Gauntlets"
+  "en": "Shadow Gloves"
  },
  {
   "id": "elf/5C6425",
   "jp": "あんこくのこて",
   "w": 240,
-  "en": "Shadow Gauntlets"
+  "en": "Shadow Gloves"
  },
  {
   "id": "elf/5C6434",
   "jp": "闇の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full of dark power."
+  "en": "Gloves full of dark power."
  },
  {
   "id": "elf/5C6449",
   "jp": "腕の装備品。\n闇属性の\n魔法のこて。",
   "w": 140,
-  "en": "Hand gear. Magic\ngauntlets of the\ndark element."
+  "en": "Hand gear. Magic\ngloves of the\ndark element."
  },
  {
   "id": "elf/5C646C",
   "jp": "閃光のこて",
   "w": 240,
-  "en": "Radiance Gauntlets"
+  "en": "Radiance Gloves"
  },
  {
   "id": "elf/5C6477",
   "jp": "せんこうのこて",
   "w": 240,
-  "en": "Radiance Gauntlets"
+  "en": "Radiance Gloves"
  },
  {
   "id": "elf/5C6486",
   "jp": "光の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full of light power."
+  "en": "Gloves full of light power."
  },
  {
   "id": "elf/5C649B",
   "jp": "腕の装備品。\n光属性の\n魔法のこて。",
   "w": 140,
-  "en": "Hand gear. Magic\ngauntlets of the\nlight element."
+  "en": "Hand gear. Magic\ngloves of the\nlight element."
  },
  {
   "id": "elf/5C64BE",
   "jp": "疾風のこて",
   "w": 240,
-  "en": "Gale Gauntlets"
+  "en": "Gale Gloves"
  },
  {
   "id": "elf/5C64C9",
   "jp": "しっぷうのこて",
   "w": 240,
-  "en": "Gale Gauntlets"
+  "en": "Gale Gloves"
  },
  {
   "id": "elf/5C64D8",
   "jp": "風の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full of wind power."
+  "en": "Gloves full of wind power."
  },
  {
   "id": "elf/5C64ED",
   "jp": "腕の装備品。\n風属性の\n魔法のこて。",
   "w": 140,
-  "en": "Hand gear. Magic\ngauntlets of the\nwind element."
+  "en": "Hand gear. Magic\ngloves of the\nwind element."
  },
  {
   "id": "elf/5C6510",
   "jp": "灼熱のこて",
   "w": 240,
-  "en": "Blaze Gauntlets"
+  "en": "Blaze Gloves"
  },
  {
   "id": "elf/5C651B",
   "jp": "しゃくねつのこて",
   "w": 240,
-  "en": "Blaze Gauntlets"
+  "en": "Blaze Gloves"
  },
  {
   "id": "elf/5C652C",
   "jp": "火の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full of fire power."
+  "en": "Gloves full of fire power."
  },
  {
   "id": "elf/5C6541",
   "jp": "腕の装備品。\n炎属性の\n魔法のこて。",
   "w": 140,
-  "en": "Hand gear. Magic\ngauntlets of the\nfire element."
+  "en": "Hand gear. Magic\ngloves of the\nfire element."
  },
  {
   "id": "elf/5C6564",
   "jp": "極寒のこて",
   "w": 240,
-  "en": "Frost Gauntlets"
+  "en": "Frost Gloves"
  },
  {
   "id": "elf/5C656F",
   "jp": "ごっかんのこて",
   "w": 240,
-  "en": "Frost Gauntlets"
+  "en": "Frost Gloves"
  },
  {
   "id": "elf/5C657E",
   "jp": "水の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full of water power."
+  "en": "Gloves full of water power."
  },
  {
   "id": "elf/5C6593",
   "jp": "腕の装備品。\n水属性の\n魔法のこて。",
   "w": 140,
-  "en": "Hand gear. Magic\ngauntlets of the\nwater element."
+  "en": "Hand gear. Magic\ngloves of the\nwater element."
  },
  {
   "id": "elf/5C65B6",
   "jp": "大地のこて",
   "w": 240,
-  "en": "Terra Gauntlets"
+  "en": "Terra Gloves"
  },
  {
   "id": "elf/5C65C1",
   "jp": "だいちのこて",
   "w": 240,
-  "en": "Terra Gauntlets"
+  "en": "Terra Gloves"
  },
  {
   "id": "elf/5C65CE",
   "jp": "地の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full of earth power."
+  "en": "Gloves full of earth power."
  },
  {
   "id": "elf/5C65E3",
   "jp": "腕の装備品。\n大地属性の\n魔法のこて。",
   "w": 140,
-  "en": "Hand gear. Magic\ngauntlets of the\nearth element."
+  "en": "Hand gear. Magic\ngloves of the\nearth element."
  },
  {
   "id": "elf/5C6608",
@@ -19240,13 +19240,13 @@
   "id": "elf/5C68AA",
   "jp": "龍神の兜",
   "w": 240,
-  "en": "Dragon God Helm"
+  "en": "Dragon Helm"
  },
  {
   "id": "elf/5C68B3",
   "jp": "りゅうじんのかぶと",
   "w": 240,
-  "en": "Dragon God Helm"
+  "en": "Dragon Helm"
  },
  {
   "id": "elf/5C68C6",
@@ -19846,13 +19846,13 @@
   "id": "elf/5C7066",
   "jp": "心の書",
   "w": 240,
-  "en": "Book of the Heart"
+  "en": "Book of Heart"
  },
  {
   "id": "elf/5C706D",
   "jp": "こころのしょ",
   "w": 240,
-  "en": "Book of the Heart"
+  "en": "Book of Heart"
  },
  {
   "id": "elf/5C707A",
@@ -21257,13 +21257,13 @@
   "id": "elf/5C81A3",
   "jp": "宝箱の鍵",
   "w": 220,
-  "en": "Treasure Chest Key"
+  "en": "Chest Key"
  },
  {
   "id": "elf/5C81AC",
   "jp": "たからばこのかぎ",
   "w": 220,
-  "en": "Treasure Chest Key"
+  "en": "Chest Key"
  },
  {
   "id": "elf/5C81BD",
@@ -22067,13 +22067,13 @@
   "id": "elf/5C8A7A",
   "jp": "動物名変更届",
   "w": 220,
-  "en": "Pet Name Change Form"
+  "en": "Pet Name Form"
  },
  {
   "id": "elf/5C8A87",
   "jp": "どうぶつめいへん",
   "w": 220,
-  "en": "Pet Name Change Form"
+  "en": "Pet Name Form"
  },
  {
   "id": "elf/5C8A98",
@@ -22109,13 +22109,13 @@
   "id": "elf/5C8AEC",
   "jp": "氏名変更届",
   "w": 240,
-  "en": "Name Change Form"
+  "en": "Name Form"
  },
  {
   "id": "elf/5C8AF7",
   "jp": "しめいへんこうとどけ",
   "w": 240,
-  "en": "Name Change Form"
+  "en": "Name Form"
  },
  {
   "id": "elf/5C8B0C",
@@ -22241,7 +22241,7 @@
   "id": "elf/5C8C86",
   "jp": "冒険の翼の強化版。",
   "w": 240,
-  "en": "A better Adventurer's Wing."
+  "en": "A better Adventure Wing."
  },
  {
   "id": "elf/5C8C99",
@@ -22265,13 +22265,13 @@
   "id": "elf/5C8CE6",
   "jp": "冒険の翼",
   "w": 240,
-  "en": "Adventurer's Wing"
+  "en": "Adventure Wing"
  },
  {
   "id": "elf/5C8CEF",
   "jp": "ぼうけんのつばさ",
   "w": 240,
-  "en": "Adventurer's Wing"
+  "en": "Adventure Wing"
  },
  {
   "id": "elf/5C8D00",
@@ -22815,13 +22815,13 @@
   "id": "elf/5C9339",
   "jp": "石化の角砂糖",
   "w": 240,
-  "en": "Petrifying Sugar Cube"
+  "en": "Stone Sugar"
  },
  {
   "id": "elf/5C9346",
   "jp": "せきかのかくざとう",
   "w": 240,
-  "en": "Petrifying Sugar Cube"
+  "en": "Stone Sugar"
  },
  {
   "id": "elf/5C9359",
@@ -22851,13 +22851,13 @@
   "id": "elf/5C93AD",
   "jp": "毒キノコ",
   "w": 240,
-  "en": "Poison Mushroom"
+  "en": "Toadstool"
  },
  {
   "id": "elf/5C93B6",
   "jp": "どくきのこ",
   "w": 240,
-  "en": "Poison Mushroom"
+  "en": "Toadstool"
  },
  {
   "id": "elf/5C93C1",
@@ -22935,13 +22935,13 @@
   "id": "elf/5C94BD",
   "jp": "呪い予防薬",
   "w": 240,
-  "en": "Anti-Curse Potion"
+  "en": "Anti-Curse"
  },
  {
   "id": "elf/5C94C8",
   "jp": "のろいよぼうやく",
   "w": 240,
-  "en": "Anti-Curse Potion"
+  "en": "Anti-Curse"
  },
  {
   "id": "elf/5C94D9",
@@ -22971,13 +22971,13 @@
   "id": "elf/5C9543",
   "jp": "混乱予防薬",
   "w": 240,
-  "en": "Anti-Confusion Potion"
+  "en": "Anti-Confusion"
  },
  {
   "id": "elf/5C954E",
   "jp": "こんらんよぼうやく",
   "w": 240,
-  "en": "Anti-Confusion Potion"
+  "en": "Anti-Confusion"
  },
  {
   "id": "elf/5C9561",
@@ -35727,7 +35727,7 @@
   "id": "elf/5D62A1",
   "jp": "とくよぼうやく",
   "w": 480,
-  "en": "Anti-Poison Potion"
+  "en": "Anti-Poison"
  },
  {
   "id": "elf/5D6322",

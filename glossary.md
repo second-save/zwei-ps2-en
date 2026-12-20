@@ -171,7 +171,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 火の鍵 | Fire Key | | From the Gnomes | |
 | 風の鍵 | Wind Key | | From the Salamanders | |
 | 達人の鍵 | Master Key | | (unconfirmed) | Expert's Key |
-| 冒険の翼 | Adventurer's Wing | | Warp-home item (unconfirmed) | Wings of Adventure |
+| 冒険の翼 | Adventure Wing | | Warp-home item | Adventurer's Wing |
 | 無限の翼 | Infinite Wing | | Reusable version (unconfirmed) | |
 | 不死鳥の羽 | Phoenix Down | | Official (achievement text) | Phoenix Feather |
 | ペンネ | penne | | Currency, lower case, after the number | Penne / P / G |
@@ -238,7 +238,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ブロマイド / 生写真 | bromide / candid photo | | "character bromides" is official wording | |
 | キャラノート | Character Memo | | Official (achievement text) | Chara Note |
 | 魔獣事典 | Bestiary | | Official (achievement text) | |
-| アイテム事典 | Item Encyclopedia | | (unconfirmed) | |
+| アイテム事典 | Item Catalog | | fits the hint bubble | Item Encyclopedia |
 | Ｚｗｅｉシューティング | Zwei Shooting | | Official | |
 | モナモーナ | Mona Mona | | Official title is "Mona, Mona" | |
 | イージー / ハード / スペシャル | Easy / Hard / Special | | Labyrinth courses | |
@@ -266,10 +266,14 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 火の壷 / 水の壷 | Fire Jar / Water Jar | | item | Fire Pot |
 | 砂袋 | Bag of Sand | | item | sandbag |
 | 交代の笛 | Swap Whistle | | item | |
-| 龍神の兜 / 賢者の衣 / 闘士の服 | Dragon God Helm / Sage Robe / Fighter Garb | | equipment sets: Dragon God, Sage, Fighter, Heavy, Aluminum | |
+| 龍神の兜 / 賢者の衣 / 闘士の服 | Dragon Helm / Sage Robe / Fighter Garb | | equipment sets: Dragon ("Dragon God" gear in dialogue), Sage, Fighter, Heavy, Aluminum | |
 | プックベリー / プック茸 | Puckberry / Puck Mushroom | | item | |
 | 銘菓つちのこ | Tsuchinoko Cake | | item | |
-| 呪い予防薬 / 呪いのお守り | Anti-Curse Potion / Curse Ward Charm | | pattern for every status | |
+| 呪い予防薬 / 呪いのお守り | Anti-Curse / Curse Ward | | pattern for every status | |
+
+Item names must fit 127 px (the hint bubble; `vwf.text_width`), so some are shorter than a literal reading: the 龍神 set is
+"Dragon Helm/Armor/Gloves/Boots/Charm", every こて is "Gloves", 〇〇のお守り is "X Ward", 〇〇予防薬 is "Anti-X", 冒険の翼 is
+"Adventure Wing", アイテム事典 is "Item Catalog", 氏名変更届 is "Name Form". Gear hints use ATK / DEF / SPR / LCK.
 
 Further marks: ☆ ♪ and the heart follow the last word without a space. "!?", never "?!". The game draws ㍾ and ￥ as the
 penne sign (kept in menus; "penne" in speech) and ㍻ as the × button.

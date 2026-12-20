@@ -1,0 +1,1 @@
+@village '14*(circle wait:0.9)' wait:1.5 left:0.2 up:0.5 left:0.3 up:1 wait:2.5 left:0.6

@@ -75,6 +75,40 @@
     j       linecount_step
     addiu   s3, s3, 1
 
+; --- Numbers the game writes as full-width digits (0x82, 0x4F + n) -------------------------------
+; Same two bytes per digit, now a 1-px spacer (0xFF) and an English digit. The sign is copied to a buffer
+; first and the digits go to byte 2 of it, so it must stay two bytes long.
+.macro @digits,@@lead,@@reg,@@digit,@@nought
+    .org @@lead
+        addiu   @@reg, zero, -1
+    .org @@digit
+        addiu   v0, v0, 0xB0
+    .org @@nought
+        addiu   v0, zero, -1        ; the number 0 has its own path
+    .org @@nought + 8
+        addiu   v0, zero, 0xB0
+.endmacro
+    @digits 0x147314, a1, 0x147340, 0x147394    ; signed, 0x1472A0
+    @digits 0x1474B4, a3, 0x1474E0, 0x147534    ; 0x147490
+    @digits 0x2A0F54, a3, 0x2A0F80, 0x2A0FD4    ; 0x2A0F30
+.org 0x58FDC0
+    .byte 0xAD, 0xFF, 0             ; "-"
+    .byte 0xAB, 0xFF, 0             ; "+"
+
+; Gear hint "ATK+1 DEF+2": the number was written over byte 2 of a 2-byte label; labels now have 3 letters
+.org 0x15F3B4
+    addiu   a0, sp, 0x243
+.org 0x15F3F4
+    addiu   a0, s0, 3
+.org 0x15F434
+    addiu   a0, s0, 3
+.org 0x15F454
+    lui     a1, (label_luck + 0x8000) >> 16
+.org 0x15F45C
+    addiu   a1, a1, label_luck & 0xFFFF
+.org 0x15F474
+    addiu   a0, s1, 3
+
 ; --- Proportional English font (VWF) ------------------------------------------------------------
 ; A single-byte character used to take half the font width. It now takes its own width from vwf_widths
 ; (tools/vwf.py: 256 bytes for the 20-px font, then 256 for the 18-px font).
@@ -180,6 +214,9 @@ vwf_glyph_b:
 
 vwf_widths:
     .incbin "build/vwf_widths.bin"
+
+label_luck:
+    .byte 0xCC, 0xC3, 0xCB, 0       ; "LCK"
 
 .endarea
 

@@ -937,7 +937,7 @@
   "id": "usual_talk2/30/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その{L96}ペアルック{L02}を、\n傷心の僕に譲ってくれないか？",
-  "en": "Those {L96}Matching Outfits{L02}... Won't you let a brokenhearted man have them?"
+  "en": "That {L96}Matching Set{L02}... Won't you let a brokenhearted man have it?"
  },
  {
   "id": "usual_talk2/30/1",
@@ -1007,7 +1007,7 @@
   "id": "usual_talk2/31/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その{L96}ペアルック{L02}を、\n傷心の僕に譲ってくれないか？",
-  "en": "Those {L96}Matching Outfits{L02}... Won't you let a brokenhearted man have them?"
+  "en": "That {L96}Matching Set{L02}... Won't you let a brokenhearted man have it?"
  },
  {
   "id": "usual_talk2/31/2",
@@ -1101,7 +1101,7 @@
   "id": "usual_talk2/34/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（その{L96}ペアルック{L02}を、\n僕にゆずってくれないか？）",
-  "en": "(Those {L96}Matching Outfits{L02}... Won't you let me have them?)"
+  "en": "(That {L96}Matching Set{L02}... Won't you let me have it?)"
  },
  {
   "id": "usual_talk2/34/1",
@@ -1171,7 +1171,7 @@
   "id": "usual_talk2/35/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（その{L96}ペアルック{L02}を、\n僕にゆずってくれないか？）",
-  "en": "(Those {L96}Matching Outfits{L02}... Won't you let me have them?)"
+  "en": "(That {L96}Matching Set{L02}... Won't you let me have it?)"
  },
  {
   "id": "usual_talk2/35/2",
@@ -1313,7 +1313,7 @@
   "id": "usual_talk2/40/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その{L96}ペアルック{L02}を、\n僕にゆずってくれないか？",
-  "en": "Those {L96}Matching Outfits{L02}... Won't you let me have them?"
+  "en": "That {L96}Matching Set{L02}... Won't you let me have it?"
  },
  {
   "id": "usual_talk2/40/1",
@@ -1377,7 +1377,7 @@
   "id": "usual_talk2/41/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その{L96}ペアルック{L02}を、\n僕にゆずってくれないか？",
-  "en": "Those {L96}Matching Outfits{L02}... Won't you let me have them?"
+  "en": "That {L96}Matching Set{L02}... Won't you let me have it?"
  },
  {
   "id": "usual_talk2/41/2",

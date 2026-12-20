@@ -916,7 +916,7 @@
  {
   "id": "usual_talk3/28/3",
   "jp": "{L96}アイテム辞典{L33}を手に入れた！",
-  "en": "Got the {L96}Item Encyclopedia{L33}!"
+  "en": "Got the {L96}Item Catalog{L33}!"
  },
  {
   "id": "usual_talk3/28/4",
@@ -1053,7 +1053,7 @@
  {
   "id": "usual_talk3/33/2",
   "jp": "{L96}アイテム辞典{L33}を手に入れた！",
-  "en": "Got the {L96}Item Encyclopedia{L33}!"
+  "en": "Got the {L96}Item Catalog{L33}!"
  },
  {
   "id": "usual_talk3/33/3",
@@ -1316,7 +1316,7 @@
  {
   "id": "usual_talk3/48/2",
   "jp": "{L96}アイテム辞典{L33}を手に入れた！",
-  "en": "Got the {L96}Item Encyclopedia{L33}!"
+  "en": "Got the {L96}Item Catalog{L33}!"
  },
  {
   "id": "usual_talk3/48/3",
@@ -3175,7 +3175,7 @@
   "id": "usual_talk3/128/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お前たちが使う装備は\n兜・鎧・こて・靴・飾り・魔宝石の\n６種類に分けられる。",
-  "en": "Your equipment comes in six types: helmets, armor, gauntlets, boots, accessories, and magic gems."
+  "en": "Your equipment comes in six types: helmets, armor, gloves, boots, accessories, and magic gems."
  },
  {
   "id": "usual_talk3/128/1",

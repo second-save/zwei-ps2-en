@@ -2860,7 +2860,7 @@
  {
   "id": "talk2/44/0",
   "jp": "{n00}\n{L33}冒険の翼だ♪",
-  "en": "{n00}\n{L33}It's an Adventurer's Wing♪"
+  "en": "{n00}\n{L33}It's an Adventure Wing♪"
  },
  {
   "id": "talk2/44/1",
@@ -6642,7 +6642,7 @@
   "id": "talk2/174/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『冒険の翼』を使うから\n側にくっついてね！",
-  "en": "I'm using the 'Adventurer's Wing', so stick close to me!"
+  "en": "I'm using the 'Adventure Wing', so stick close to me!"
  },
  {
   "id": "talk2/174/3",
