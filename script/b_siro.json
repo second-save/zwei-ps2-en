@@ -2,121 +2,121 @@
  {
   "id": "b_siro/0/0",
   "jp": "{n00}\n{L33}何か埋まってる…",
-  "en": ""
+  "en": "{n00}\n{L33}Something is set in here..."
  },
  {
   "id": "b_siro/1/0",
   "jp": "{n00}\n{L33}『地』の宝玉は何処だろう？",
-  "en": ""
+  "en": "{n00}\n{L33}Where could the earth orb be?"
  },
  {
   "id": "b_siro/2/0",
   "jp": "{n00}\n{L33}{L96}大地の宝玉{L33}をはめた。",
-  "en": ""
+  "en": "{n00}\n{L33}Set the {L96}Terra Orb{L33} in place."
  },
  {
   "id": "b_siro/3/0",
   "jp": "{n00}\n{L33}{L96}大地の宝玉{L33}を取った。",
-  "en": ""
+  "en": "{n00}\n{L33}Took the {L96}Terra Orb{L33}."
  },
  {
   "id": "b_siro/4/0",
   "jp": "{n00}\n{L33}何か埋まってる…",
-  "en": ""
+  "en": "{n00}\n{L33}Something is set in here..."
  },
  {
   "id": "b_siro/5/0",
   "jp": "{n00}\n{L33}『水』の宝玉は何処だろう？",
-  "en": ""
+  "en": "{n00}\n{L33}Where could the water orb be?"
  },
  {
   "id": "b_siro/6/0",
   "jp": "{n00}\n{L33}{L96}極寒の宝玉{L33}をはめた。",
-  "en": ""
+  "en": "{n00}\n{L33}Set the {L96}Frost Orb{L33} in place."
  },
  {
   "id": "b_siro/7/0",
   "jp": "{n00}\n{L33}{L96}極寒の宝玉{L33}を取った。",
-  "en": ""
+  "en": "{n00}\n{L33}Took the {L96}Frost Orb{L33}."
  },
  {
   "id": "b_siro/8/0",
   "jp": "{n00}\n{L33}何か埋まってる…",
-  "en": ""
+  "en": "{n00}\n{L33}Something is set in here..."
  },
  {
   "id": "b_siro/9/0",
   "jp": "{n00}\n{L33}『火』の宝玉は何処だろう？",
-  "en": ""
+  "en": "{n00}\n{L33}Where could the fire orb be?"
  },
  {
   "id": "b_siro/10/0",
   "jp": "{n00}\n{L33}{L96}灼熱の宝玉{L33}をはめた。",
-  "en": ""
+  "en": "{n00}\n{L33}Set the {L96}Blaze Orb{L33} in place."
  },
  {
   "id": "b_siro/11/0",
   "jp": "{n00}\n{L33}{L96}灼熱の宝玉{L33}を取った。",
-  "en": ""
+  "en": "{n00}\n{L33}Took the {L96}Blaze Orb{L33}."
  },
  {
   "id": "b_siro/12/0",
   "jp": "{n00}\n{L33}何か埋まってる…",
-  "en": ""
+  "en": "{n00}\n{L33}Something is set in here..."
  },
  {
   "id": "b_siro/13/0",
   "jp": "{n00}\n{L33}『風』の宝玉は何処だろう？",
-  "en": ""
+  "en": "{n00}\n{L33}Where could the wind orb be?"
  },
  {
   "id": "b_siro/14/0",
   "jp": "{n00}\n{L33}{L96}疾風の宝玉{L33}をはめた。",
-  "en": ""
+  "en": "{n00}\n{L33}Set the {L96}Gale Orb{L33} in place."
  },
  {
   "id": "b_siro/15/0",
   "jp": "{n00}\n{L33}{L96}疾風の宝玉{L33}を取った。",
-  "en": ""
+  "en": "{n00}\n{L33}Took the {L96}Gale Orb{L33}."
  },
  {
   "id": "b_siro/16/0",
   "jp": "{n00}\n{L33}何か埋まってる…",
-  "en": ""
+  "en": "{n00}\n{L33}Something is set in here..."
  },
  {
   "id": "b_siro/17/0",
   "jp": "{n00}\n{L33}『光』の宝玉は何処だろう？",
-  "en": ""
+  "en": "{n00}\n{L33}Where could the light orb be?"
  },
  {
   "id": "b_siro/18/0",
   "jp": "{n00}\n{L33}{L96}閃光の宝玉{L33}をはめた。",
-  "en": ""
+  "en": "{n00}\n{L33}Set the {L96}Radiance Orb{L33} in place."
  },
  {
   "id": "b_siro/19/0",
   "jp": "{n00}\n{L33}{L96}閃光の宝玉{L33}を取った。",
-  "en": ""
+  "en": "{n00}\n{L33}Took the {L96}Radiance Orb{L33}."
  },
  {
   "id": "b_siro/20/0",
   "jp": "{n00}\n{L33}何か埋まってる…",
-  "en": ""
+  "en": "{n00}\n{L33}Something is set in here..."
  },
  {
   "id": "b_siro/21/0",
   "jp": "{n00}\n{L33}『闇』の宝玉は何処だろう？",
-  "en": ""
+  "en": "{n00}\n{L33}Where could the dark orb be?"
  },
  {
   "id": "b_siro/22/0",
   "jp": "{n00}\n{L33}{L96}暗黒の宝玉{L33}をはめた。",
-  "en": ""
+  "en": "{n00}\n{L33}Set the {L96}Shadow Orb{L33} in place."
  },
  {
   "id": "b_siro/23/0",
   "jp": "{n00}\n{L33}{L96}暗黒の宝玉{L33}を取った。",
-  "en": ""
+  "en": "{n00}\n{L33}Took the {L96}Shadow Orb{L33}."
  }
 ]

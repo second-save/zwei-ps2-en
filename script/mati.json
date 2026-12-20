@@ -3,889 +3,889 @@
   "id": "mati/0/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "奥の神殿に\n行くんじゃないの？",
-  "en": ""
+  "en": "Aren't we going to the shrine out back?"
  },
  {
   "id": "mati/0/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "早く奥の神殿に\n行くわよっ！",
-  "en": ""
+  "en": "Hurry up, we're going to the shrine out back!"
  },
  {
   "id": "mati/1/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "授業があるんだから、\n村の外に出ちゃダメ！",
-  "en": ""
+  "en": "We have our lesson, so no leaving the village!"
  },
  {
   "id": "mati/1/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "しょーがないわね～。",
-  "en": ""
+  "en": "Fine, if I have to."
  },
  {
   "id": "mati/1/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "授業さぼって、\n村の外で遊ぶの？",
-  "en": ""
+  "en": "Skipping our lesson to go play outside the village?"
  },
  {
   "id": "mati/1/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…ちょっと間違えただけだよ。",
-  "en": ""
+  "en": "...I just took a wrong turn, that's all."
  },
  {
   "id": "mati/2/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ああ…\n今日の授業は面白かったなぁ！",
-  "en": ""
+  "en": "Ahh... Today's lesson was so interesting!"
  },
  {
   "id": "mati/2/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ねえねえ\n{n29}もそう思わない？",
-  "en": ""
+  "en": "Hey, {n29}, didn't you think so too?"
  },
  {
   "id": "mati/2/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "べっつにー。\nいつも通り眠かっただけよ。",
-  "en": ""
+  "en": "Whatever~ It put me to sleep, same as always."
  },
  {
   "id": "mati/2/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『注目、春のトレンド！』\nみたいな授業だったら楽しいのに",
-  "en": ""
+  "en": "Now, if it were 'Hot Looks for Spring!' I might've had some fun."
  },
  {
   "id": "mati/2/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ファッション雑誌の\n特集記事じゃないんだから…",
-  "en": ""
+  "en": "It's a lesson, not a feature in a fashion magazine..."
  },
  {
   "id": "mati/2/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}は『†女姫の再来』って\n言われるくらい魔法が得意なんだから\nティアラ姫に思い入れはないの？",
-  "en": ""
+  "en": "You're so good at magic, {n29}, they call you 'the Priestess Princess reborn'. Don't you feel anything for Princess Tiara?"
  },
  {
   "id": "mati/2/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "無い。\nまったくもって。",
-  "en": ""
+  "en": "Nope. Not one bit."
  },
  {
   "id": "mati/2/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "昔の連中がやったことなんて\n今のわたしにはカンケーないし。",
-  "en": ""
+  "en": "Stuff people did ages ago has nothing to do with me."
  },
  {
   "id": "mati/2/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それに、飛行機が飛んでる時代に\n魔法なんて骨董品もいいとこじゃん。",
-  "en": ""
+  "en": "Besides, we've got planes now. Magic's a total antique."
  },
  {
   "id": "mati/2/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ファッションの方が大事よね。",
-  "en": ""
+  "en": "Fashion's way more important."
  },
  {
   "id": "mati/2/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "は～っ、夢がないなぁ～",
-  "en": ""
+  "en": "Sigh... You have no sense of wonder."
  },
  {
   "id": "mati/2/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…あれ……",
-  "en": ""
+  "en": "...Huh...?"
  },
  {
   "id": "mati/3/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "見たことのないヤツね…\n島の外からやってきたのかな？",
-  "en": ""
+  "en": "Never seen him before... Think he's from off the island?"
  },
  {
   "id": "mati/3/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そういえば、あっちの方向って\nボクたちの家くらいしかないよね。",
-  "en": ""
+  "en": "Come to think of it, there's hardly anything that way except our house."
  },
  {
   "id": "mati/3/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "案外、ボクたちに用があったりして。",
-  "en": ""
+  "en": "Maybe he's here to see us."
  },
  {
   "id": "mati/3/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "はっ…もしかして！",
-  "en": ""
+  "en": "Wait... Could it be?!"
  },
  {
   "id": "mati/3/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしの可愛さに目をつけて\nアイドルにスカウトするつもりっ？",
-  "en": ""
+  "en": "He noticed how cute I am, and he's here to make me a star?!"
  },
  {
   "id": "mati/3/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それは無いと思うけど…",
-  "en": ""
+  "en": "I really don't think so..."
  },
  {
   "id": "mati/4/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…通り過ぎちゃった。",
-  "en": ""
+  "en": "...He went right past us."
  },
  {
   "id": "mati/4/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ってことは\n奥の神殿に用があるのかな",
-  "en": ""
+  "en": "So maybe he has business at the shrine out back."
  },
  {
   "id": "mati/4/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちっ、ただの参拝客か。",
-  "en": ""
+  "en": "Tch. Just a tourist."
  },
  {
   "id": "mati/4/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "つまらん。",
-  "en": ""
+  "en": "Boring."
  },
  {
   "id": "mati/4/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なに期待してんの。",
-  "en": ""
+  "en": "What were you hoping for?"
  },
  {
   "id": "mati/4/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あれ、でもそういえば…",
-  "en": ""
+  "en": "Huh, now that I think about it..."
  },
  {
   "id": "mati/4/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どしたの？",
-  "en": ""
+  "en": "What's up?"
  },
  {
   "id": "mati/4/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "次の飛行機が来るのって\nたしか、来週くらいだよね。",
-  "en": ""
+  "en": "The next plane isn't due until about next week, is it?"
  },
  {
   "id": "mati/4/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "外からやって来たとしたら\n…到着の予定が早まったのかな？",
-  "en": ""
+  "en": "If he came from outside... maybe it got here early?"
  },
  {
   "id": "mati/4/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんだと～っ！？",
-  "en": ""
+  "en": "What did you say?!"
  },
  {
   "id": "mati/4/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "こうしちゃいられない。\n早くあの男を追うわよっ！",
-  "en": ""
+  "en": "Then what are we standing around for? After that man, quick!"
  },
  {
   "id": "mati/4/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ど、どうしたの急に？",
-  "en": ""
+  "en": "Wh-what's gotten into you?"
  },
  {
   "id": "mati/4/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}、ニブすぎ！",
-  "en": ""
+  "en": "{n30}, you are SO slow!"
  },
  {
   "id": "mati/4/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "飛行機が来てるってことは\nわたしが頼んだファッション雑誌も\n届いているってことじゃんか～！",
-  "en": ""
+  "en": "If the plane's here, then the fashion magazine I ordered is here, too!"
  },
  {
   "id": "mati/4/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "本当に来ているのか\nあいつに聞いて確かめなきゃ！",
-  "en": ""
+  "en": "I've gotta ask that guy if it really came!"
  },
  {
   "id": "mati/4/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ…そういうことね。",
-  "en": ""
+  "en": "Oh... So that's what this is about."
  },
  {
   "id": "mati/5/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あれ…！",
-  "en": ""
+  "en": "Huh...!"
  },
  {
   "id": "mati/5/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "中から話し声がする。",
-  "en": ""
+  "en": "I hear voices inside."
  },
  {
   "id": "mati/5/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なんだか\n言い争ってるみたいね。",
-  "en": ""
+  "en": "Sounds like they're arguing."
  },
  {
   "id": "mati/6/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "んーっ…\n陽当たり良好、気分爽快！",
-  "en": ""
+  "en": "Mmm... Sunny spot, sunny mood!"
  },
  {
   "id": "mati/6/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、今日は特にいい天気だね。",
-  "en": ""
+  "en": "Yes, the weather's especially nice today."
  },
  {
   "id": "mati/6/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "見て、セルプ廃㈹が\nスゴク近くに見えるよ。",
-  "en": ""
+  "en": "Look, Serp Mine seems so close from here."
  },
  {
   "id": "mati/7/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふわぁ～っ…",
-  "en": ""
+  "en": "Yaaawn..."
  },
  {
   "id": "mati/7/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ここって、冒険のあいまの\n休息タイムにはもってこいね。",
-  "en": ""
+  "en": "This is the perfect spot for a break between adventures."
  },
  {
   "id": "mati/7/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、夏は木陰が涼しいし\n冬は日射しがポカポカだよね。",
-  "en": ""
+  "en": "Yeah. The shade's cool in summer, and the sun's nice and warm in winter."
  },
  {
   "id": "mati/7/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ねぇ、{n29}。",
-  "en": ""
+  "en": "Hey, {n29}."
  },
  {
   "id": "mati/7/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "父さん母さんとここで\nピクニックしたこと覚えてる？",
-  "en": ""
+  "en": "Do you remember having picnics here with Mom and Dad?"
  },
  {
   "id": "mati/7/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ぐー…",
-  "en": ""
+  "en": "Zzz..."
  },
  {
   "id": "mati/7/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…って寝ないでよ。",
-  "en": ""
+  "en": "...Hey, don't fall asleep."
  },
  {
   "id": "mati/7/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "だって、気持ちいいんだもん。\n眠くもなるわよ。",
-  "en": ""
+  "en": "But it feels so good here. Who wouldn't get sleepy?"
  },
  {
   "id": "mati/7/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほら、鳥だって\nあんなに気持ち良さそうに…",
-  "en": ""
+  "en": "See, even that bird looks like it's having a great time..."
  },
  {
   "id": "mati/9/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あれは…鳥じゃないよ。",
-  "en": ""
+  "en": "That's... not a bird."
  },
  {
   "id": "mati/9/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "マイルズさんの飛行機だ！",
-  "en": ""
+  "en": "It's Miles's plane!"
  },
  {
   "id": "mati/9/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おお、定期便の到着ね。",
-  "en": ""
+  "en": "Ooh, the mail plane's here."
  },
  {
   "id": "mati/9/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ようやく、わたしの\nファッション雑誌が届いたか。",
-  "en": ""
+  "en": "My fashion magazine, at long last."
  },
  {
   "id": "mati/9/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…あ、あれ？\n飛び方がおかしいよ！",
-  "en": ""
+  "en": "...H-huh? It's flying funny!"
  },
  {
   "id": "mati/10/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おお…",
-  "en": ""
+  "en": "Whoa..."
  },
  {
   "id": "mati/10/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "た、大変だ。\n墜落しちゃったよ！",
-  "en": ""
+  "en": "Oh, no! It crashed!"
  },
  {
   "id": "mati/10/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}行くわよ！",
-  "en": ""
+  "en": "{n30}, let's move!"
  },
  {
   "id": "mati/10/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、マイルズさんが心配だ！\n助けなきゃ！",
-  "en": ""
+  "en": "Right, I'm worried about Miles! We have to help him!"
  },
  {
   "id": "mati/10/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしの\nファッション雑誌～！",
-  "en": ""
+  "en": "My fashion magazine!!"
  },
  {
   "id": "mati/10/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱり…",
-  "en": ""
+  "en": "I knew it..."
  },
  {
   "id": "mati/10/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "とほほ。",
-  "en": ""
+  "en": "Oh, brother."
  },
  {
   "id": "mati/11/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あら。\n{n29}と{n30}じゃない。",
-  "en": ""
+  "en": "Oh! If it isn't {n29} and {n30}."
  },
  {
   "id": "mati/11/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "チェリパさん。\nこんにちは。",
-  "en": ""
+  "en": "Hello, Cheripa."
  },
  {
   "id": "mati/11/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちわ～す。",
-  "en": ""
+  "en": "Heya."
  },
  {
   "id": "mati/11/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "神像探し、頑張ってるみたいね。",
-  "en": ""
+  "en": "Still hard at work hunting for those idols, I see!"
  },
  {
   "id": "mati/11/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうそう、地震があったけど\nあんたたちは大丈夫だったの？",
-  "en": ""
+  "en": "Oh, and that earthquake! Were you two all right?"
  },
  {
   "id": "mati/11/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あ、あはは…\n平気に決まってるでしょ…",
-  "en": ""
+  "en": "A-ahaha... Of course we were..."
  },
  {
   "id": "mati/11/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "こ、この{n29}さんが\nあの程度でビビるわけないじゃん。",
-  "en": ""
+  "en": "L-like the great {n29} would be scared of a little thing like that."
  },
  {
   "id": "mati/11/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（強がり言っちゃって…）",
-  "en": ""
+  "en": "(Always acting tough...)"
  },
  {
   "id": "mati/11/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ところで、チェリパさんは\n買物にでも行ってたんですか？",
-  "en": ""
+  "en": "By the way, Cheripa, were you out shopping?"
  },
  {
   "id": "mati/11/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたし？\n奥の神殿に行ってたのよ。",
-  "en": ""
+  "en": "Me? Oh, I went to the shrine out back."
  },
  {
   "id": "mati/11/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ずっと昔から閉まっていた\nもう１つの扉が開いたらしくてね。",
-  "en": ""
+  "en": "Guess what! They say the other door, the one that's been shut for ages, came open!"
  },
  {
   "id": "mati/11/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もう１つの扉…\nそれって入口の右側にあった？",
-  "en": ""
+  "en": "The other door... You mean the one to the right of the entrance?"
  },
  {
   "id": "mati/11/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ええ、地震の影響みたい。",
-  "en": ""
+  "en": "That's the one! It must have been the quake."
  },
  {
   "id": "mati/11/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "立てつけが悪かったのが\n揺れて良くなったのかしら？",
-  "en": ""
+  "en": "Maybe it was just stuck, and a good shake fixed it?"
  },
  {
   "id": "mati/11/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そんな簡単な…",
-  "en": ""
+  "en": "It can't be that simple..."
  },
  {
   "id": "mati/11/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "番人のポールが言ってたけど\n壁とか崩れて、中は危ないみたい。",
-  "en": ""
+  "en": "Paul, the keeper, says the walls have come down and it's dangerous in there."
  },
  {
   "id": "mati/11/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "片付けが終わるまで\n立入禁止だって追い返されたわ。",
-  "en": ""
+  "en": "No one's allowed in until it's cleaned up, he said. And he sent me packing!"
  },
  {
   "id": "mati/11/17",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ケチくさいったらありゃしない。",
-  "en": ""
+  "en": "What a spoilsport, I tell you."
  },
  {
   "id": "mati/11/18",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふーん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "mati/11/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも、ここ最近\nニュースに事欠かないわよね。",
-  "en": ""
+  "en": "But you know, there's been no shortage of news lately!"
  },
  {
   "id": "mati/11/20",
   "head": "{L03}{n20}\n{L02}",
   "jp": "盗難事件に、飛行機の墜落事故。\nそして今回の地震さわぎ…",
-  "en": ""
+  "en": "A robbery, a plane crash, and now this earthquake..."
  },
  {
   "id": "mati/11/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あーん、どのニュースを\n伝えたらいいのか迷っちゃう！",
-  "en": ""
+  "en": "Ooh, so much news! I can't decide what to spread first!"
  },
  {
   "id": "mati/11/22",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…あ、いっけない。\nお店の手伝いがあるんだった。",
-  "en": ""
+  "en": "...Oh, silly me! I'm supposed to be helping out at the tavern."
  },
  {
   "id": "mati/11/23",
   "head": "{L03}{n20}\n{L02}",
   "jp": "各ニュースの続報は\n集まりしだい知らせるわね。",
-  "en": ""
+  "en": "I'll keep you posted on all the latest, the minute I hear it!"
  },
  {
   "id": "mati/11/24",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それじゃーね☆",
-  "en": ""
+  "en": "Bye now!☆"
  },
  {
   "id": "mati/11/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ピピロ、どう思う？",
-  "en": ""
+  "en": "Pipiro, what do you think?"
  },
  {
   "id": "mati/11/26",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あからさまに怪しいわね。",
-  "en": ""
+  "en": "Fishy. Super fishy."
  },
  {
   "id": "mati/11/27",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あの、不精者のポールが\n片付けるっていうのも変だし。",
-  "en": ""
+  "en": "That slacker Paul, cleaning up? Something's off."
  },
  {
   "id": "mati/11/28",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん、確かに…",
-  "en": ""
+  "en": "Hmm, you're right..."
  },
  {
   "id": "mati/11/29",
   "head": "{L34}{n30}\n{L33}",
   "jp": "同じ不精者のピピロが言うと\n説得力があるなぁ。",
-  "en": ""
+  "en": "Coming from a fellow slacker, Pipiro, that's pretty convincing."
  },
  {
   "id": "mati/11/30",
   "head": "{L35}{n29}\n{L33}",
   "jp": "殴るわよ、杖で。",
-  "en": ""
+  "en": "I'll hit you. With my staff."
  },
  {
   "id": "mati/12/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ホントだ、開いている…",
-  "en": ""
+  "en": "It's true, it's open..."
  },
  {
   "id": "mati/12/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ポールも居ないじゃん。",
-  "en": ""
+  "en": "And Paul's not around."
  },
  {
   "id": "mati/12/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ラッキー、入ってみよ？",
-  "en": ""
+  "en": "Lucky us! Let's go in."
  },
  {
   "id": "mati/12/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "いいのかなあ…",
-  "en": ""
+  "en": "Are you sure we should...?"
  },
  {
   "id": "mati/13/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "うん…大丈夫。\n疲れて眠っているだけみたい。",
-  "en": ""
+  "en": "There... She's fine. She's just worn out and sleeping."
  },
  {
   "id": "mati/13/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "じきに目を覚ますと思うわ。",
-  "en": ""
+  "en": "I'm sure she'll wake up before long."
  },
  {
   "id": "mati/13/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ホッ…良かった。",
-  "en": ""
+  "en": "Whew... That's a relief."
  },
  {
   "id": "mati/13/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "それにしても…",
-  "en": ""
+  "en": "All the same..."
  },
  {
   "id": "mati/13/4",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ダンジョンで倒れていたのを\nあなた達が見つけたんですって？",
-  "en": ""
+  "en": "You two found her collapsed in a dungeon, you say?"
  },
  {
   "id": "mati/13/5",
   "head": "{L03}{n21}\n{L02}",
   "jp": "空から降りてきた遺跡といい…\n不思議なこともあるものねぇ。",
-  "en": ""
+  "en": "First those ruins come down from the sky, and now this... It's all so strange."
  },
  {
   "id": "mati/13/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そうですね…あはは。",
-  "en": ""
+  "en": "Y-yes, it is... Ahaha."
  },
  {
   "id": "mati/13/7",
   "head": "{L03}{n21}\n{L02}",
   "jp": "でも、不思議な雰囲気の女性ね。",
-  "en": ""
+  "en": "There's something mysterious about her, though."
  },
  {
   "id": "mati/13/8",
   "head": "{L03}{n21}\n{L02}",
   "jp": "着ている服も可憐で…\nパーティ用のドレスみたい。",
-  "en": ""
+  "en": "And what a lovely outfit... It's like a party dress."
  },
  {
   "id": "mati/13/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それは同感。\nいい生地を使ってそうだわ。",
-  "en": ""
+  "en": "No kidding. That's some quality fabric."
  },
  {
   "id": "mati/13/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "姫っていうだけあるな～。",
-  "en": ""
+  "en": "Guess that's a princess for you."
  },
  {
   "id": "mati/13/11",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ヒメ？",
-  "en": ""
+  "en": "Princess?"
  },
  {
   "id": "mati/13/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お、しまった。",
-  "en": ""
+  "en": "Oops."
  },
  {
   "id": "mati/13/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えっと、その…",
-  "en": ""
+  "en": "Um, er..."
  },
  {
   "id": "mati/13/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ひ、悲鳴を上げるほど\n素敵なドレスって言ったんだよね？",
-  "en": ""
+  "en": "P-priceless! She said the dress looks priceless! Right?"
  },
  {
   "id": "mati/13/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あ、それそれ☆",
-  "en": ""
+  "en": "Yeah, what he said!☆"
  },
  {
   "id": "mati/13/16",
   "head": "{L03}{n21}\n{L02}",
   "jp": "まあいいけど…",
-  "en": ""
+  "en": "Well, if you say so..."
  },
  {
   "id": "mati/13/17",
   "head": "{L03}{n21}\n{L02}",
   "jp": "私はこれで失礼するわね。\n何かあったら来てちょうだい。",
-  "en": ""
+  "en": "I'll be on my way, then. Come and get me if anything happens."
  },
  {
   "id": "mati/13/18",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほ～い。",
-  "en": ""
+  "en": "Okaaay."
  },
  {
   "id": "mati/13/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ありがとう、ピーチャムさん。",
-  "en": ""
+  "en": "Thank you very much, Peacham."
  },
  {
   "id": "mati/13/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ふう…",
-  "en": ""
+  "en": "Whew..."
  },
  {
   "id": "mati/13/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}～、頼むよ～。",
-  "en": ""
+  "en": "C'mon, {n29}... Give me a break."
  },
  {
   "id": "mati/13/22",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まあまあ。",
-  "en": ""
+  "en": "Relax, relax."
  },
  {
   "id": "mati/13/23",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}のダジャレで\n切り抜けたからいいじゃん。",
-  "en": ""
+  "en": "Your dumb pun saved us, didn't it, {n30}?"
  },
  {
   "id": "mati/13/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ダジャレじゃないってば…",
-  "en": ""
+  "en": "It wasn't a pun..."
  },
  {
   "id": "mati/13/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それより、この人から\n色々と話を聞きたいんだけど…",
-  "en": ""
+  "en": "Anyway, there's so much I want to ask her..."
  },
  {
   "id": "mati/13/26",
   "head": "{L34}{n30}\n{L33}",
   "jp": "空から降りてきた\n遺跡の島も気になるし…\nパラディス…さんの事だって…",
-  "en": ""
+  "en": "Like that island of ruins that came down from the sky... and about Paradys..."
  },
  {
   "id": "mati/13/27",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、目が醒めるまで\n待ってみるしかないでしょ。",
-  "en": ""
+  "en": "Well, all we can do is wait till she wakes up."
  },
  {
   "id": "mati/13/28",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それより、{n30}。\n重要なことを忘れていない？",
-  "en": ""
+  "en": "Never mind that, {n30}. Aren't you forgetting something important?"
  },
  {
   "id": "mati/13/29",
   "head": "{L34}{n30}\n{L33}",
   "jp": "重要なこと？",
-  "en": ""
+  "en": "Something important?"
  },
  {
   "id": "mati/13/30",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ニブいわね～。\n全部の神像が集まったじゃない。",
-  "en": ""
+  "en": "You're so slow. We've got all the idols now!"
  },
  {
   "id": "mati/13/31",
   "head": "{L35}{n29}\n{L33}",
   "jp": "とっとと祭壇に戻して\nプシュケから報奨金を頂くわよ。",
-  "en": ""
+  "en": "Let's stick them back on the altar and collect our reward from Psyche."
  },
  {
   "id": "mati/13/32",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、忘れてた…",
-  "en": ""
+  "en": "Oh, I forgot..."
  },
  {
   "id": "mati/13/33",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだね。\n神像を祭壇に戻しに行こうか。",
-  "en": ""
+  "en": "You're right. Let's go and return the idols to the altar."
  },
  {
   "id": "mati/14/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あ…",
-  "en": ""
+  "en": "Ah..."
  },
  {
   "id": "mati/14/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…起きたんですか！？",
-  "en": ""
+  "en": "...You're awake?!"
  },
  {
   "id": "mati/14/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "眠り姫のお目覚めね。",
-  "en": ""
+  "en": "Sleeping Beauty's up."
  },
  {
   "id": "mati/15/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなた方は…\nエスピナ神殿にいた方々ですね。",
-  "en": ""
+  "en": "You are... the two who were in Espina Temple."
  },
  {
   "id": "mati/15/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "は、はい…",
-  "en": ""
+  "en": "Y-yes..."
  },
  {
   "id": "mati/15/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボクの名前は\n{n30}っていいます。",
-  "en": ""
+  "en": "My name is {n30}."
  },
  {
   "id": "mati/15/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたし、{n29}。",
-  "en": ""
+  "en": "I'm {n29}."
  },
  {
   "id": "mati/15/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "調子はどう？\nお腹とか空いてない？",
-  "en": ""
+  "en": "How're you feeling? Are you hungry?"
  },
  {
   "id": "mati/15/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "はい、先ほど\n宿の方にスープを頂きました。",
-  "en": ""
+  "en": "No, thank you. The people of the inn kindly gave me some soup."
  },
  {
   "id": "mati/15/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここは…プック村ですか？",
-  "en": ""
+  "en": "Is this... Puck Village?"
  },
  {
   "id": "mati/15/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうですけど…\n村のこと、ご存じなんですか？",
-  "en": ""
+  "en": "Yes, it is... Do you know our village?"
  },
  {
   "id": "mati/15/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（…５００年前には\n無かったって聞いてるけど…）",
-  "en": ""
+  "en": "(...I heard it wasn't here 500 years ago...)"
  },
  {
   "id": "mati/15/9",
@@ -897,91 +897,91 @@
   "id": "mati/15/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "この５００年…\nわたくしは夢を見ていました。",
-  "en": ""
+  "en": "These 500 years... I have been dreaming."
  },
  {
   "id": "mati/15/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "果てることのない永劫の夢を。",
-  "en": ""
+  "en": "An eternal dream, without end."
  },
  {
   "id": "mati/15/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その夢の中で、幾つかのことを\nおぼろげに知ることができました。",
-  "en": ""
+  "en": "Within that dream, I came to know a few things, if only dimly."
  },
  {
   "id": "mati/15/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "このアルジェスの地に\n平和で暖かい村が出来たことも…",
-  "en": ""
+  "en": "That a peaceful, warm-hearted village had grown up here on Arges..."
  },
  {
   "id": "mati/15/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたくしの生まれた国が滅びて\n活気のある文明が生まれたことも…",
-  "en": ""
+  "en": "That the land of my birth had fallen, and a lively new civilization had arisen..."
  },
  {
   "id": "mati/15/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それじゃ…",
-  "en": ""
+  "en": "Well, then..."
  },
  {
   "id": "mati/15/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱりあなたは…",
-  "en": ""
+  "en": "You really are..."
  },
  {
   "id": "mati/15/17",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…申し遅れました。",
-  "en": ""
+  "en": "...Forgive me. I have not introduced myself."
  },
  {
   "id": "mati/15/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたくしの名前は\nティアラ・エル・ヴァレンス。",
-  "en": ""
+  "en": "My name is Tiara El Valence."
  },
  {
   "id": "mati/15/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "《神聖王国》の第２王女にして\n女神アプリエスに仕える†女です。",
-  "en": ""
+  "en": "I am the second princess of the Holy Kingdom, and a priestess in the service of the Goddess Aplieste."
  },
  {
   "id": "mati/16/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…そうですか。",
-  "en": ""
+  "en": "...I see."
  },
  {
   "id": "mati/16/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私を目覚めさせるために\nパラディス様はそんなことを…",
-  "en": ""
+  "en": "So Paradys did all that in order to wake me..."
  },
  {
   "id": "mati/16/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの、ちょっといいですか？",
-  "en": ""
+  "en": "Um, may I ask you something?"
  },
  {
   "id": "mati/16/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どうして、ティアラさんは\nあんな所で眠っていたんですか？",
-  "en": ""
+  "en": "Why were you sleeping in a place like that, Tiara?"
  },
  {
   "id": "mati/16/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "コルベットってやつは\n『人柱』とか言ってたけど…",
-  "en": ""
+  "en": "That Corvette said something about a 'human pillar'..."
  },
  {
   "id": "mati/16/5",
@@ -993,37 +993,37 @@
   "id": "mati/16/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "５００年前、パラディス様が\n石化の呪いにかけられたあと…",
-  "en": ""
+  "en": "500 years ago, after Paradys was struck by the curse of petrification..."
  },
  {
   "id": "mati/16/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "魔王ヴェスパーは、すぐにでも\n復活しそうな兆しを見せました。",
-  "en": ""
+  "en": "The Demon Lord Vesper showed signs that he would soon revive."
  },
  {
   "id": "mati/16/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そこで、わたくしは…\nパラディス様を他の方々に任せて\n大がかりな儀式を行ったのです。",
-  "en": ""
+  "en": "And so I... I left Paradys in the care of others and performed a great ritual."
  },
  {
   "id": "mati/16/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "アルジェスの地に仕掛けられた\n６つの封印を利用して\n魔王を天空に封じこめる儀式…",
-  "en": ""
+  "en": "It drew on the six seals laid across the land of Arges to confine the Demon Lord in the heavens..."
  },
  {
   "id": "mati/16/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたくしは、最後の封印となって\n眠りにつくことになりました。",
-  "en": ""
+  "en": "I myself became the last seal, and fell into a deep sleep."
  },
  {
   "id": "mati/16/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "エスピナ神殿の最奥で…",
-  "en": ""
+  "en": "In the innermost chamber of Espina Temple..."
  },
  {
   "id": "mati/16/12",
@@ -1035,199 +1035,199 @@
   "id": "mati/16/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうか…",
-  "en": ""
+  "en": "So that's it..."
  },
  {
   "id": "mati/16/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "今なら、パラディスさんが\n封印を解いた理由がわかるよ。",
-  "en": ""
+  "en": "Now I understand why Paradys undid the seals."
  },
  {
   "id": "mati/16/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "たとえ魔王が復活してしまっても\nティアラさんのことを\n解放せずにはいられなかったんだ。",
-  "en": ""
+  "en": "Even if it meant reviving the Demon Lord, he just couldn't leave you like that, Tiara."
  },
  {
   "id": "mati/16/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そのかわり魔王が復活したら\n命を賭けて戦うと覚悟していた…",
-  "en": ""
+  "en": "And if the Demon Lord did come back, he was ready to fight him with his life..."
  },
  {
   "id": "mati/16/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ねえ、{n29}。",
-  "en": ""
+  "en": "Hey, {n29}."
  },
  {
   "id": "mati/16/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱり、聖騎士パラディスは\nボクが憧れた通りの人だったよ。",
-  "en": ""
+  "en": "Holy Knight Paradys really is the man I always looked up to."
  },
  {
   "id": "mati/16/19",
   "head": "{L35}{n29}\n{L33}",
   "jp": "嬉しそうな顔しちゃって。",
-  "en": ""
+  "en": "Look at that grin on your face."
  },
  {
   "id": "mati/16/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "でもまあ…良かったじゃん？",
-  "en": ""
+  "en": "But, well... good for you, I guess."
  },
  {
   "id": "mati/16/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん！",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "mati/16/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "パラディスさんは\n魔王がいる場所に向かった…",
-  "en": ""
+  "en": "Paradys went to where the Demon Lord is..."
  },
  {
   "id": "mati/16/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それって、空から降りてきた\n巨大な遺跡のことですよね？",
-  "en": ""
+  "en": "That means the giant ruins that came down from the sky, doesn't it?"
  },
  {
   "id": "mati/16/24",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…はい。",
-  "en": ""
+  "en": "...Yes."
  },
  {
   "id": "mati/16/25",
   "head": "{L03}{n20}\n{L02}",
   "jp": "幻の大地《{L96}セルペンティナ{L02}》…",
-  "en": ""
+  "en": "The Mythical Land {L96}Serpentina{L02}..."
  },
  {
   "id": "mati/16/26",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かつて神聖王国の始祖が\n悪魔に対抗するために築いた\n魔法要塞…",
-  "en": ""
+  "en": "A magic fortress, built long ago by the founder of the Holy Kingdom to stand against the demons..."
  },
  {
   "id": "mati/16/27",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そして魔王ヴェスパーとの\n最後の戦いが行なわれた地です。",
-  "en": ""
+  "en": "It is also where we fought our final battle against the Demon Lord Vesper."
  },
  {
   "id": "mati/16/28",
   "head": "{L34}{n30}\n{L33}",
   "jp": "幻の大地《セルペンティナ》…",
-  "en": ""
+  "en": "The Mythical Land Serpentina..."
  },
  {
   "id": "mati/16/29",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…ボクも行きます！\n魔王復活を食い止めるために！",
-  "en": ""
+  "en": "...I'm going, too! I have to stop the Demon Lord from reviving!"
  },
  {
   "id": "mati/16/30",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それから…\nパラディスさんを手伝うために！",
-  "en": ""
+  "en": "And... I want to help Paradys!"
  },
  {
   "id": "mati/16/31",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、しょーがないか。\nこうなったら\n{n30}は止まらないし…",
-  "en": ""
+  "en": "Oh well, what can you do? Once {n30} gets like this, there's no stopping him..."
  },
  {
   "id": "mati/16/32",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしも手伝ってあげる。",
-  "en": ""
+  "en": "I'll help, too."
  },
  {
   "id": "mati/16/33",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ありがとう…{n29}。",
-  "en": ""
+  "en": "Thank you... {n29}."
  },
  {
   "id": "mati/16/34",
   "head": "{L35}{n29}\n{L33}",
   "jp": "この貸しは高くつくわよ。",
-  "en": ""
+  "en": "You're gonna owe me big for this."
  },
  {
   "id": "mati/16/35",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ところで…\nどうやって行くの？",
-  "en": ""
+  "en": "So anyway... how do we get there?"
  },
  {
   "id": "mati/16/36",
   "head": "{L35}{n29}\n{L33}",
   "jp": "テレポートも使えないのに\nあんな場所まで登れないわよ？",
-  "en": ""
+  "en": "We can't teleport, and there's no way we're climbing up to a place like that."
  },
  {
   "id": "mati/16/37",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あっ…そうか。",
-  "en": ""
+  "en": "Oh... Good point."
  },
  {
   "id": "mati/16/38",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの、パラディスさんは\nどうやって移動したんですか？",
-  "en": ""
+  "en": "Um, how did Paradys get there?"
  },
  {
   "id": "mati/16/39",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やっぱりテレポートを使って？",
-  "en": ""
+  "en": "He teleported, right?"
  },
  {
   "id": "mati/16/40",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いいえ…",
-  "en": ""
+  "en": "No..."
  },
  {
   "id": "mati/16/41",
   "head": "{L03}{n20}\n{L02}",
   "jp": "《セルペンティナ》は\n特殊な結界に包まれています。",
-  "en": ""
+  "en": "Serpentina is wrapped in a special barrier."
  },
  {
   "id": "mati/16/42",
   "head": "{L03}{n20}\n{L02}",
   "jp": "転位術を使ったとしても\n弾かれてしまうだけでしょう。",
-  "en": ""
+  "en": "Even if you were to use translocation magic, you would only be thrown back."
  },
  {
   "id": "mati/16/43",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おそらく、パラディス様は\n『門』を開いたに違いありません。",
-  "en": ""
+  "en": "Paradys must surely have opened the 'gate'."
  },
  {
   "id": "mati/16/44",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『門』…\nつまりワープゲートのことね。",
-  "en": ""
+  "en": "The 'gate'... You mean a warp gate."
  },
  {
   "id": "mati/16/45",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それって…\nボクたちにも使えますか？",
-  "en": ""
+  "en": "So... could we use it, too?"
  },
  {
   "id": "mati/16/46",
@@ -1239,31 +1239,31 @@
   "id": "mati/16/47",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その必要はありません。",
-  "en": ""
+  "en": "There is no need for that."
  },
  {
   "id": "mati/16/48",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そろそろ、わたくしは\nエスピナ神殿に戻ります。",
-  "en": ""
+  "en": "It is time I returned to Espina Temple."
  },
  {
   "id": "mati/16/49",
   "head": "{L03}{n20}\n{L02}",
   "jp": "親切にしていただいて…\n本当にありがとうございました。",
-  "en": ""
+  "en": "You have been so kind to me... I truly thank you."
  },
  {
   "id": "mati/16/50",
   "head": "{L34}{n30}\n{L33}",
   "jp": "戻るって、まさか…",
-  "en": ""
+  "en": "Returned? You don't mean..."
  },
  {
   "id": "mati/16/51",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…魔王を封じるために\nまた眠りにつくってこと？",
-  "en": ""
+  "en": "...You're going back to sleep to seal the Demon Lord?"
  },
  {
   "id": "mati/16/52",
@@ -1275,103 +1275,103 @@
   "id": "mati/16/53",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ダ、ダメですよ、そんなの！",
-  "en": ""
+  "en": "N-no! You can't do that!"
  },
  {
   "id": "mati/16/54",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それが女神に仕える\n†女としての使命ですから…",
-  "en": ""
+  "en": "It is my duty as a priestess who serves the Goddess..."
  },
  {
   "id": "mati/16/55",
   "head": "{L03}{n20}\n{L02}",
   "jp": "パラディス様は、かつての戦いで\n力の大半を失ってしまいました。",
-  "en": ""
+  "en": "Paradys lost most of his power in that battle long ago."
  },
  {
   "id": "mati/16/56",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その状態で魔王と戦っても\nおそらく勝ち目はありません…",
-  "en": ""
+  "en": "If he faces the Demon Lord as he is now, I fear he has no hope of winning..."
  },
  {
   "id": "mati/16/57",
   "head": "{L03}{n20}\n{L02}",
   "jp": "しかし今なら、まだ間に合います。",
-  "en": ""
+  "en": "But there is still time."
  },
  {
   "id": "mati/16/58",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私が、自分の使命さえ果たせば…",
-  "en": ""
+  "en": "If only I fulfill my duty..."
  },
  {
   "id": "mati/16/59",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…アホくさ。",
-  "en": ""
+  "en": "...That's so dumb."
  },
  {
   "id": "mati/16/60",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『†女姫』っていうから\nどんな凄い人かと思ってたけど。",
-  "en": ""
+  "en": "And here I thought the 'Priestess Princess' would be somebody amazing."
  },
  {
   "id": "mati/16/61",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ここまで救いようのない\nお馬鹿さんだとは思わなかった。",
-  "en": ""
+  "en": "I never figured she'd be such a hopeless dummy."
  },
  {
   "id": "mati/16/62",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ちょ、ちょっと{n29}～。",
-  "en": ""
+  "en": "H-hey, {n29}..."
  },
  {
   "id": "mati/16/63",
   "head": "{L35}{n29}\n{L33}",
   "jp": "使命、使命ってね～。\nいい加減にしなさいよね。",
-  "en": ""
+  "en": "Duty, duty, duty. Give it a rest already."
  },
  {
   "id": "mati/16/64",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんた、マスク男の気持ちを\n一度でも想像してみたことある？",
-  "en": ""
+  "en": "Have you ever once thought about how Mask Guy feels?"
  },
  {
   "id": "mati/16/65",
   "head": "{L03}{n20}\n{L02}",
   "jp": "マ、マスク男…？",
-  "en": ""
+  "en": "M-Mask Guy...?"
  },
  {
   "id": "mati/16/66",
   "head": "{L35}{n29}\n{L33}",
   "jp": "パラディスのことよ！",
-  "en": ""
+  "en": "I mean Paradys!"
  },
  {
   "id": "mati/16/67",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…大切な人が、自らを犠牲に\n平和を守るため眠りについた。",
-  "en": ""
+  "en": "...Someone he cared about sacrificed herself and went to sleep to keep the peace."
  },
  {
   "id": "mati/16/68",
   "head": "{L35}{n29}\n{L33}",
   "jp": "しかも自分が知らないうちに…",
-  "en": ""
+  "en": "And she did it without him even knowing..."
  },
  {
   "id": "mati/16/69",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そりゃ、魔王が㌃ったとしても\n助けたくなるってもんでしょ。",
-  "en": ""
+  "en": "Of course he'd want to save you, Demon Lord or no Demon Lord."
  },
  {
   "id": "mati/16/70",
@@ -1383,43 +1383,43 @@
   "id": "mati/16/71",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それに…\nわたしたちにだって失礼よ。",
-  "en": ""
+  "en": "Besides... it's an insult to us, too."
  },
  {
   "id": "mati/16/72",
   "head": "{L35}{n29}\n{L33}",
   "jp": "確かに、あんたが眠りにつけば\n魔王は封じられるかもしんない…",
-  "en": ""
+  "en": "Sure, if you go to sleep, maybe the Demon Lord gets sealed..."
  },
  {
   "id": "mati/16/73",
   "head": "{L35}{n29}\n{L33}",
   "jp": "でも、そうなったら\nわたしたちの立場はどうなるの？",
-  "en": ""
+  "en": "But where does that leave us?"
  },
  {
   "id": "mati/16/74",
   "head": "{L35}{n29}\n{L33}",
   "jp": "誰かを犠牲にして\n平気な顔で暮らせるような\n恥知らずなヤツになれってこと？",
-  "en": ""
+  "en": "You want us to be the kind of shameless creeps who sacrifice somebody and then go on living like it's nothing?"
  },
  {
   "id": "mati/16/75",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…あ……",
-  "en": ""
+  "en": "...Oh..."
  },
  {
   "id": "mati/16/76",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんたは、５００年もの間、\n失礼なことをやってきたわけ。",
-  "en": ""
+  "en": "You've been insulting people for 500 years straight."
  },
  {
   "id": "mati/16/77",
   "head": "{L35}{n29}\n{L33}",
   "jp": "しこたま眠ってたんだから\nそろそろ目を覚ましなさいよね。",
-  "en": ""
+  "en": "You've slept plenty. Time to wake up already."
  },
  {
   "id": "mati/16/78",
@@ -1431,390 +1431,390 @@
   "id": "mati/16/79",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{n29}さんの\n言う通りかもしれません。",
-  "en": ""
+  "en": "Perhaps you are right, {n29}."
  },
  {
   "id": "mati/16/80",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたくしは…\n勘違いをしていたようです。",
-  "en": ""
+  "en": "It seems that I... was mistaken."
  },
  {
   "id": "mati/16/81",
   "head": "{L03}{n20}\n{L02}",
   "jp": "たしかに…\n大馬鹿者ですわね。",
-  "en": ""
+  "en": "Indeed... I have been a great fool."
  },
  {
   "id": "mati/16/82",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お馬鹿さんよ。\nあの、マスク男を含めてね。",
-  "en": ""
+  "en": "A great big dummy. And that goes for Mask Guy, too."
  },
  {
   "id": "mati/16/83",
   "head": "{L35}{n29}\n{L33}",
   "jp": "でも、そんなお馬鹿さんに\nわたしたちは大きな借りがある。",
-  "en": ""
+  "en": "But we owe you two dummies big time."
  },
  {
   "id": "mati/16/84",
   "head": "{L35}{n29}\n{L33}",
   "jp": "５００年前から今日まで\n平和を守ってくれた借りがね。",
-  "en": ""
+  "en": "You kept the peace from 500 years ago right up to today."
  },
  {
   "id": "mati/16/85",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ここらで返させてもらうわよ？",
-  "en": ""
+  "en": "So we're paying you back. Starting now. Got it?"
  },
  {
   "id": "mati/16/86",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}ってば…もう。",
-  "en": ""
+  "en": "Oh, {n29}... Honestly."
  },
  {
   "id": "mati/16/87",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ホント、素直じゃないんだから。",
-  "en": ""
+  "en": "You just can't say what you really feel, can you?"
  },
  {
   "id": "mati/16/88",
   "head": "{L35}{n29}\n{L33}",
   "jp": "フンだ、うっさい。",
-  "en": ""
+  "en": "Hmph. Shut up."
  },
  {
   "id": "mati/16/89",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…ふふ……",
-  "en": ""
+  "en": "...Hee hee..."
  },
  {
   "id": "mati/16/90",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…５００年後の人々が\nこんなに明るくて強いなんて。",
-  "en": ""
+  "en": "...To think that people 500 years on would be so bright and so strong."
  },
  {
   "id": "mati/16/91",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたくしも…\n希望を信じてみたくなりました。",
-  "en": ""
+  "en": "I, too... find that I would like to believe in hope."
  },
  {
   "id": "mati/16/92",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…{n29}さん、{n30}さん。",
-  "en": ""
+  "en": "...{n29}. {n30}."
  },
  {
   "id": "mati/16/93",
   "head": "{L03}{n20}\n{L02}",
   "jp": "《セルペンティナ》に\n登る方法をお教えします。",
-  "en": ""
+  "en": "I will tell you how to ascend to Serpentina."
  },
  {
   "id": "mati/16/94",
   "head": "{L03}{n20}\n{L02}",
   "jp": "これから、ある場所まで\n案内していただけませんか？",
-  "en": ""
+  "en": "Would you be so kind as to take me to a certain place?"
  },
  {
   "id": "mati/17/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "う～ん、いい天気だね。",
-  "en": ""
+  "en": "Mmm, what lovely weather."
  },
  {
   "id": "mati/17/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "雨が降るかと思ったけど\n余計な心配だったみたいだ。",
-  "en": ""
+  "en": "I thought it was going to rain, but I guess I was worried over nothing."
  },
  {
   "id": "mati/17/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なんで降ると思ったの？",
-  "en": ""
+  "en": "Why would it rain?"
  },
  {
   "id": "mati/17/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "い、いや、何となく。",
-  "en": ""
+  "en": "N-no reason. Just a feeling."
  },
  {
   "id": "mati/17/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それより…\nセルプ廃㈹に行こう。",
-  "en": ""
+  "en": "Anyway... Let's go to Serp Mine."
  },
  {
   "id": "mati/17/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの２人がいるはずだよ。",
-  "en": ""
+  "en": "Those two should be there."
  },
  {
   "id": "mati/17/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うん、わかった。",
-  "en": ""
+  "en": "Yeah, okay."
  },
  {
   "id": "mati/17/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それじゃ、レッツ・ゴー！",
-  "en": ""
+  "en": "All right, let's go!"
  },
  {
   "id": "mati/18/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こらあっ！",
-  "en": ""
+  "en": "Hey, YOU!"
  },
  {
   "id": "mati/18/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ゴミを投げ込まないでよっ！\nぷんぷんっ。",
-  "en": ""
+  "en": "Stop throwing garbage in here! Hmph, hmph!"
  },
  {
   "id": "mati/18/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うわっ、何者？",
-  "en": ""
+  "en": "Whoa, who are you?"
  },
  {
   "id": "mati/18/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（…きれいな、おねーさん㈱）",
-  "en": ""
+  "en": "(...What a beautiful lady...)㈱"
  },
  {
   "id": "mati/18/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "人間って、どうして\nこんなヒドイことするの？",
-  "en": ""
+  "en": "Why are you humans always so horrid?"
  },
  {
   "id": "mati/18/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あたしの家、\nゴミだらけじゃない！",
-  "en": ""
+  "en": "Just look at my home! It's full of garbage!"
  },
  {
   "id": "mati/18/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここはゴミ捨て場じゃないのよ！",
-  "en": ""
+  "en": "This is NOT a dump!"
  },
  {
   "id": "mati/18/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "全く失礼しちゃうわね。\nぷんぷんっ。",
-  "en": ""
+  "en": "Honestly, how rude! Hmph, hmph!"
  },
  {
   "id": "mati/18/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何言ってんのよ。\n断りもなく泉に住みついておいて。",
-  "en": ""
+  "en": "Look who's talking. Nobody said you could move into our spring."
  },
  {
   "id": "mati/18/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "だいたい、あんた誰？",
-  "en": ""
+  "en": "Who are you, anyway?"
  },
  {
   "id": "mati/18/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あたし？\nあたしは泉の精。",
-  "en": ""
+  "en": "Me? I am the spring spirit."
  },
  {
   "id": "mati/18/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "言っておくけど、あたしのほうが\n先にここに住んでるの。",
-  "en": ""
+  "en": "And for your information, I was living here first."
  },
  {
   "id": "mati/18/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "嘘言うな。\nあんたなんか初めて見るわよ。",
-  "en": ""
+  "en": "Liar. I've never seen you before in my life."
  },
  {
   "id": "mati/18/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "嘘じゃないわよ、ぷんぷんっ。\nたしかに最近外へ\n出ていなかったけど…",
-  "en": ""
+  "en": "I am NOT lying! Hmph, hmph! I admit I haven't been out much lately..."
  },
  {
   "id": "mati/18/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "美容のためにほんの５００年ほど\nお昼寝してただけよっ。",
-  "en": ""
+  "en": "But I was only taking a little 500-year beauty nap!"
  },
  {
   "id": "mati/18/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ねぼすけ。",
-  "en": ""
+  "en": "Sleepyhead."
  },
  {
   "id": "mati/18/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ね…ぼ、す、け～？\n何よ何よ何よ！",
-  "en": ""
+  "en": "Sleepy... HEAD?! Why, you, you, YOU!"
  },
  {
   "id": "mati/18/17",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もう怒ったんだから！\nぷんぷんっ。",
-  "en": ""
+  "en": "Now I'm really angry! Hmph, hmph!"
  },
  {
   "id": "mati/18/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうだわ！\n泉のゴミをたたきつけてやるっ。",
-  "en": ""
+  "en": "I know! I'll throw all the garbage in this spring right at you!"
  },
  {
   "id": "mati/18/19",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ゴミなんていらん。",
-  "en": ""
+  "en": "I don't want your garbage."
  },
  {
   "id": "mati/18/20",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ちっちっちっ、\n受け取り拒否は許さなくてよ。",
-  "en": ""
+  "en": "Tsk tsk tsk. Returns are not accepted."
  },
  {
   "id": "mati/18/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "５００年分のゴミで\nゴミまみれになりなさい！\nぷんぷんっ。",
-  "en": ""
+  "en": "Drown in 500 years of garbage! Hmph, hmph!"
  },
  {
   "id": "mati/18/22",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とりあえず、コレは今日の分よ！",
-  "en": ""
+  "en": "And here is today's load, for starters!"
  },
  {
   "id": "mati/18/23",
   "jp": "キャンディーを手に入れた！",
-  "en": ""
+  "en": "Got the Candy!"
  },
  {
   "id": "mati/18/24",
   "head": "{L35}{n29}\n{L33}",
   "jp": "な、何すんのよっ！",
-  "en": ""
+  "en": "H-hey, what's the big idea?!"
  },
  {
   "id": "mati/18/25",
   "head": "{L03}{n20}\n{L02}",
   "jp": "この先、あんたたちが\n頑張れば頑張るほど\nゴミまみれにしてやるんだからっ。",
-  "en": ""
+  "en": "From now on, the harder you two work, the more garbage I'll bury you in!"
  },
  {
   "id": "mati/18/26",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何ワケわかんないコト\n言ってんのよ！？",
-  "en": ""
+  "en": "You're not making any sense!"
  },
  {
   "id": "mati/18/27",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ほんっとにもう！\nぷんぷんっ。",
-  "en": ""
+  "en": "Honestly, the nerve! Hmph, hmph!"
  },
  {
   "id": "mati/19/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ～あ、行っちゃった。",
-  "en": ""
+  "en": "Aww, she's gone."
  },
  {
   "id": "mati/19/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何なのアレ？\nゴミなんか誰が受け取るかっ。",
-  "en": ""
+  "en": "What was THAT? Who'd want her garbage?"
  },
  {
   "id": "mati/19/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、{n29}。\n泉の中がゴミだらけってのは\nやっぱりよくないんじゃないかな。",
-  "en": ""
+  "en": "But {n29}, it really isn't right for the spring to be full of garbage, is it?"
  },
  {
   "id": "mati/19/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "せっかく、ここって\n景色がきれいなワケだしさ。",
-  "en": ""
+  "en": "I mean, it's such a pretty spot."
  },
  {
   "id": "mati/19/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "村の人だって、ゴミがないほうが\n喜ぶと思うんだ。",
-  "en": ""
+  "en": "I think the villagers would be happier without the garbage, too."
  },
  {
   "id": "mati/19/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}…\nあの女が気に入ったんでしょ？",
-  "en": ""
+  "en": "{n30}... You've got a thing for her, don't you?"
  },
  {
   "id": "mati/19/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ぎくっ…",
-  "en": ""
+  "en": "Urk..."
  },
  {
   "id": "mati/19/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あれ…？",
-  "en": ""
+  "en": "H-huh...?"
  },
  {
   "id": "mati/19/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ゴミって言ってたけど\nコレちゃんとしたアイテムだよ？",
-  "en": ""
+  "en": "She called it garbage, but this is a perfectly good item."
  },
  {
   "id": "mati/19/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何ですと？",
-  "en": ""
+  "en": "Come again?"
  },
  {
   "id": "mati/19/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほほう…じゃあ、\nゴミっていうのはもしかして…",
-  "en": ""
+  "en": "Ohoho... So when she says \"garbage\", she means..."
  },
  {
   "id": "mati/19/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふふん…まぁ、みんなの泉なんだし、\nキレイにするにこしたことは\nないわよね。",
-  "en": ""
+  "en": "Heh heh... Well, the spring belongs to everyone. It's only right to keep it clean."
  },
  {
   "id": "mati/19/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、頑張ればアイテム（ゴミ）\nくれるって言ってたけど…\nどうしたらいいんだろ？",
-  "en": ""
+  "en": "She said she'd give us items (garbage) if we work hard... but what are we supposed to do?"
  },
  {
   "id": "mati/20/0",
@@ -1826,162 +1826,162 @@
   "id": "mati/20/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もう完全に怒ったわ。\nぷんぷんっ。",
-  "en": ""
+  "en": "Now I am absolutely furious. Hmph, hmph!"
  },
  {
   "id": "mati/20/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちがダンジョンで\n受けるダメージが少ないほど\n得点もあがるわ。",
-  "en": ""
+  "en": "The less damage you take in a dungeon, the higher your score gets, too."
  },
  {
   "id": "mati/20/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その時を見てなさいよ。\nぷんぷんっ！",
-  "en": ""
+  "en": "Just you wait until then. Hmph, hmph!"
  },
  {
   "id": "mati/20/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ、もうっ！\n怒りすぎて眠くなってきたわ！",
-  "en": ""
+  "en": "Oh, for goodness' sake! I'm so angry that I'm getting sleepy!"
  },
  {
   "id": "mati/20/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ぷんぷんぷんっ！",
-  "en": ""
+  "en": "Hmph, hmph, hmph!"
  },
  {
   "id": "mati/21/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まだやる気？",
-  "en": ""
+  "en": "You still want more?"
  },
  {
   "id": "mati/21/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こちらももう容赦しないわよ。\nぷんぷんっ！",
-  "en": ""
+  "en": "Then I won't go easy on you anymore. Hmph, hmph!"
  },
  {
   "id": "mati/21/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いーい？\nあなたたちが敵を倒せば倒すほど\nゴミをプレゼントしてやるわよっ。",
-  "en": ""
+  "en": "Now listen. The more enemies you defeat, the more trash I'll give you!"
  },
  {
   "id": "mati/21/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まったく、もう…\nぷんぷんっ！",
-  "en": ""
+  "en": "Honestly, you two... Hmph, hmph!"
  },
  {
   "id": "mati/22/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いい加減にしなさいっ。\nあんたたち暇なの？",
-  "en": ""
+  "en": "Give it a rest already. Don't you two have anything better to do?"
  },
  {
   "id": "mati/22/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "さっさとダンジョンに行きなさいよ！\nぷんぷんっ。",
-  "en": ""
+  "en": "Hurry up and get to a dungeon! Hmph, hmph!"
  },
  {
   "id": "mati/22/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ダンジョンで物を壊すほど\n得点が高くなるんだから。",
-  "en": ""
+  "en": "The more things you break in a dungeon, the higher your score will be."
  },
  {
   "id": "mati/22/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうなったら……\n見ておきなさいよ、\nぷんぷんっ。",
-  "en": ""
+  "en": "And when that happens...... Just you wait. Hmph, hmph!"
  },
  {
   "id": "mati/23/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "また、あなたたちなの？\nぷんぷんっ！",
-  "en": ""
+  "en": "You two again? Hmph, hmph!"
  },
  {
   "id": "mati/23/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いーい？\n得点が高いほど\n頑張ってるとみなすわよ。",
-  "en": ""
+  "en": "Now listen. The higher your score, the harder I'll assume you're working."
  },
  {
   "id": "mati/23/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "覚悟しておきなさいっ。\nぷんぷんっ。",
-  "en": ""
+  "en": "So you'd better be ready. Hmph, hmph!"
  },
  {
   "id": "mati/24/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "また、ゴミを捨てたわね～。\nぷんぷんっ！",
-  "en": ""
+  "en": "So you've been dumping trash again~ Hmph, hmph!"
  },
  {
   "id": "mati/24/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うわ、出た！",
-  "en": ""
+  "en": "Yikes, it's her!"
  },
  {
   "id": "mati/24/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ぷんぷんっ、見てなさい。",
-  "en": ""
+  "en": "Hmph, hmph! Just you watch."
  },
  {
   "id": "mati/24/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちがダンジョンで頑張るほど\nゴミを押し付けてやるんだから。",
-  "en": ""
+  "en": "The harder you two work in the dungeons, the more garbage I'll dump on you!"
  },
  {
   "id": "mati/24/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ぷんぷんっ！",
-  "en": ""
+  "en": "Hmph, hmph!"
  },
  {
   "id": "mati/25/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…封印したって、\n誰のことかな？",
-  "en": ""
+  "en": "...The ones they sealed away? Who does she mean?"
  },
  {
   "id": "mati/25/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "しらん。",
-  "en": ""
+  "en": "Dunno."
  },
  {
   "id": "mati/25/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あーあ、\nいい金ヅルだったのにな。",
-  "en": ""
+  "en": "Aww, and she was such a good cash cow, too."
  },
  {
   "id": "mati/25/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "金ヅルって…\nちょっと違うような。",
-  "en": ""
+  "en": "A cash cow...? I don't think that's quite the word."
  },
  {
   "id": "mati/26/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱり良いモノくれるなぁ。\nこれがゴミなんて…",
-  "en": ""
+  "en": "She really does give us good stuff. And she calls it garbage..."
  },
  {
   "id": "mati/26/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "無知ね。\nかわいそうに。",
-  "en": ""
+  "en": "She has no clue. Poor thing."
  }
 ]

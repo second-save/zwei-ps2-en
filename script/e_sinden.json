@@ -3,37 +3,37 @@
   "id": "e_sinden/0/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "…あっ！？",
-  "en": ""
+  "en": "...Ah!?"
  },
  {
   "id": "e_sinden/0/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "…あっ！？",
-  "en": ""
+  "en": "...Ah!?"
  },
  {
   "id": "e_sinden/1/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ああ…どうしよう…",
-  "en": ""
+  "en": "Ohh... What am I gonna do..."
  },
  {
   "id": "e_sinden/1/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "『冒険の翼』は落としたし…",
-  "en": ""
+  "en": "I dropped my Adventurer's Wing..."
  },
  {
   "id": "e_sinden/1/2",
   "head": "{L03}{n21}\n{L02}",
   "jp": "モンスターが強すぎて\n出口まで戻れそうにないし…",
-  "en": ""
+  "en": "The monsters are too strong for me to make it back to the exit..."
  },
  {
   "id": "e_sinden/1/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "おまけにお腹が減って…\nもう一歩も動けそうにない…",
-  "en": ""
+  "en": "And I'm so hungry... I can't move another step..."
  },
  {
   "id": "e_sinden/1/4",
@@ -45,55 +45,55 @@
   "id": "e_sinden/1/5",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姐さん…\n今ごろどうしてるのかなぁ。",
-  "en": ""
+  "en": "Boss... I wonder what you're doin' right now."
  },
  {
   "id": "e_sinden/1/6",
   "head": "{L35}{n00}\n{L33}",
   "jp": "な～にやってんのよ。",
-  "en": ""
+  "en": "What do you think YOU'RE doing?"
  },
  {
   "id": "e_sinden/1/7",
   "head": "{L34}{n00}\n{L33}",
   "jp": "…何してるんですか？",
-  "en": ""
+  "en": "...What are you doing?"
  },
  {
   "id": "e_sinden/1/8",
   "head": "{L03}{n21}\n{L02}",
   "jp": "うひゃあっ！",
-  "en": ""
+  "en": "Gyaaah!"
  },
  {
   "id": "e_sinden/2/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "た、助けてくださいっ！",
-  "en": ""
+  "en": "P-please don't hurt me!"
  },
  {
   "id": "e_sinden/2/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…って、あれ…",
-  "en": ""
+  "en": "...Wait, huh...?"
  },
  {
   "id": "e_sinden/3/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "お…驚かせるなよ！\nモンスターと思ったじゃねーか！",
-  "en": ""
+  "en": "D-don't scare me like that! I thought you were a monster!"
  },
  {
   "id": "e_sinden/3/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんた、１人になったとたん\nやたらと驚いてばっかりね～。",
-  "en": ""
+  "en": "Ever since you went solo, you've done nothing but jump out of your skin."
  },
  {
   "id": "e_sinden/3/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "実は、かなりの臆病モノ？",
-  "en": ""
+  "en": "Are you secretly a huge scaredy-cat?"
  },
  {
   "id": "e_sinden/3/3",
@@ -105,523 +105,523 @@
   "id": "e_sinden/3/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ちょっと、{n29}～…",
-  "en": ""
+  "en": "C'mon, {n29}..."
  },
  {
   "id": "e_sinden/3/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ごめんなさい、トムさん。\n{n29}って本当に口が悪くて…",
-  "en": ""
+  "en": "I'm sorry, Tom. {n29} really does have an awful mouth..."
  },
  {
   "id": "e_sinden/3/6",
   "head": "{L03}{n21}\n{L02}",
   "jp": "いや…\nたしかに、その通りさ。",
-  "en": ""
+  "en": "Nah... She's right."
  },
  {
   "id": "e_sinden/3/7",
   "head": "{L03}{n21}\n{L02}",
   "jp": "オレ、昔っから臆病でさ…",
-  "en": ""
+  "en": "I've been a coward my whole life..."
  },
  {
   "id": "e_sinden/3/8",
   "head": "{L03}{n21}\n{L02}",
   "jp": "トレジャーハンターなんか\n本当は向いちゃいないんだ。",
-  "en": ""
+  "en": "Truth is, I'm not cut out to be a treasure hunter."
  },
  {
   "id": "e_sinden/3/9",
   "head": "{L03}{n21}\n{L02}",
   "jp": "けど…\n宝探しには憧れてたから…",
-  "en": ""
+  "en": "But... I always dreamed of huntin' for treasure..."
  },
  {
   "id": "e_sinden/3/10",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姐さんに頼み込んで\n助手にしてもらったけど…",
-  "en": ""
+  "en": "So I begged the Boss till she made me her assistant..."
  },
  {
   "id": "e_sinden/3/11",
   "head": "{L03}{n21}\n{L02}",
   "jp": "やっぱり、足手まといにしか\nなっていなかった気がするよ…",
-  "en": ""
+  "en": "But I bet all I ever did was hold her back..."
  },
  {
   "id": "e_sinden/3/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そんなこと…",
-  "en": ""
+  "en": "Th-that's not..."
  },
  {
   "id": "e_sinden/3/13",
   "head": "{L03}{n21}\n{L02}",
   "jp": "なぐさめはいらねーよ。",
-  "en": ""
+  "en": "I don't need your pity."
  },
  {
   "id": "e_sinden/3/14",
   "head": "{L03}{n21}\n{L02}",
   "jp": "崖の通路が開いたのを見て\nせっかく、ここまで来たのに…",
-  "en": ""
+  "en": "I saw that the way through the cliff was open, and I came all this way..."
  },
  {
   "id": "e_sinden/3/15",
   "head": "{L03}{n21}\n{L02}",
   "jp": "こんな所で、疲れ果てて\n動けなくなっちまうなんて…",
-  "en": ""
+  "en": "And now I'm so worn out I can't even move. In a place like this..."
  },
  {
   "id": "e_sinden/3/16",
   "head": "{L03}{n21}\n{L02}",
   "jp": "情けねー…\n姐さんに笑われちまうよ…",
-  "en": ""
+  "en": "I'm pathetic... The Boss is gonna laugh her head off..."
  },
  {
   "id": "e_sinden/3/17",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…ああ、お笑いぐさだね。",
-  "en": ""
+  "en": "...You've got that right. It's a riot."
  },
  {
   "id": "e_sinden/3/18",
   "head": "{L03}{n21}\n{L02}",
   "jp": "あ、あ、姐さん…",
-  "en": ""
+  "en": "B-B-Boss..."
  },
  {
   "id": "e_sinden/3/19",
   "head": "{L03}{n21}\n{L02}",
   "jp": "くっ、こうなったら…",
-  "en": ""
+  "en": "Urk... In that case..."
  },
  {
   "id": "e_sinden/3/20",
   "head": "{L03}{n21}\n{L02}",
   "jp": "しまった…",
-  "en": ""
+  "en": "Oh no..."
  },
  {
   "id": "e_sinden/3/21",
   "head": "{L03}{n21}\n{L02}",
   "jp": "『冒険の翼』は\n落としちまったんだ…",
-  "en": ""
+  "en": "I dropped my Adventurer's Wing...!"
  },
  {
   "id": "e_sinden/3/22",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…減点、その１だね。",
-  "en": ""
+  "en": "...That's strike one."
  },
  {
   "id": "e_sinden/3/23",
   "head": "{L03}{n20}\n{L02}",
   "jp": "トレジャーハンターたる者\nいつ、いかなる時も\n退路を確保しておくこと…",
-  "en": ""
+  "en": "A treasure hunter always keeps a way out. Any time, any place..."
  },
  {
   "id": "e_sinden/3/24",
   "head": "{L03}{n20}\n{L02}",
   "jp": "一番最初に教えただろう？",
-  "en": ""
+  "en": "Wasn't that the very first thing I taught you?"
  },
  {
   "id": "e_sinden/3/25",
   "head": "{L03}{n21}\n{L02}",
   "jp": "す、すいません…",
-  "en": ""
+  "en": "I-I'm sorry..."
  },
  {
   "id": "e_sinden/3/26",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…だけどね。",
-  "en": ""
+  "en": "...Still."
  },
  {
   "id": "e_sinden/3/27",
   "head": "{L03}{n20}\n{L02}",
   "jp": "臆病なあんたが\nこんな危険な場所まで\nたった独りで来れたなんて…",
-  "en": ""
+  "en": "To think a coward like you made it to a place this dangerous, all on your own..."
  },
  {
   "id": "e_sinden/3/28",
   "head": "{L03}{n20}\n{L02}",
   "jp": "正直、驚かされたよ。\n度胸がついたじゃないか？",
-  "en": ""
+  "en": "I've got to say, you surprised me. You've grown some guts, eh?"
  },
  {
   "id": "e_sinden/3/29",
   "head": "{L03}{n21}\n{L02}",
   "jp": "えっ…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "e_sinden/3/30",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おっと！\nいい気になるんじゃないよ。",
-  "en": ""
+  "en": "Whoa there! Don't let it go to your head."
  },
  {
   "id": "e_sinden/3/31",
   "head": "{L03}{n20}\n{L02}",
   "jp": "一流のトレジャーハンターは\n自分の力量に見合った\n獲物しか狙わないもんさ。",
-  "en": ""
+  "en": "A first-rate treasure hunter only goes after prizes that match their own skill."
  },
  {
   "id": "e_sinden/3/32",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここに入った時点で\nあんたはまだまだ半人前だ。",
-  "en": ""
+  "en": "The moment you set foot in here, you proved you're still an amateur."
  },
  {
   "id": "e_sinden/3/33",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…はい……",
-  "en": ""
+  "en": "...Yes, Boss......"
  },
  {
   "id": "e_sinden/3/34",
   "head": "{L03}{n20}\n{L02}",
   "jp": "しかし…\n人のことは言えないね。",
-  "en": ""
+  "en": "But... I'm not one to talk."
  },
  {
   "id": "e_sinden/3/35",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あたしも、ここに来るまで\nかなり危ない目にあっちまった。",
-  "en": ""
+  "en": "I got myself into some pretty tight spots on the way here, too."
  },
  {
   "id": "e_sinden/3/36",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その意味では、あたしも\nまだまだ一流には及ばない。",
-  "en": ""
+  "en": "So by that measure, I'm a long way from first-rate myself."
  },
  {
   "id": "e_sinden/3/37",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お互い、一流になれるように\n一緒に頑張っていこうじゃないか？",
-  "en": ""
+  "en": "What do you say we work at it together, till we're both first-rate?"
  },
  {
   "id": "e_sinden/3/38",
   "head": "{L03}{n21}\n{L02}",
   "jp": "あ、姐さん…",
-  "en": ""
+  "en": "B-Boss..."
  },
  {
   "id": "e_sinden/3/39",
   "head": "{L03}{n21}\n{L02}",
   "jp": "よろしくお願いしますっ！",
-  "en": ""
+  "en": "I'd be honored, Boss!"
  },
  {
   "id": "e_sinden/3/40",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{n30}、{n29}。",
-  "en": ""
+  "en": "{n30}, {n29}."
  },
  {
   "id": "e_sinden/3/41",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あたしらは態勢を立て直す。\nここで『冒険の翼』を使うよ。",
-  "en": ""
+  "en": "We're pulling back to regroup. I'll use an Adventurer's Wing here."
  },
  {
   "id": "e_sinden/3/42",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あんたらは…\nこのまま奥に進むつもりかい？",
-  "en": ""
+  "en": "What about you two...? You plan to keep going?"
  },
  {
   "id": "e_sinden/3/43",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…そのつもりです。",
-  "en": ""
+  "en": "...Yes, we do."
  },
  {
   "id": "e_sinden/3/44",
   "head": "{L34}{n30}\n{L33}",
   "jp": "きっと、最後の神像は\nこの奥にあると思うし…",
-  "en": ""
+  "en": "I'm sure the last idol is somewhere up ahead..."
  },
  {
   "id": "e_sinden/3/45",
   "head": "{L03}{n20}\n{L02}",
   "jp": "止めてもムダそうだね。",
-  "en": ""
+  "en": "Doesn't look like I could stop you."
  },
  {
   "id": "e_sinden/3/46",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うん…あんたらなら\nこの先も切り抜けられそうだ。",
-  "en": ""
+  "en": "Yeah... I think you two can handle whatever's ahead."
  },
  {
   "id": "e_sinden/3/47",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なんだろう…\n不思議な力が、あんたらを\n守っているような気がするよ。",
-  "en": ""
+  "en": "I can't explain it... but I get the feeling some strange power is protecting you."
  },
  {
   "id": "e_sinden/3/48",
   "head": "{L34}{n30}\n{L33}",
   "jp": "不思議な力…？",
-  "en": ""
+  "en": "A strange power...?"
  },
  {
   "id": "e_sinden/3/49",
   "head": "{L35}{n29}\n{L33}",
   "jp": "んー…\nそんな感じはしないけど…",
-  "en": ""
+  "en": "Hmm... I don't feel anything like that..."
  },
  {
   "id": "e_sinden/3/50",
   "head": "{L35}{n29}\n{L33}",
   "jp": "気のせいじゃないの？",
-  "en": ""
+  "en": "Sure you're not imagining it?"
  },
  {
   "id": "e_sinden/3/51",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…ま、いいだろう。\n用心は怠るんじゃないよ。",
-  "en": ""
+  "en": "...Well, never mind. Just don't let your guard down."
  },
  {
   "id": "e_sinden/3/52",
   "head": "{L03}{n21}\n{L02}",
   "jp": "おい…ガキども。",
-  "en": ""
+  "en": "Hey... brats."
  },
  {
   "id": "e_sinden/3/53",
   "head": "{L03}{n21}\n{L02}",
   "jp": "覆面の男たちは\nこの通路の先に向かった。",
-  "en": ""
+  "en": "The masked man and his buddy went on down this passage."
  },
  {
   "id": "e_sinden/3/54",
   "head": "{L03}{n21}\n{L02}",
   "jp": "くれぐれも気をつけろよ。",
-  "en": ""
+  "en": "Just be really careful, okay?"
  },
  {
   "id": "e_sinden/3/55",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい！",
-  "en": ""
+  "en": "Yes!"
  },
  {
   "id": "e_sinden/3/56",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まかせとけって☆",
-  "en": ""
+  "en": "Leave it to us☆"
  },
  {
   "id": "e_sinden/4/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "行っちゃったね…",
-  "en": ""
+  "en": "There they go..."
  },
  {
   "id": "e_sinden/4/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、仲直りしてよかった。",
-  "en": ""
+  "en": "I'm glad they made up, though."
  },
  {
   "id": "e_sinden/4/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "だから言ったじゃん。\n心配することないって。",
-  "en": ""
+  "en": "See? I told you not to worry."
  },
  {
   "id": "e_sinden/4/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さ、こっちはこっちで\n問題を片付けちゃうわよ。",
-  "en": ""
+  "en": "Now let's go settle our own business."
  },
  {
   "id": "e_sinden/4/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしの報奨金のためにね㈱",
-  "en": ""
+  "en": "For the sake of my reward money㈱"
  },
  {
   "id": "e_sinden/4/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そういや、\nそんなのもあったっけ。",
-  "en": ""
+  "en": "Oh, right. I forgot there was a reward."
  },
  {
   "id": "e_sinden/4/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだね…先に進もう！",
-  "en": ""
+  "en": "You're right... Let's keep going!"
  },
  {
   "id": "e_sinden/5/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "…なにあれ？",
-  "en": ""
+  "en": "...What's that?"
  },
  {
   "id": "e_sinden/5/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "お…女の人？",
-  "en": ""
+  "en": "Is that... a woman?"
  },
  {
   "id": "e_sinden/7/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あ…",
-  "en": ""
+  "en": "Ah..."
  },
  {
   "id": "e_sinden/7/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "パラ…ディス様…？",
-  "en": ""
+  "en": "Para...dys...?"
  },
  {
   "id": "e_sinden/7/2",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姫…久しぶりだ。",
-  "en": ""
+  "en": "Princess... It has been a long time."
  },
  {
   "id": "e_sinden/7/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "待ちわびたぞ…この時を。",
-  "en": ""
+  "en": "How I have waited... for this moment."
  },
  {
   "id": "e_sinden/7/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ…なんてことを…",
-  "en": ""
+  "en": "Ah... What have you done..."
  },
  {
   "id": "e_sinden/7/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "何をなさったのか…\n判ってらっしゃるのですか？",
-  "en": ""
+  "en": "Do you understand... what it is that you have done?"
  },
  {
   "id": "e_sinden/7/6",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…判っているつもりだ。",
-  "en": ""
+  "en": "...I believe that I do."
  },
  {
   "id": "e_sinden/7/7",
   "head": "{L03}{n21}\n{L02}",
   "jp": "あなたの決意も、あなたの孤独も。",
-  "en": ""
+  "en": "Your resolve, and your loneliness as well."
  },
  {
   "id": "e_sinden/7/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "パラディス様…",
-  "en": ""
+  "en": "Paradys..."
  },
  {
   "id": "e_sinden/7/9",
   "head": "{L03}{n21}\n{L02}",
   "jp": "だが、私には耐えられなかった。\nあなた１人が犠牲になるのは…",
-  "en": ""
+  "en": "But I could not bear it. That you alone should be the sacrifice..."
  },
  {
   "id": "e_sinden/7/10",
   "head": "{L03}{n21}\n{L02}",
   "jp": "すまない、ティアラ。",
-  "en": ""
+  "en": "Forgive me, Tiara."
  },
  {
   "id": "e_sinden/8/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うそ…",
-  "en": ""
+  "en": "No way..."
  },
  {
   "id": "e_sinden/8/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ティアラって、まさか…",
-  "en": ""
+  "en": "Tiara? You don't mean..."
  },
  {
   "id": "e_sinden/8/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『伝説の†女姫』ってヤツ？",
-  "en": ""
+  "en": "The legendary Priestess Princess, or whatever?"
  },
  {
   "id": "e_sinden/8/3",
   "head": "{L03}{n19}\n{L02}",
   "jp": "ニャハハ、その通りニャ！",
-  "en": ""
+  "en": "Nyahaha! The very same!"
  },
  {
   "id": "e_sinden/8/4",
   "head": "{L03}{n19}\n{L02}",
   "jp": "最後の封印とは\n『†女姫ティアラ』本人のこと。",
-  "en": ""
+  "en": "The last seal is none other than the Priestess Princess Tiara herself."
  },
  {
   "id": "e_sinden/8/5",
   "head": "{L03}{n19}\n{L02}",
   "jp": "この女は、５００年前\nここで長き眠りについた。",
-  "en": ""
+  "en": "500 years ago, this woman fell into a long sleep, right here."
  },
  {
   "id": "e_sinden/8/6",
   "head": "{L03}{n19}\n{L02}",
   "jp": "魔王ヴェスパー様を\n天空に封印する『人柱』として。",
-  "en": ""
+  "en": "She became the 'human pillar' that sealed the great Demon Lord Vesper in the heavens."
  },
  {
   "id": "e_sinden/8/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "人柱…",
-  "en": ""
+  "en": "A human pillar..."
  },
  {
   "id": "e_sinden/8/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ご、５００年も…",
-  "en": ""
+  "en": "F-for 500 years..."
  },
  {
   "id": "e_sinden/8/9",
   "head": "{L03}{n19}\n{L02}",
   "jp": "そして、聖騎士殿は\n眠り姫を目覚めさせるため\n我輩に協力していたわけニャ。",
-  "en": ""
+  "en": "And our noble Holy Knight has been helping me in order to wake his sleeping beauty, nya."
  },
  {
   "id": "e_sinden/8/10",
   "head": "{L03}{n19}\n{L02}",
   "jp": "フフ、泣かせる話だと思わんか？",
-  "en": ""
+  "en": "Heh heh. Does it not bring a tear to your eye?"
  },
  {
   "id": "e_sinden/9/0",
   "head": "{L03}{n19}\n{L02}",
   "jp": "聖騎士パラディス…\nいや、魔人パラディス。",
-  "en": ""
+  "en": "Holy Knight Paradys... No. Paradys the Fiend!"
  },
  {
   "id": "e_sinden/9/1",
   "head": "{L03}{n19}\n{L02}",
   "jp": "お前の協力のおかげで\n魔王様の封印は完全に解かれた。",
-  "en": ""
+  "en": "Thanks to your help, the Demon Lord's seal is completely undone."
  },
  {
   "id": "e_sinden/9/2",
   "head": "{L03}{n19}\n{L02}",
   "jp": "ご苦労だったニャ。",
-  "en": ""
+  "en": "A purr-fect job."
  },
  {
   "id": "e_sinden/9/3",
@@ -633,157 +633,157 @@
   "id": "e_sinden/9/4",
   "head": "{L03}{n19}\n{L02}",
   "jp": "お前の働きを知ったら\n魔王様もさぞかし喜ぶニャろう。",
-  "en": ""
+  "en": "When the Demon Lord hears of your work, he will be most pleased, nya."
  },
  {
   "id": "e_sinden/9/5",
   "head": "{L03}{n19}\n{L02}",
   "jp": "運がよければ、側近の１人に\n取り立ててもらえるかもしれん。",
-  "en": ""
+  "en": "If you are lucky, he may even make you one of his closest aides."
  },
  {
   "id": "e_sinden/9/6",
   "head": "{L03}{n19}\n{L02}",
   "jp": "光栄に思うがいいニャ。",
-  "en": ""
+  "en": "You should feel honored, nya."
  },
  {
   "id": "e_sinden/9/7",
   "head": "{L03}{n21}\n{L02}",
   "jp": "フッ…",
-  "en": ""
+  "en": "Heh..."
  },
  {
   "id": "e_sinden/9/8",
   "head": "{L03}{n21}\n{L02}",
   "jp": "勘違いをしているようだな。",
-  "en": ""
+  "en": "You seem to be mistaken."
  },
  {
   "id": "e_sinden/9/9",
   "head": "{L03}{n19}\n{L02}",
   "jp": "…ニャ？",
-  "en": ""
+  "en": "...Nya?"
  },
  {
   "id": "e_sinden/9/10",
   "head": "{L03}{n21}\n{L02}",
   "jp": "お前たちの\n味方になったつもりはない。",
-  "en": ""
+  "en": "I do not recall ever joining your side."
  },
  {
   "id": "e_sinden/9/11",
   "head": "{L03}{n21}\n{L02}",
   "jp": "慣れ合いはここまでだ。",
-  "en": ""
+  "en": "Our little partnership ends here."
  },
  {
   "id": "e_sinden/9/12",
   "head": "{L03}{n19}\n{L02}",
   "jp": "ニャ、ニャんだとう！",
-  "en": ""
+  "en": "Wh-what did you say-nya!?"
  },
  {
   "id": "e_sinden/9/13",
   "head": "{L03}{n19}\n{L02}",
   "jp": "貴様ッ…裏切るつもりか！？",
-  "en": ""
+  "en": "You...! Do you mean to betray us!?"
  },
  {
   "id": "e_sinden/9/14",
   "head": "{L03}{n21}\n{L02}",
   "jp": "私の目的は、最初から\n姫を目覚めさせる事だけさ。",
-  "en": ""
+  "en": "My only aim, from the very beginning, was to wake the princess."
  },
  {
   "id": "e_sinden/9/15",
   "head": "{L03}{n21}\n{L02}",
   "jp": "そのために、一時的に\n協力していたにすぎない。",
-  "en": ""
+  "en": "I merely worked with you for a time to that end."
  },
  {
   "id": "e_sinden/9/16",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姫が目覚めて、魔王が復活した以上\nかつての使命を果たさせてもらうぞ。",
-  "en": ""
+  "en": "The princess is awake and the Demon Lord has returned. Now I shall carry out the mission I once bore."
  },
  {
   "id": "e_sinden/9/17",
   "head": "{L03}{n19}\n{L02}",
   "jp": "ううっ…",
-  "en": ""
+  "en": "Urgh..."
  },
  {
   "id": "e_sinden/10/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…この場は見逃してやろう。\nさっさと魔王の所に向かうがいい。",
-  "en": ""
+  "en": "...I will let you go this once. Run along to your Demon Lord."
  },
  {
   "id": "e_sinden/10/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "そして伝えるのだ。\n５００年前の借りを返しに行くとな。",
-  "en": ""
+  "en": "And tell him this. I am coming to repay the debt of 500 years ago."
  },
  {
   "id": "e_sinden/10/2",
   "head": "{L03}{n19}\n{L02}",
   "jp": "うううっ…",
-  "en": ""
+  "en": "Grrrr..."
  },
  {
   "id": "e_sinden/10/3",
   "head": "{L03}{n19}\n{L02}",
   "jp": "かつての力を失った\n名ばかりの聖騎士が偉そうに…",
-  "en": ""
+  "en": "You've lost the power you once had. You're a Holy Knight in name only! How dare you..."
  },
  {
   "id": "e_sinden/10/4",
   "head": "{L03}{n19}\n{L02}",
   "jp": "お、覚えているがいいニャ！",
-  "en": ""
+  "en": "Y-you'll pay for this! Nyah!"
  },
  {
   "id": "e_sinden/11/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "パラ…ディス様…",
-  "en": ""
+  "en": "Para...dys..."
  },
  {
   "id": "e_sinden/11/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だめです…あなた１人では…",
-  "en": ""
+  "en": "You must not... Not alone..."
  },
  {
   "id": "e_sinden/11/2",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…あなたの身体は\n封印のため消耗しきっている。",
-  "en": ""
+  "en": "...Your body is worn out from holding the seal."
  },
  {
   "id": "e_sinden/11/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "後のことは、私に任せてくれ。",
-  "en": ""
+  "en": "Leave the rest to me."
  },
  {
   "id": "e_sinden/11/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…ああ……",
-  "en": ""
+  "en": "...Ah......"
  },
  {
   "id": "e_sinden/11/5",
   "head": "{L03}{n21}\n{L02}",
   "jp": "もう、悪夢を見る必要はない。",
-  "en": ""
+  "en": "You need not dream that nightmare any longer."
  },
  {
   "id": "e_sinden/11/6",
   "head": "{L03}{n21}\n{L02}",
   "jp": "どうか健やかな眠りを…",
-  "en": ""
+  "en": "May your sleep be a peaceful one..."
  },
  {
   "id": "e_sinden/12/0",
@@ -795,180 +795,180 @@
   "id": "e_sinden/12/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あの…",
-  "en": ""
+  "en": "U-um..."
  },
  {
   "id": "e_sinden/12/2",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…こんな事を頼めた\n義理でないのは承知している。",
-  "en": ""
+  "en": "...I know that I have no right to ask this of you."
  },
  {
   "id": "e_sinden/12/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "だが、彼女には何の罪もない。",
-  "en": ""
+  "en": "But she has done nothing wrong."
  },
  {
   "id": "e_sinden/12/4",
   "head": "{L03}{n21}\n{L02}",
   "jp": "どうか村に運んで\n休ませてやってくれないか？",
-  "en": ""
+  "en": "Would you take her to the village and let her rest?"
  },
  {
   "id": "e_sinden/12/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ…",
-  "en": ""
+  "en": "Ah..."
  },
  {
   "id": "e_sinden/12/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい、わかりました。",
-  "en": ""
+  "en": "Yes, of course."
  },
  {
   "id": "e_sinden/12/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、しょーがないわね。\nわたしたちも鬼じゃないし。",
-  "en": ""
+  "en": "Fine, I guess. We're not monsters."
  },
  {
   "id": "e_sinden/12/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "恩に着なさいよ？",
-  "en": ""
+  "en": "But you owe us for this, got it?"
  },
  {
   "id": "e_sinden/12/9",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…感謝する。",
-  "en": ""
+  "en": "...You have my thanks."
  },
  {
   "id": "e_sinden/12/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ちょ、ちょっと待って！",
-  "en": ""
+  "en": "W-wait a minute!"
  },
  {
   "id": "e_sinden/12/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あなたは、やっぱり…\n聖騎士パラディスなんですか？",
-  "en": ""
+  "en": "So you really are... Holy Knight Paradys?"
  },
  {
   "id": "e_sinden/12/12",
   "head": "{L03}{n21}\n{L02}",
   "jp": "フフ…今の私に\n聖騎士と呼ばれる資格はない。",
-  "en": ""
+  "en": "Heh... I have no right to be called a Holy Knight now."
  },
  {
   "id": "e_sinden/12/13",
   "head": "{L03}{n21}\n{L02}",
   "jp": "どうか彼女のことを頼む。",
-  "en": ""
+  "en": "Please, take care of her."
  },
  {
   "id": "e_sinden/12/14",
   "jp": "{L96}光の神像{L33}を手に入れた！",
-  "en": ""
+  "en": "Got the {L96}Light Idol{L33}!"
  },
  {
   "id": "e_sinden/14/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なんだろ、ここ？",
-  "en": ""
+  "en": "What is this place?"
  },
  {
   "id": "e_sinden/14/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "古い遺跡みたいだけど。",
-  "en": ""
+  "en": "Looks like some old ruins."
  },
  {
   "id": "e_sinden/14/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん…月のレリーフが\n床に刻まれてるってことは…",
-  "en": ""
+  "en": "Hmm... There's a relief of the moon carved into the floor, so..."
  },
  {
   "id": "e_sinden/14/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "エスピナ暗黒神を\n奉った神殿かもしれない。",
-  "en": ""
+  "en": "This might be a temple to Espina, Goddess of Darkness."
  },
  {
   "id": "e_sinden/14/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "エスピナ暗黒神？",
-  "en": ""
+  "en": "Espina, Goddess of Darkness?"
  },
  {
   "id": "e_sinden/14/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "聞いたことがあるよーな。",
-  "en": ""
+  "en": "Kinda rings a bell."
  },
  {
   "id": "e_sinden/14/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "シスターに習ったじゃない…",
-  "en": ""
+  "en": "Sister taught us about her, remember...?"
  },
  {
   "id": "e_sinden/14/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "女神アプリエスの半身にして\n闇と安息を司る、月の女神だよ。",
-  "en": ""
+  "en": "She's the moon goddess, Aplieste's other half. She watches over darkness and rest."
  },
  {
   "id": "e_sinden/14/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おっ、さすが優等生。",
-  "en": ""
+  "en": "Ooh. Trust the honor student."
  },
  {
   "id": "e_sinden/14/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "でも、これって\n世紀の大発見ってやつ？",
-  "en": ""
+  "en": "But wait, is this, like, the discovery of the century?"
  },
  {
   "id": "e_sinden/14/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうかもね。",
-  "en": ""
+  "en": "It could be."
  },
  {
   "id": "e_sinden/14/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "いったい…\nここに何があるんだろう？",
-  "en": ""
+  "en": "I wonder... what's in here?"
  },
  {
   "id": "e_sinden/14/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "最後の封印ってやつじゃない？",
-  "en": ""
+  "en": "That last seal thing, maybe?"
  },
  {
   "id": "e_sinden/14/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "本当かどうか怪しいけど\n魔王復活とか言ってたじゃん。",
-  "en": ""
+  "en": "They said the Demon Lord was coming back. Not that I'm sure I buy it."
  },
  {
   "id": "e_sinden/14/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "魔王復活か…",
-  "en": ""
+  "en": "The Demon Lord, coming back..."
  },
  {
   "id": "e_sinden/14/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "もし本当だったら\nとんでもない事になる…",
-  "en": ""
+  "en": "If it's true, we're in real trouble..."
  },
  {
   "id": "e_sinden/14/16",
@@ -980,36 +980,36 @@
   "id": "e_sinden/14/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（どうして、あの彼が…）",
-  "en": ""
+  "en": "(Why would he, of all people...)"
  },
  {
   "id": "e_sinden/14/18",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}。",
-  "en": ""
+  "en": "{n30}."
  },
  {
   "id": "e_sinden/14/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…大丈夫。",
-  "en": ""
+  "en": "Yeah... I'm all right."
  },
  {
   "id": "e_sinden/14/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "自分の目で確かめるから。",
-  "en": ""
+  "en": "I'm going to find out the truth with my own eyes."
  },
  {
   "id": "e_sinden/14/21",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ならばよし☆",
-  "en": ""
+  "en": "That's the attitude☆"
  },
  {
   "id": "e_sinden/14/22",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そんじゃ、レッツ・ゴー！",
-  "en": ""
+  "en": "Okay, let's go!"
  }
 ]

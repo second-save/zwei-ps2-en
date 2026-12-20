@@ -3,55 +3,55 @@
   "id": "doukutu/1/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ちっ、また来やがったか…",
-  "en": ""
+  "en": "Tch. You again..."
  },
  {
   "id": "doukutu/2/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "トムさん。\nナターリャさん。",
-  "en": ""
+  "en": "Hello, Tom. Hello, Natalya."
  },
  {
   "id": "doukutu/2/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんたたちの方こそ\nマメにうろついてるわね～。",
-  "en": ""
+  "en": "Look who's talking. You two sure get around."
  },
  {
   "id": "doukutu/2/2",
   "head": "{L03}{n21}\n{L02}",
   "jp": "それが\nトレジャーハンターの仕事だからな。",
-  "en": ""
+  "en": "That's a treasure hunter's job."
  },
  {
   "id": "doukutu/2/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "お前たちのやっている\nガキの冒険ごっこと一緒にすんな。",
-  "en": ""
+  "en": "Don't go lumpin' us in with you brats and your little make-believe adventure."
  },
  {
   "id": "doukutu/2/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こ～ら、トム。",
-  "en": ""
+  "en": "Now, now, Tom."
  },
  {
   "id": "doukutu/2/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自分もガキのクセして\nナマ言ってるんじゃないよ。",
-  "en": ""
+  "en": "You're just a brat yourself, so quit talking so big."
  },
  {
   "id": "doukutu/2/6",
   "head": "{L03}{n21}\n{L02}",
   "jp": "だって姐さん…",
-  "en": ""
+  "en": "But, Boss..."
  },
  {
   "id": "doukutu/2/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "すまないねぇ。\n悪いヤツじゃないんだが\nいつまでたっても半人前でね。",
-  "en": ""
+  "en": "Sorry about him. He's not a bad kid, but he never gets past being an amateur."
  },
  {
   "id": "doukutu/2/8",
@@ -63,31 +63,31 @@
   "id": "doukutu/2/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それはそうと…\nあんたたちには驚かされるよ。",
-  "en": ""
+  "en": "But I'll say this... You two keep surprising me."
  },
  {
   "id": "doukutu/2/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "プロのあたしたちですら\n苦労してる場所に来るなんて。",
-  "en": ""
+  "en": "Even pros like us have a hard time in here, and yet here you are."
  },
  {
   "id": "doukutu/2/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "特に、{n30}。\nあんたはスジが良さそうだ。",
-  "en": ""
+  "en": "Especially you, {n30}. You've got real promise."
  },
  {
   "id": "doukutu/2/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "カイトの教育のたまものかい？",
-  "en": ""
+  "en": "Is that Kite's teaching at work?"
  },
  {
   "id": "doukutu/2/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "いやぁ、そんな～。",
-  "en": ""
+  "en": "Oh, gosh, I wouldn't say that..."
  },
  {
   "id": "doukutu/2/14",
@@ -99,1686 +99,1686 @@
   "id": "doukutu/2/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、わたしと{n30}は\nあんたと違って若いからねー。",
-  "en": ""
+  "en": "Well, {n30} and I are YOUNG, unlike some people."
  },
  {
   "id": "doukutu/2/16",
   "head": "{L35}{n29}\n{L33}",
   "jp": "体力の衰えてきた\nオバサンと一緒にしないでよ。",
-  "en": ""
+  "en": "Don't compare us to an old lady who's running out of steam."
  },
  {
   "id": "doukutu/2/17",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…言ってくれるじゃないか。",
-  "en": ""
+  "en": "...You've got a mouth on you, little missy."
  },
  {
   "id": "doukutu/2/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あんまり調子に乗っていると\nダンジョンのトラップに\n足元をすくわれることになるよ？",
-  "en": ""
+  "en": "Get too cocky, and one of these dungeon traps is going to sweep your feet out from under you."
  },
  {
   "id": "doukutu/2/19",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんたこそ、モンスターと戦って\nギックリ腰になっても知らないわよ。",
-  "en": ""
+  "en": "And don't blame me when you throw your back out fighting a monster."
  },
  {
   "id": "doukutu/2/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もうすぐ３０の大台なんだし～。",
-  "en": ""
+  "en": "The big three-oh's just around the corner, after all~"
  },
  {
   "id": "doukutu/2/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あたしは２５だっ！",
-  "en": ""
+  "en": "I'm twenty-five!"
  },
  {
   "id": "doukutu/2/22",
   "head": "{L35}{n29}\n{L33}",
   "jp": "四捨五入すると３０じゃん。",
-  "en": ""
+  "en": "Round it off and that's 30."
  },
  {
   "id": "doukutu/2/23",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしは１４才。\n四捨五入すると１０才。",
-  "en": ""
+  "en": "I'm 14. Round that off and I'm 10."
  },
  {
   "id": "doukutu/2/24",
   "head": "{L35}{n29}\n{L33}",
   "jp": "２０の差は大きいわよね～。",
-  "en": ""
+  "en": "A 20-year gap is pretty huge, huh~"
  },
  {
   "id": "doukutu/2/25",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…くうっ……",
-  "en": ""
+  "en": "...Grrr......"
  },
  {
   "id": "doukutu/2/26",
   "head": "{L03}{n21}\n{L02}",
   "jp": "あ、姐さん！\n気にしちゃダメですよ！",
-  "en": ""
+  "en": "B-Boss! Don't let her get to you!"
  },
  {
   "id": "doukutu/2/27",
   "head": "{L03}{n21}\n{L02}",
   "jp": "オレ、姐さんが幾つになっても\n付いていくつもりですから！",
-  "en": ""
+  "en": "I'm gonna stick with you no matter how old you get, Boss!"
  },
  {
   "id": "doukutu/2/28",
   "head": "{L03}{n20}\n{L02}",
   "jp": "トム…あんた…\nあんたってやつは…",
-  "en": ""
+  "en": "Tom... You... You really are..."
  },
  {
   "id": "doukutu/2/29",
   "head": "{L03}{n21}\n{L02}",
   "jp": "へへっ、いいんですよ。",
-  "en": ""
+  "en": "Heh heh, don't mention it."
  },
  {
   "id": "doukutu/2/30",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…ふざけてんのかい？",
-  "en": ""
+  "en": "...Are you pulling my leg?"
  },
  {
   "id": "doukutu/2/31",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…へ…？",
-  "en": ""
+  "en": "...Huh...?"
  },
  {
   "id": "doukutu/2/32",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ずっと助手でいるってことは\nこのまま半人前でいるってことだ。",
-  "en": ""
+  "en": "If you plan on being my assistant forever, you plan on being an amateur forever."
  },
  {
   "id": "doukutu/2/33",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そんなハンパな根性で…\nトレジャーハンターしてんのかい？",
-  "en": ""
+  "en": "Is that the kind of half-baked attitude you bring to treasure hunting?"
  },
  {
   "id": "doukutu/2/34",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ご、ご、誤解ですよう…",
-  "en": ""
+  "en": "Y-y-you've got me all wrong..."
  },
  {
   "id": "doukutu/2/35",
   "head": "{L03}{n21}\n{L02}",
   "jp": "オレはただ、姐さんのことが…",
-  "en": ""
+  "en": "I just... Boss, I just want to..."
  },
  {
   "id": "doukutu/2/36",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ゴカイもロッカイもあるかい！",
-  "en": ""
+  "en": "All wrong, half wrong, I don't care which!"
  },
  {
   "id": "doukutu/2/37",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ちったあ成長したと思ったら\n肝心なことが判ってないようだね。",
-  "en": ""
+  "en": "Here I thought you'd grown up a little, but you still don't get the part that matters."
  },
  {
   "id": "doukutu/2/38",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ううっ…",
-  "en": ""
+  "en": "Urgh..."
  },
  {
   "id": "doukutu/2/39",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姐さんなんて…姐さんなんて…",
-  "en": ""
+  "en": "Boss, you... you..."
  },
  {
   "id": "doukutu/2/40",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姐さんのバカ～っ！",
-  "en": ""
+  "en": "You big DUMMY, Boss!!"
  },
  {
   "id": "doukutu/2/41",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ト、トム…！？",
-  "en": ""
+  "en": "T-Tom...!?"
  },
  {
   "id": "doukutu/2/42",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あー…\nちょっと言いすぎたかねぇ。",
-  "en": ""
+  "en": "Ahh... Maybe I was a little too hard on him."
  },
  {
   "id": "doukutu/2/43",
   "head": "{L34}{n30}\n{L33}",
   "jp": "言いすぎっていうか…",
-  "en": ""
+  "en": "I don't know if it was too hard, exactly..."
  },
  {
   "id": "doukutu/2/44",
   "head": "{L34}{n30}\n{L33}",
   "jp": "コミュニケーションの\n微妙な行き違いっていうか…",
-  "en": ""
+  "en": "It was more like the two of you weren't quite having the same conversation..."
  },
  {
   "id": "doukutu/2/45",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まあ、いいや。\n先に宿屋に帰ってるでしょ。",
-  "en": ""
+  "en": "Well, never mind. He'll have gone back to the inn ahead of me."
  },
  {
   "id": "doukutu/2/46",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あたしはこれで\n失礼させてもらうよ。",
-  "en": ""
+  "en": "I'd better be off, too."
  },
  {
   "id": "doukutu/2/47",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、はい。",
-  "en": ""
+  "en": "Oh, okay."
  },
  {
   "id": "doukutu/2/48",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…じゃーね。",
-  "en": ""
+  "en": "...See ya."
  },
  {
   "id": "doukutu/2/49",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうそう、この先には\n奇妙な仕掛けが２つもある。",
-  "en": ""
+  "en": "Oh, right. There are 2 strange contraptions up ahead."
  },
  {
   "id": "doukutu/2/50",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ひとつは\n普通の爆弾じゃ壊せない\nやたらと固い岩のブロック…",
-  "en": ""
+  "en": "One's a rock block so hard that a normal bomb won't put a dent in it..."
  },
  {
   "id": "doukutu/2/51",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もうひとつは\n階段を塞いでいる\n２体の鋼鉄製の像だ。",
-  "en": ""
+  "en": "The other's a pair of steel statues blocking the stairs."
  },
  {
   "id": "doukutu/2/52",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ブロックの方は\n普通よりも威力が強い爆弾を\n用意すればいいとして…",
-  "en": ""
+  "en": "For the block, you just need a bomb with more kick than the usual kind..."
  },
  {
   "id": "doukutu/2/53",
   "head": "{L03}{n20}\n{L02}",
   "jp": "問題は、鋼鉄製の像の方だ。",
-  "en": ""
+  "en": "It's the steel statues that are the problem."
  },
  {
   "id": "doukutu/2/54",
   "head": "{L03}{n20}\n{L02}",
   "jp": "鉄っていう特性を\n利用できればいいんだが…",
-  "en": ""
+  "en": "If only there were some way to use the fact that they're made of steel..."
  },
  {
   "id": "doukutu/2/55",
   "head": "{L03}{n20}\n{L02}",
   "jp": "考えてみることだね。",
-  "en": ""
+  "en": "Give it some thought, you two."
  },
  {
   "id": "doukutu/2/56",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}、あのさ…",
-  "en": ""
+  "en": "{n29}, listen..."
  },
  {
   "id": "doukutu/2/57",
   "head": "{L35}{n29}\n{L33}",
   "jp": "フンだ…\nわかってるわよ。",
-  "en": ""
+  "en": "Hmph... I know, I know."
  },
  {
   "id": "doukutu/2/58",
   "head": "{L35}{n29}\n{L33}",
   "jp": "今回ばかりは\n言いすぎたって反省してる。",
-  "en": ""
+  "en": "I went too far this time. I'm sorry about it, okay?"
  },
  {
   "id": "doukutu/2/59",
   "head": "{L35}{n29}\n{L33}",
   "jp": "トムのやつ\nとばっちり受けただけだもんね。",
-  "en": ""
+  "en": "Tom didn't even do anything. He just got caught in the middle."
  },
  {
   "id": "doukutu/2/60",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、わかってるならそれでいいんだ。",
-  "en": ""
+  "en": "Well, as long as you know that, it's fine."
  },
  {
   "id": "doukutu/2/61",
   "head": "{L34}{n30}\n{L33}",
   "jp": "大丈夫。\nすぐに仲直りしてくれるよ。",
-  "en": ""
+  "en": "Don't worry. I'm sure they'll make up in no time."
  },
  {
   "id": "doukutu/2/62",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わ、わたしは別に\nあいつらの心配なんてっ！",
-  "en": ""
+  "en": "I-it's not like I'm worried about them or anything!"
  },
  {
   "id": "doukutu/2/63",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あはは、そうだね。",
-  "en": ""
+  "en": "Ahaha, of course not."
  },
  {
   "id": "doukutu/2/64",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それじゃあ\n神像探索、再開しようか？",
-  "en": ""
+  "en": "Well then, shall we get back to looking for the idols?"
  },
  {
   "id": "doukutu/2/65",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ん…わかった。",
-  "en": ""
+  "en": "Mm... Okay."
  },
  {
   "id": "doukutu/3/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "誰かいる！",
-  "en": ""
+  "en": "Someone's there!"
  },
  {
   "id": "doukutu/5/0",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…よく、来たな。",
-  "en": ""
+  "en": "...So, you have come."
  },
  {
   "id": "doukutu/5/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どちらさま？",
-  "en": ""
+  "en": "And you are?"
  },
  {
   "id": "doukutu/5/2",
   "head": "{L03}謎の男\n{L02}",
   "jp": "我が名など、\nどうでもいい…",
-  "en": ""
+  "en": "My name is of no importance..."
  },
  {
   "id": "doukutu/5/3",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}！\nお前たちを待っていたぞ。",
-  "en": ""
+  "en": "{n30}! {n29}! I have been waiting for you!"
  },
  {
   "id": "doukutu/5/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ど、どうして僕たちの名前を？",
-  "en": ""
+  "en": "H-how do you know our names?"
  },
  {
   "id": "doukutu/5/5",
   "head": "{L03}謎の男\n{L02}",
   "jp": "それは秘密だ。\nそのほうが盛り上がる。",
-  "en": ""
+  "en": "That is a secret. It's more exciting that way."
  },
  {
   "id": "doukutu/5/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "はぁ…\nで、なんのために待ってたの？",
-  "en": ""
+  "en": "Uh-huh... And you were waiting for us because...?"
  },
  {
   "id": "doukutu/5/7",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、頑張るお前たちに\n技を授けてやろうと思ってな。",
-  "en": ""
+  "en": "Mm. You two are working hard, so I thought I would bestow a technique upon you."
  },
  {
   "id": "doukutu/5/8",
   "head": "{L03}謎の男\n{L02}",
   "jp": "どうだ、覚える気はあるか？",
-  "en": ""
+  "en": "Well? Have you the will to learn it?"
  },
  {
   "id": "doukutu/5/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え、技？\n（ドキドキ…）",
-  "en": ""
+  "en": "Huh? A technique? (Ba-dump, ba-dump...)"
  },
  {
   "id": "doukutu/5/10",
   "head": "{L03}謎の男\n{L02}",
   "jp": "そうだ！\nお前たちの戦いは\n過酷なものになるかもしれん。",
-  "en": ""
+  "en": "Indeed! The battles before you may prove harsh!"
  },
  {
   "id": "doukutu/5/11",
   "head": "{L03}謎の男\n{L02}",
   "jp": "だが、道は長く険しくとも、\n必ずや一筋の光明が闇を切り裂き\nお前たちを照らし出すはずだ。",
-  "en": ""
+  "en": "But though the road be long and steep, a single ray of light shall surely cleave the darkness and shine upon you!"
  },
  {
   "id": "doukutu/5/12",
   "head": "{L03}謎の男\n{L02}",
   "jp": "しかし、そこに至るには\nお前たち自身の精進が\n必須となるだろう…",
-  "en": ""
+  "en": "Yet to reach that place, you must devote yourselves to your training..."
  },
  {
   "id": "doukutu/5/13",
   "head": "{L03}謎の男\n{L02}",
   "jp": "自分が編み出した技は\nこの先、必ず役に立つはずだ！",
-  "en": ""
+  "en": "The technique I devised is certain to serve you well in the days ahead!"
  },
  {
   "id": "doukutu/5/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（じーん…かっこいいかも。）",
-  "en": ""
+  "en": "(Wow... He's actually pretty cool.)"
  },
  {
   "id": "doukutu/5/15",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今一度、問おう！\n我が技を会得する覚悟はあるか？",
-  "en": ""
+  "en": "I ask you once more! Are you prepared to master my technique?"
  },
  {
   "id": "doukutu/5/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ、是非お願いします！\n師匠っ！",
-  "en": ""
+  "en": "Yes! Please teach me, Master!"
  },
  {
   "id": "doukutu/5/17",
   "head": "{L03}謎の男\n{L02}",
   "jp": "その意気やよーしっっ！",
-  "en": ""
+  "en": "THAT'S the spirit!!"
  },
  {
   "id": "doukutu/5/18",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ったく…\nこーいうノリに弱いんだから。",
-  "en": ""
+  "en": "Geez... He's such a sucker for this stuff."
  },
  {
   "id": "doukutu/5/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（よーしっ、どんな特訓でも\n乗り越えてやるぞ！）",
-  "en": ""
+  "en": "(All right! No matter how tough the training is, I'll get through it!)"
  },
  {
   "id": "doukutu/5/20",
   "head": "{L03}謎の男\n{L02}",
   "jp": "では、少しの間でいいから\n眼を閉じてみろ。",
-  "en": ""
+  "en": "Then close your eyes. Just for a moment will do."
  },
  {
   "id": "doukutu/5/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ！",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "doukutu/5/22",
   "head": "{L35}{n29}\n{L33}",
   "jp": "へーい。",
-  "en": ""
+  "en": "Fiiine."
  },
  {
   "id": "doukutu/5/23",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "doukutu/5/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（す、すごい気だ！\nワクワク…）",
-  "en": ""
+  "en": "(Wh-what incredible energy! I can't wait...)"
  },
  {
   "id": "doukutu/5/25",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "doukutu/5/26",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "doukutu/5/27",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え、えっ？\nもう、おしまい？",
-  "en": ""
+  "en": "Huh? Wh-what? That's it?"
  },
  {
   "id": "doukutu/5/28",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、お手軽でいいだろ。",
-  "en": ""
+  "en": "Mm. Nice and easy, right?"
  },
  {
   "id": "doukutu/5/29",
   "head": "{L03}謎の男\n{L02}",
   "jp": "授けたのは、\n名づけて百式天眼・改。",
-  "en": ""
+  "en": "I have bestowed upon you the Hundred-Form Heavenly Eye, Mark II!"
  },
  {
   "id": "doukutu/5/30",
   "head": "{L03}謎の男\n{L02}",
   "jp": "おのれの近くにうごめく\n敵の気配を確実に察知できる\nナイスな技だ。",
-  "en": ""
+  "en": "With it, you can unfailingly sense any enemy that stirs nearby. It's a pretty nifty technique."
  },
  {
   "id": "doukutu/5/31",
   "head": "{L03}謎の男\n{L02}",
   "jp": "便利だろ？",
-  "en": ""
+  "en": "Handy, huh?"
  },
  {
   "id": "doukutu/5/32",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わお、ラッキー㈱",
-  "en": ""
+  "en": "Ooh, lucky us㈱"
  },
  {
   "id": "doukutu/5/33",
   "head": "{L03}謎の男\n{L02}",
   "jp": "何だ、{n30}。\n不服そうだな。",
-  "en": ""
+  "en": "What is it, {n30}? You look dissatisfied."
  },
  {
   "id": "doukutu/5/34",
   "head": "{L34}{n30}\n{L33}",
   "jp": "い、いえ、べつに…\nどうも、ありがとうございます。",
-  "en": ""
+  "en": "N-no, not at all... Um, thank you very much."
  },
  {
   "id": "doukutu/5/35",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむうむ、今後も精進しろよ。\nいつでも見守っているぞ。\nじゃあな。",
-  "en": ""
+  "en": "Good, good. Keep up your training. I shall always be watching over you. See ya."
  },
  {
   "id": "doukutu/6/0",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…よく、来たな。",
-  "en": ""
+  "en": "...So, you have come."
  },
  {
   "id": "doukutu/6/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あなたは…師匠！",
-  "en": ""
+  "en": "Oh, it's you... Master!"
  },
  {
   "id": "doukutu/6/2",
   "head": "{L03}謎の男\n{L02}",
   "jp": "神像集めは進んでいるか？",
-  "en": ""
+  "en": "Is your search for the idols going well?"
  },
  {
   "id": "doukutu/6/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ど、どうして、そんなコトまで\n知っているんですか？",
-  "en": ""
+  "en": "H-how do you know about that, too?"
  },
  {
   "id": "doukutu/6/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ひょっとして\nわたしの追っかけ？",
-  "en": ""
+  "en": "Are you, like, a fan of mine or something?"
  },
  {
   "id": "doukutu/6/5",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はっはっはっ。\nそれほど暇じゃない。",
-  "en": ""
+  "en": "Ha ha ha. I do not have that much free time."
  },
  {
   "id": "doukutu/6/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "むかっ。",
-  "en": ""
+  "en": "Grr."
  },
  {
   "id": "doukutu/6/7",
   "head": "{L03}謎の男\n{L02}",
   "jp": "一応、これは自分の任務の１つだな。",
-  "en": ""
+  "en": "I suppose you could call this one of my duties."
  },
  {
   "id": "doukutu/6/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（…任務？）",
-  "en": ""
+  "en": "(...Duties?)"
  },
  {
   "id": "doukutu/6/9",
   "head": "{L03}謎の男\n{L02}",
   "jp": "さて、今日も頑張るお前たちに\n技を授けにきた。",
-  "en": ""
+  "en": "Now then. You have been working hard again, so I have come to bestow another technique!"
  },
  {
   "id": "doukutu/6/10",
   "head": "{L03}謎の男\n{L02}",
   "jp": "さぁ！！\nさっそく目を閉じるがいい！",
-  "en": ""
+  "en": "Come!! Close your eyes at once!"
  },
  {
   "id": "doukutu/6/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あの…ちょっといいですか？",
-  "en": ""
+  "en": "U-um... Could I ask you something first?"
  },
  {
   "id": "doukutu/6/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠は、技って\nどうやって身につけたんですか？",
-  "en": ""
+  "en": "How did you learn your techniques, Master?"
  },
  {
   "id": "doukutu/6/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "特訓とか、修行とか…\nそれともボクたちのように…",
-  "en": ""
+  "en": "Was it special training, or ascetic discipline... or was it the way we do it?"
  },
  {
   "id": "doukutu/6/14",
   "head": "{L03}謎の男\n{L02}",
   "jp": "自分か？\n自分は修行して覚えたぞ。",
-  "en": ""
+  "en": "Me? I learned mine by training."
  },
  {
   "id": "doukutu/6/15",
   "head": "{L03}謎の男\n{L02}",
   "jp": "何だ、{n30}。\n修行がしたいのか？",
-  "en": ""
+  "en": "What's this, {n30}? Do you wish to train?"
  },
  {
   "id": "doukutu/6/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はっ、はい！",
-  "en": ""
+  "en": "Y-yes, sir!"
  },
  {
   "id": "doukutu/6/17",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今時、殊勝というか奇特な奴だな…",
-  "en": ""
+  "en": "How admirable. Or just plain odd, in this day and age..."
  },
  {
   "id": "doukutu/6/18",
   "head": "{L03}謎の男\n{L02}",
   "jp": "よかろう！\nでは、特別に修行をつけてやるっ！",
-  "en": ""
+  "en": "Very well! I shall make an exception and train you myself!"
  },
  {
   "id": "doukutu/6/19",
   "head": "{L35}{n29}\n{L33}",
   "jp": "え～、何でわざわざ\nめんどくさいほうを選ぶのよ！",
-  "en": ""
+  "en": "Whaaat? Why would you go and pick the hard way!?"
  },
  {
   "id": "doukutu/6/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "だ、だって、\nそのほうが達成感あって\nウレシイじゃない。",
-  "en": ""
+  "en": "B-but it feels so much more rewarding that way. Wouldn't that be nice?"
  },
  {
   "id": "doukutu/6/21",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ちなみに…",
-  "en": ""
+  "en": "By the way..."
  },
  {
   "id": "doukutu/6/22",
   "head": "{L03}謎の男\n{L02}",
   "jp": "修行で覚えると５年はかかるぞ。\nたぶん。",
-  "en": ""
+  "en": "Learning it by training takes 5 years. Probably."
  },
  {
   "id": "doukutu/6/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "がーん…",
-  "en": ""
+  "en": "Gah..."
  },
  {
   "id": "doukutu/6/24",
   "head": "{L03}謎の男\n{L02}",
   "jp": "自分もたしか\nそれくらいかかったはずだ。",
-  "en": ""
+  "en": "I believe it took me about that long."
  },
  {
   "id": "doukutu/6/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "……………",
-  "en": ""
+  "en": "..............."
  },
  {
   "id": "doukutu/6/26",
   "head": "{L34}{n30}\n{L33}",
   "jp": "スミマセン、\nいつも通りでお願いします。",
-  "en": ""
+  "en": "I'm sorry. The usual way, please."
  },
  {
   "id": "doukutu/6/27",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…そうか。\nまぁ、そのほうがいいかもな。",
-  "en": ""
+  "en": "...I see. Yeah, that's probably for the best."
  },
  {
   "id": "doukutu/6/28",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…ハンパ者。",
-  "en": ""
+  "en": "...Quitter."
  },
  {
   "id": "doukutu/6/29",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ご、ごめん。",
-  "en": ""
+  "en": "S-sorry."
  },
  {
   "id": "doukutu/6/30",
   "head": "{L03}謎の男\n{L02}",
   "jp": "その昔、自分はサボりたい一心で\n楽して技を身につける方法を\n編み出したんだが…",
-  "en": ""
+  "en": "Long ago, I wanted to skip training so badly that I invented an easy way to learn techniques..."
  },
  {
   "id": "doukutu/6/31",
   "head": "{L03}謎の男\n{L02}",
   "jp": "考えてみたら、\n自分は技を身につけた後なので\n結局楽にはならなかった。",
-  "en": ""
+  "en": "But come to think of it, I had already learned all of mine by then. It didn't save me any work at all."
  },
  {
   "id": "doukutu/6/32",
   "head": "{L03}謎の男\n{L02}",
   "jp": "懐かしい思い出だ…",
-  "en": ""
+  "en": "Ah, memories..."
  },
  {
   "id": "doukutu/6/33",
   "head": "{L03}謎の男\n{L02}",
   "jp": "まぁ、その話はいい。\nでは、眼を閉じろ！",
-  "en": ""
+  "en": "Well, enough about that. Now, close your eyes!"
  },
  {
   "id": "doukutu/6/34",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ！",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "doukutu/6/35",
   "head": "{L35}{n29}\n{L33}",
   "jp": "へーい。",
-  "en": ""
+  "en": "Fiiine."
  },
  {
   "id": "doukutu/6/36",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "doukutu/6/37",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "doukutu/6/38",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "doukutu/6/39",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こ、これは…",
-  "en": ""
+  "en": "Th-this is..."
  },
  {
   "id": "doukutu/6/40",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふーん…\n何か新しい力が\n流れ込んできた気がする。",
-  "en": ""
+  "en": "Hmm... It feels like some kind of new power just flowed into me."
  },
  {
   "id": "doukutu/6/41",
   "head": "{L03}謎の男\n{L02}",
   "jp": "名づけて王者練極気功！",
-  "en": ""
+  "en": "I call it Sovereign Qi Mastery!"
  },
  {
   "id": "doukutu/6/42",
   "head": "{L03}謎の男\n{L02}",
   "jp": "おのれの潜在能力を\n引き出す技能といっていい。",
-  "en": ""
+  "en": "You might say it is a skill that draws out your hidden potential."
  },
  {
   "id": "doukutu/6/43",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今までお前たちはコンボを５つ貯めて\nおまけの一撃を放っていた。",
-  "en": ""
+  "en": "Until now, you built up a combo of 5 and then unleashed a bonus strike."
  },
  {
   "id": "doukutu/6/44",
   "head": "{L03}謎の男\n{L02}",
   "jp": "しかし、今１０コ貯められるように\nなったはずだ！",
-  "en": ""
+  "en": "But from now on, you can build it all the way to 10!"
  },
  {
   "id": "doukutu/6/45",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おお。",
-  "en": ""
+  "en": "Ooh."
  },
  {
   "id": "doukutu/6/46",
   "head": "{L34}{n30}\n{L33}",
   "jp": "１０コまで\n貯めるとどうなるんですか？",
-  "en": ""
+  "en": "What happens when we build it up to 10?"
  },
  {
   "id": "doukutu/6/47",
   "head": "{L03}謎の男\n{L02}",
   "jp": "より強力で、特殊効果が付加された\n一撃を放てるようになる。",
-  "en": ""
+  "en": "You can unleash a mightier strike that carries a special effect."
  },
  {
   "id": "doukutu/6/48",
   "head": "{L34}{n30}\n{L33}",
   "jp": "特殊効果？",
-  "en": ""
+  "en": "A special effect?"
  },
  {
   "id": "doukutu/6/49",
   "head": "{L03}謎の男\n{L02}",
   "jp": "まぁ、使ってみれば分かるハズだ。\nそろそろ自分は行くぞ。",
-  "en": ""
+  "en": "Eh, try it out and you'll see. Anyway, I should get going."
  },
  {
   "id": "doukutu/6/50",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今後も精進するがいい。\nいつでもお前たちを見守っているぞ。",
-  "en": ""
+  "en": "Continue to train hard! I shall always be watching over you."
  },
  {
   "id": "doukutu/7/0",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…よく、来たな。",
-  "en": ""
+  "en": "...So, you have come."
  },
  {
   "id": "doukutu/7/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠！",
-  "en": ""
+  "en": "Master!"
  },
  {
   "id": "doukutu/7/2",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、元気にやっているようで\n何よりだ。",
-  "en": ""
+  "en": "Mm. I am glad to see you both in good health."
  },
  {
   "id": "doukutu/7/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠こそ！\nご無沙汰しています！",
-  "en": ""
+  "en": "You too, Master! It's been too long!"
  },
  {
   "id": "doukutu/7/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うーむ、暑苦しい…",
-  "en": ""
+  "en": "Ugh, it's getting all sweaty and manly in here..."
  },
  {
   "id": "doukutu/7/5",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今日、教えるのは奥義・双槌飛天㌘。\nお前たちが共同で攻撃できる技だ！",
-  "en": ""
+  "en": "Today I teach you the secret art, Twin Hammer Skyflight. With this, you two can attack together!"
  },
  {
   "id": "doukutu/7/6",
   "head": "{L03}謎の男\n{L02}",
   "jp": "２人で行動する以上、\n合体技は基本だからな。",
-  "en": ""
+  "en": "If you are going to fight as a pair, a combination attack is a must."
  },
  {
   "id": "doukutu/7/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "おお。",
-  "en": ""
+  "en": "Ooh."
  },
  {
   "id": "doukutu/7/8",
   "head": "{L03}謎の男\n{L02}",
   "jp": "よし、さっそく\n目を閉じろ。",
-  "en": ""
+  "en": "Good. Now close your eyes."
  },
  {
   "id": "doukutu/7/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい！",
-  "en": ""
+  "en": "Yes!"
  },
  {
   "id": "doukutu/7/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほーい。",
-  "en": ""
+  "en": "Okaaay."
  },
  {
   "id": "doukutu/7/11",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "doukutu/7/12",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "doukutu/7/13",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "doukutu/7/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それで\nどうしたらいいんですか？",
-  "en": ""
+  "en": "So, what do we have to do?"
  },
  {
   "id": "doukutu/7/15",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、まずは２人とも\n両手を腰に添える。",
-  "en": ""
+  "en": "Mm. First, you both place your hands on your hips."
  },
  {
   "id": "doukutu/7/16",
   "head": "{L03}謎の男\n{L02}",
   "jp": "しかるのちに向かい合って\n互いの腕を組んだあと、\n技の名前を叫ぶのだ！",
-  "en": ""
+  "en": "Then you face each other, link arms, and shout the name of the technique!"
  },
  {
   "id": "doukutu/7/17",
   "head": "{L03}謎の男\n{L02}",
   "jp": "コホン…",
-  "en": ""
+  "en": "Ahem..."
  },
  {
   "id": "doukutu/7/18",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…冗談だ。\nきちんと説明しよう。",
-  "en": ""
+  "en": "...I'm joking. Let me explain properly."
  },
  {
   "id": "doukutu/7/19",
   "head": "{L03}謎の男\n{L02}",
   "jp": "２人で１つのコンボをためると\nこの技がストックされるのだ。",
-  "en": ""
+  "en": "When the two of you build up a single combo together, you put this technique in stock."
  },
  {
   "id": "doukutu/7/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "と、言うと？",
-  "en": ""
+  "en": "Meaning?"
  },
  {
   "id": "doukutu/7/21",
   "head": "{L03}謎の男\n{L02}",
   "jp": "パートナーの攻撃を最低１発含めて\n連続ヒットを５発以上続ければ\nオッケーということだな。",
-  "en": ""
+  "en": "Meaning you land 5 hits or more in a row, and at least 1 of them is your partner's. Then you're all set."
  },
  {
   "id": "doukutu/7/22",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ちなみに\n攻撃の回数や順番は関係ない。",
-  "en": ""
+  "en": "By the way, it doesn't matter who hits how many times, or in what order."
  },
  {
   "id": "doukutu/7/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なるほど…\nわかりました！",
-  "en": ""
+  "en": "I see... Got it!"
  },
  {
   "id": "doukutu/7/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ご教示ありがとうございます、\n師匠っ！",
-  "en": ""
+  "en": "Thank you for your guidance, Master!"
  },
  {
   "id": "doukutu/7/25",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…今回でお前たちには\n自分の持つ全てを授けた！",
-  "en": ""
+  "en": "...With this, I have bestowed upon you all that I possess!"
  },
  {
   "id": "doukutu/7/26",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え、そうなんですか？",
-  "en": ""
+  "en": "Oh, really?"
  },
  {
   "id": "doukutu/7/27",
   "head": "{L03}謎の男\n{L02}",
   "jp": "よって、お前たちは既に\n免許皆伝の身！",
-  "en": ""
+  "en": "Therefore, you have now achieved full mastery!"
  },
  {
   "id": "doukutu/7/28",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}…\nよく頑張ったな。",
-  "en": ""
+  "en": "{n30}, {n29}... You have worked hard."
  },
  {
   "id": "doukutu/7/29",
   "head": "{L34}{n30}\n{L33}",
   "jp": "は、はいっ。",
-  "en": ""
+  "en": "Y-yes, sir."
  },
  {
   "id": "doukutu/7/30",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（あまり頑張った実感\nないんだけどな～。）",
-  "en": ""
+  "en": "(It doesn't really feel like we worked all that hard, though...)"
  },
  {
   "id": "doukutu/7/31",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、だが今後も精進を忘れるな。",
-  "en": ""
+  "en": "Mm. But do not neglect your training from here on."
  },
  {
   "id": "doukutu/7/32",
   "head": "{L03}謎の男\n{L02}",
   "jp": "それではな。",
-  "en": ""
+  "en": "Until we meet again."
  },
  {
   "id": "doukutu/7/33",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠っ、お達者で！",
-  "en": ""
+  "en": "Take care of yourself, Master!"
  },
  {
   "id": "doukutu/7/34",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…{n30}と{n29}もな。\nいつでもお前たちを\n見守っているぞ。",
-  "en": ""
+  "en": "...You too, {n30} and {n29}. I shall always be watching over you."
  },
  {
   "id": "doukutu/8/0",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…よく、来たな。",
-  "en": ""
+  "en": "...So, you have come."
  },
  {
   "id": "doukutu/8/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あなたは…師匠！",
-  "en": ""
+  "en": "It's you... Master!"
  },
  {
   "id": "doukutu/8/2",
   "head": "{L03}謎の男\n{L02}",
   "jp": "待っていたぞ。\n今日も新しい技を教えよう。",
-  "en": ""
+  "en": "I have been waiting. Today I shall teach you another new technique."
  },
  {
   "id": "doukutu/8/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠！\nボクたちはすでに\n免許皆伝の身では？",
-  "en": ""
+  "en": "Master! I thought we'd already achieved full mastery?"
  },
  {
   "id": "doukutu/8/4",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、その通り！",
-  "en": ""
+  "en": "Mm. Indeed you have!"
  },
  {
   "id": "doukutu/8/5",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今日教えるのは\n{n30}たちではない。",
-  "en": ""
+  "en": "But today's lesson is not for you two, {n30}."
  },
  {
   "id": "doukutu/8/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "doukutu/8/7",
   "head": "{L03}謎の男\n{L02}",
   "jp": "おまえだっ！",
-  "en": ""
+  "en": "It is YOU!"
  },
  {
   "id": "doukutu/8/8",
   "head": "{L03}{n21}\n{L02}",
   "jp": "みゃ～お。",
-  "en": ""
+  "en": "Meow~"
  },
  {
   "id": "doukutu/8/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お前って…{n28}？",
-  "en": ""
+  "en": "By 'you', you mean... {n28}?"
  },
  {
   "id": "doukutu/8/10",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、技を覚えて\nさらに２人の支えとなるがよい。",
-  "en": ""
+  "en": "Mm. Learn this technique, and be an even greater help to these two."
  },
  {
   "id": "doukutu/8/11",
   "head": "{L03}{n21}\n{L02}",
   "jp": "にゃっ。",
-  "en": ""
+  "en": "Mew."
  },
  {
   "id": "doukutu/8/12",
   "head": "{L03}謎の男\n{L02}",
   "jp": "いい返事だ…",
-  "en": ""
+  "en": "A fine answer..."
  },
  {
   "id": "doukutu/8/13",
   "head": "{L03}謎の男\n{L02}",
   "jp": "では、いくぞ！\n目を閉じるがいい！",
-  "en": ""
+  "en": "Then here we go! Close your eyes!"
  },
  {
   "id": "doukutu/8/14",
   "head": "{L03}{n21}\n{L02}",
   "jp": "みゃん㈱",
-  "en": ""
+  "en": "Mew㈱"
  },
  {
   "id": "doukutu/8/15",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "doukutu/8/16",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "doukutu/8/17",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "doukutu/8/18",
   "head": "{L03}{n21}\n{L02}",
   "jp": "にゃーお。",
-  "en": ""
+  "en": "Meooow."
  },
  {
   "id": "doukutu/8/19",
   "head": "{L03}謎の男\n{L02}",
   "jp": "そう、名づけて\n奥義・雷撃爪牙走！",
-  "en": ""
+  "en": "Indeed! I call this secret art Thunderclaw Rush!"
  },
  {
   "id": "doukutu/8/20",
   "head": "{L03}{n21}\n{L02}",
   "jp": "にゃ～？",
-  "en": ""
+  "en": "Mrow~?"
  },
  {
   "id": "doukutu/8/21",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、２人がコンボを貯めるとき、\n{n28}も手伝うのだ。",
-  "en": ""
+  "en": "Mm. When these two build up a combo, {n28} will lend a paw."
  },
  {
   "id": "doukutu/8/22",
   "head": "{L03}謎の男\n{L02}",
   "jp": "３人で１つのコンボを貯めた時\n三位一体にして強大無比の技を\n放つことができよう。",
-  "en": ""
+  "en": "When the 3 of you have built up a single combo, you can unleash the peerless might of a trinity!"
  },
  {
   "id": "doukutu/8/23",
   "head": "{L03}{n21}\n{L02}",
   "jp": "にゃん。",
-  "en": ""
+  "en": "Mew."
  },
  {
   "id": "doukutu/8/24",
   "head": "{L03}{n21}\n{L02}",
   "jp": "わんっ！",
-  "en": ""
+  "en": "Arf!"
  },
  {
   "id": "doukutu/8/25",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お前って…{n28}？",
-  "en": ""
+  "en": "By 'you', you mean... {n28}?"
  },
  {
   "id": "doukutu/8/26",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、技を覚えて\nさらに２人の支えとなるがよい。",
-  "en": ""
+  "en": "Mm. Learn this technique, and be an even greater help to these two."
  },
  {
   "id": "doukutu/8/27",
   "head": "{L03}{n21}\n{L02}",
   "jp": "うぉぅっ！",
-  "en": ""
+  "en": "Awoof!"
  },
  {
   "id": "doukutu/8/28",
   "head": "{L03}謎の男\n{L02}",
   "jp": "いい返事だ…",
-  "en": ""
+  "en": "A fine answer..."
  },
  {
   "id": "doukutu/8/29",
   "head": "{L03}謎の男\n{L02}",
   "jp": "では、いくぞ！\n目を閉じるがいい！",
-  "en": ""
+  "en": "Then here we go! Close your eyes!"
  },
  {
   "id": "doukutu/8/30",
   "head": "{L03}{n21}\n{L02}",
   "jp": "おんっ。",
-  "en": ""
+  "en": "Woof."
  },
  {
   "id": "doukutu/8/31",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "doukutu/8/32",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "doukutu/8/33",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "doukutu/8/34",
   "head": "{L03}{n21}\n{L02}",
   "jp": "うぉん。",
-  "en": ""
+  "en": "Wuff."
  },
  {
   "id": "doukutu/8/35",
   "head": "{L03}謎の男\n{L02}",
   "jp": "そう、名づけて\n奥義・雷撃爪牙走！",
-  "en": ""
+  "en": "Indeed! I call this secret art Thunderclaw Rush!"
  },
  {
   "id": "doukutu/8/36",
   "head": "{L03}{n21}\n{L02}",
   "jp": "わぉぅ？",
-  "en": ""
+  "en": "Awoo?"
  },
  {
   "id": "doukutu/8/37",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、２人がコンボを貯めるとき、\n{n28}も手伝うのだ。",
-  "en": ""
+  "en": "Mm. When these two build up a combo, {n28} will lend a paw."
  },
  {
   "id": "doukutu/8/38",
   "head": "{L03}謎の男\n{L02}",
   "jp": "３人で１つのコンボを貯めた時\n三位一体にして強大無比の技を\n放つことができよう。",
-  "en": ""
+  "en": "When the 3 of you have built up a single combo, you can unleash the peerless might of a trinity!"
  },
  {
   "id": "doukutu/8/39",
   "head": "{L03}{n21}\n{L02}",
   "jp": "うぉん！",
-  "en": ""
+  "en": "Wuff!"
  },
  {
   "id": "doukutu/8/40",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、さらに精進するのだぞ。",
-  "en": ""
+  "en": "Mm. Train harder still."
  },
  {
   "id": "doukutu/8/41",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}、{n28}！\n自分がしてやれるのはここまでだ。",
-  "en": ""
+  "en": "{n30}! {n29}! {n28}! This is all that I can do for you."
  },
  {
   "id": "doukutu/8/42",
   "head": "{L03}謎の男\n{L02}",
   "jp": "あとはお前たちの力で\n道を切り開け！",
-  "en": ""
+  "en": "Now carve out your path with your own strength!"
  },
  {
   "id": "doukutu/8/43",
   "head": "{L34}{n30}\n{L33}",
   "jp": "は、はい！\n長い間のご指導、\nありがとうございました！",
-  "en": ""
+  "en": "Y-yes! Thank you very much for teaching us all this time!"
  },
  {
   "id": "doukutu/8/44",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、それじゃあな。\nお前たちの健闘を祈るぞ。",
-  "en": ""
+  "en": "Mm. Well, see ya. I wish you victory in battle."
  },
  {
   "id": "doukutu/8/45",
   "head": "{L35}{n29}\n{L33}",
   "jp": "行っちゃった…\n結局何者？",
-  "en": ""
+  "en": "And there he goes... So who WAS that guy?"
  },
  {
   "id": "doukutu/8/46",
   "head": "{L34}{n30}\n{L33}",
   "jp": "分からないけど、\nきっとまた会える気がするんだ…",
-  "en": ""
+  "en": "I don't know, but I have a feeling we'll see him again..."
  },
  {
   "id": "doukutu/9/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠！",
-  "en": ""
+  "en": "Master!"
  },
  {
   "id": "doukutu/9/1",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}…\nお前たちに力を貸す者が\n家にいるはずだ。",
-  "en": ""
+  "en": "{n30}, {n29}... In your house, there should be one who can lend you their strength."
  },
  {
   "id": "doukutu/9/2",
   "head": "{L03}謎の男\n{L02}",
   "jp": "その者を連れてくるがいい！",
-  "en": ""
+  "en": "Bring that one to me!"
  },
  {
   "id": "doukutu/9/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えっ、そんな人いたかなぁ…",
-  "en": ""
+  "en": "Huh? Do we have anyone like that...?"
  },
  {
   "id": "doukutu/10/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠！",
-  "en": ""
+  "en": "Master!"
  },
  {
   "id": "doukutu/10/1",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}…",
-  "en": ""
+  "en": "{n30}, {n29}..."
  },
  {
   "id": "doukutu/10/2",
   "head": "{L03}謎の男\n{L02}",
   "jp": "このアルジェスには\n冒険を助けてくれる者が\nお前たちを待っている。",
-  "en": ""
+  "en": "Here on Arges, there is one who waits to aid you on your adventure."
  },
  {
   "id": "doukutu/10/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そうなんですか？",
-  "en": ""
+  "en": "R-really?"
  },
  {
   "id": "doukutu/10/4",
   "head": "{L03}謎の男\n{L02}",
   "jp": "そうだ。\nヒポリタの丘へ行って見るがいい。",
-  "en": ""
+  "en": "Indeed. Go and look on Hippolyta Hill."
  },
  {
   "id": "doukutu/10/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "は、はいっ。\n（誰だろう？）",
-  "en": ""
+  "en": "Y-yes, sir. (I wonder who it is?)"
  },
  {
   "id": "doukutu/11/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あれ…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "doukutu/11/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "何か落ちてるよ。",
-  "en": ""
+  "en": "There's something on the ground."
  },
  {
   "id": "doukutu/12/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なーんだ本か。\nつまらん。",
-  "en": ""
+  "en": "Oh, just a book. Boring."
  },
  {
   "id": "doukutu/12/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "何の本だろう…",
-  "en": ""
+  "en": "I wonder what it's about..."
  },
  {
   "id": "doukutu/12/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんなところに落ちてるのに\nずいぶん新しいなぁ。",
-  "en": ""
+  "en": "It looks awfully new for something lying around in a place like this."
  },
  {
   "id": "doukutu/12/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "エッチな本じゃないでしょうね。",
-  "en": ""
+  "en": "It had better not be a dirty book."
  },
  {
   "id": "doukutu/12/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}、\nちょっと待った！",
-  "en": ""
+  "en": "{n30}, wait a sec!"
  },
  {
   "id": "doukutu/13/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わわっ！",
-  "en": ""
+  "en": "Yikes!"
  },
  {
   "id": "doukutu/13/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ビックリした…\n何かビリッときたよ。",
-  "en": ""
+  "en": "That startled me... It gave me some kind of shock."
  },
  {
   "id": "doukutu/13/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何かの力が\n封印されてたみたい。",
-  "en": ""
+  "en": "Looks like there was some kind of power sealed in it."
  },
  {
   "id": "doukutu/13/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "早く言ってよ、もう。",
-  "en": ""
+  "en": "You could have told me sooner."
  },
  {
   "id": "doukutu/13/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "で、何の本？",
-  "en": ""
+  "en": "So, what's the book?"
  },
  {
   "id": "doukutu/13/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えーと、『奥義書』って書いてある。",
-  "en": ""
+  "en": "Let's see... It says 'Book of Secret Arts'."
  },
  {
   "id": "doukutu/13/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "奥義だって、ワクワク。\n読んでみるね。",
-  "en": ""
+  "en": "Secret arts! I can't wait. Let me read it."
  },
  {
   "id": "doukutu/13/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『拝啓、{n30}と{n29}へ』",
-  "en": ""
+  "en": "'Dear {n30} and {n29}...'"
  },
  {
   "id": "doukutu/13/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "って、何でわたしたちの\n名前が書いてあるのよ！",
-  "en": ""
+  "en": "Hold on, why are OUR names in there!?"
  },
  {
   "id": "doukutu/13/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "さ、さぁ。",
-  "en": ""
+  "en": "I-I have no idea."
  },
  {
   "id": "doukutu/13/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『お前たちは大きな運命の渦へと\n巻き込まれつつある。』",
-  "en": ""
+  "en": "'You are being drawn into the great whirlpool of destiny.'"
  },
  {
   "id": "doukutu/13/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『この先、今のままでは正直\nつらい戦いになるであろう。』",
-  "en": ""
+  "en": "'Frankly, as you are now, the battles ahead will be hard on you.'"
  },
  {
   "id": "doukutu/13/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『そこで、我が秘技を託さんと\n筆をとった。』",
-  "en": ""
+  "en": "'I have therefore taken up my pen to entrust you with my secret technique.'"
  },
  {
   "id": "doukutu/13/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "しかも、ずいぶん\nエラそうな文面ね。",
-  "en": ""
+  "en": "And he's pretty full of himself, too."
  },
  {
   "id": "doukutu/13/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん、どことなく誰かの\nしゃべり方に似てるような…",
-  "en": ""
+  "en": "Hmm, it kind of sounds like the way somebody talks..."
  },
  {
   "id": "doukutu/13/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "技を教えてくれるって書いてあるけど\nどうしたらいいのかな。",
-  "en": ""
+  "en": "It says it'll teach us a technique, but what are we supposed to do?"
  },
  {
   "id": "doukutu/13/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『本書を手にした時に\n既に我が技を体得しているはずだ。\n以下にその説明を記す。』",
-  "en": ""
+  "en": "'Once you have taken this book in hand, the technique should already be yours. It is explained below.'"
  },
  {
   "id": "doukutu/13/17",
   "head": "{L35}{n29}\n{L33}",
   "jp": "読むだけでいいってこと？",
-  "en": ""
+  "en": "So all we have to do is read it?"
  },
  {
   "id": "doukutu/13/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "さっきビリッときたけど\nアレで技を覚えたのかなぁ。",
-  "en": ""
+  "en": "I did feel that shock earlier. Maybe that's how we learned it?"
  },
  {
   "id": "doukutu/13/19",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うーん…\nで、続きは？",
-  "en": ""
+  "en": "Hmm... So, what else does it say?"
  },
  {
   "id": "doukutu/14/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "前に落ちてた奥義書と同じね。\n{n30}拾ってみてよ。",
-  "en": ""
+  "en": "It's a Book of Secret Arts, just like the one we found before. Pick it up, {n30}."
  },
  {
   "id": "doukutu/14/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "また、ビリッとするのかな。\nあの感覚が好きじゃないんだけど…",
-  "en": ""
+  "en": "Is it going to shock me again? I really don't like that feeling..."
  },
  {
   "id": "doukutu/15/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "や、やっぱりビリッとくるなぁ。\n読んでみるね。",
-  "en": ""
+  "en": "Y-yep, there's the shock. Okay, I'll read it."
  },
  {
   "id": "doukutu/15/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えーと…",
-  "en": ""
+  "en": "Let's see..."
  },
  {
   "id": "doukutu/15/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『拝啓、{n30}と{n29}へ\n本書でもお前たちに技を託そう。』",
-  "en": ""
+  "en": "'Dear {n30} and {n29}... In this book, too, I entrust you with a technique.'"
  },
  {
   "id": "doukutu/16/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は雷撃爪牙走。\n三位一体にして強大無比の技なり。』",
-  "en": ""
+  "en": "'It is called Thunderclaw Rush. A technique of peerless might, in which three become one.'"
  },
  {
   "id": "doukutu/16/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『この技は、３者の協力が必要。\n３者で１つのコンボを貯めるべし。』",
-  "en": ""
+  "en": "'This technique takes the cooperation of all 3. Build up a single combo together.'"
  },
  {
   "id": "doukutu/16/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『さすれば必殺の技放つこと\nかなわん。』",
-  "en": ""
+  "en": "'Do so, and you shall unleash a deadly technique.'"
  },
  {
   "id": "doukutu/17/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は雷撃爪牙走。\n三位一体にして強大無比の技なり。』",
-  "en": ""
+  "en": "'It is called Thunderclaw Rush. A technique of peerless might, in which three become one.'"
  },
  {
   "id": "doukutu/17/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『体得するには、３者の力が必要。\n３人目となる者を連れてくるべし。』",
-  "en": ""
+  "en": "'To master it takes the strength of 3. Bring with you the one who shall be the third.'"
  },
  {
   "id": "doukutu/17/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『もし、３者となるものに\n心当たりがなければ、ヒポリタの丘に\nその姿を求めよ。』",
-  "en": ""
+  "en": "'If you know of no one who could be the third, seek that one on Hippolyta Hill.'"
  },
  {
   "id": "doukutu/17/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あれ？\n本が消えちゃった…",
-  "en": ""
+  "en": "H-huh? The book disappeared..."
  },
  {
   "id": "doukutu/17/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "もう１人、仲間つれて\n出直せってコトかな。",
-  "en": ""
+  "en": "I guess it wants us to find one more friend and come back."
  },
  {
   "id": "doukutu/17/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "え～、めんどくさいなぁ。\nそれにあと１人って誰だろ？",
-  "en": ""
+  "en": "Ugh, what a pain. And who's this third one supposed to be?"
  },
  {
   "id": "doukutu/18/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は双槌飛天㌘。\n２人が協力することで\n絶大な威力を発揮する技なり。』",
-  "en": ""
+  "en": "'It is called Twin Hammer Skyflight. A technique of tremendous power, born of two working as one.'"
  },
  {
   "id": "doukutu/18/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『２人で１つのコンボを貯めるべし。\nさすれば、おまけの一撃同様に\nこの技がストックされよう。』",
-  "en": ""
+  "en": "'Build up a single combo together, and this technique will be put in stock, just like a bonus strike.'"
  },
  {
   "id": "doukutu/19/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は王者練極気功。\n己の潜在能力を高める術なり。』",
-  "en": ""
+  "en": "'It is called Sovereign Qi Mastery. An art that heightens your hidden potential.'"
  },
  {
   "id": "doukutu/19/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『コンボを１０コ貯めることにより\nより強力な一撃を放つことを\n可能とせん。』",
-  "en": ""
+  "en": "'By building up a combo of 10, you can unleash a mightier strike.'"
  },
  {
   "id": "doukutu/20/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は百式天眼・改。\n敵の気配を察知する術なり。』",
-  "en": ""
+  "en": "'It is called the Hundred-Form Heavenly Eye, Mark II. An art for sensing the presence of enemies.'"
  },
  {
   "id": "doukutu/20/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『精神を糸を紡ぐがごとく集中し、\n己が神経を研ぎ澄ませ。』",
-  "en": ""
+  "en": "'Focus your mind as if you were spinning thread, and hone your every nerve.'"
  },
  {
   "id": "doukutu/20/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『これを成せば、戦いを有利に\n進めることあいならん。』",
-  "en": ""
+  "en": "'Achieve this, and you shall hold the advantage in battle.'"
  },
  {
   "id": "doukutu/21/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ホントに使えるように\nなったのかなー。",
-  "en": ""
+  "en": "Can we really use it now?"
  },
  {
   "id": "doukutu/21/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "後で試してみよう！",
-  "en": ""
+  "en": "Let's try it out later!"
  }
 ]

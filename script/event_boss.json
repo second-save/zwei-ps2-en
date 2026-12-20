@@ -3,97 +3,97 @@
   "id": "event_boss/0/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ずいぶん大きな部屋ね～。",
-  "en": ""
+  "en": "Wow, this is one big room."
  },
  {
   "id": "event_boss/0/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あれ…\n向こうにも扉があるよ。",
-  "en": ""
+  "en": "Oh... There's another door over there."
  },
  {
   "id": "event_boss/1/0",
   "head": "{L03}？？？\n{L02}",
   "jp": "ふっふっふっ…\n最初の封印は解けたニャ。",
-  "en": ""
+  "en": "Heh heh heh... The first seal is undone. Nya."
  },
  {
   "id": "event_boss/1/1",
   "head": "{L03}？？？\n{L02}",
   "jp": "この調子で、神像を使って\n残りの封印も解いていけば…",
-  "en": ""
+  "en": "Now, if we keep using the idols to undo the rest of the seals..."
  },
  {
   "id": "event_boss/1/2",
   "head": "{L03}？？？\n{L02}",
   "jp": "…むふふ、完〒ニャ！",
-  "en": ""
+  "en": "...Heh heh. Purr-fect!"
  },
  {
   "id": "event_boss/2/0",
   "head": "{L03}？？？\n{L02}",
   "jp": "な、なんニャ！\nおまえらは～ッ！？",
-  "en": ""
+  "en": "Wh-what the--!? Who are mew people!?"
  },
  {
   "id": "event_boss/2/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それはこっちのセリフ。",
-  "en": ""
+  "en": "That's MY line."
  },
  {
   "id": "event_boss/2/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんた、マジで怪しいわよ。",
-  "en": ""
+  "en": "You are seriously shady, you know that?"
  },
  {
   "id": "event_boss/2/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "言葉がしゃべれるってことは\nモンスターじゃ無さそうだけど…",
-  "en": ""
+  "en": "It can talk, so I don't think it's a monster..."
  },
  {
   "id": "event_boss/2/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱり、ネコなのかなぁ？",
-  "en": ""
+  "en": "Maybe it's a cat after all?"
  },
  {
   "id": "event_boss/2/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ネコに失礼でしょ。",
-  "en": ""
+  "en": "Don't insult cats."
  },
  {
   "id": "event_boss/2/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "こんな可愛くないネコ\n見たことない。",
-  "en": ""
+  "en": "I've never seen a cat this un-cute."
  },
  {
   "id": "event_boss/2/7",
   "head": "{L03}？？？\n{L02}",
   "jp": "ネコ言うニャ──ッ！",
-  "en": ""
+  "en": "I am NYOT a cat--!"
  },
  {
   "id": "event_boss/2/8",
   "head": "{L03}？？？\n{L02}",
   "jp": "仕方ない…\n名前を教えてやるニャ。",
-  "en": ""
+  "en": "Very well... I shall grant you my name. Nya."
  },
  {
   "id": "event_boss/2/9",
   "head": "{L03}？？？\n{L02}",
   "jp": "我輩の名は、魔道師コルベット！",
-  "en": ""
+  "en": "I am the mage Corvette!"
  },
  {
   "id": "event_boss/2/10",
   "head": "{L03}？？？\n{L02}",
   "jp": "魔王ヴェスパーの部下にして\n魔軍にその人ありと恐れられた\n伝説の大魔道師ニャ！",
-  "en": ""
+  "en": "Servant of Demon Lord Vesper, dreaded pride of the demon army, and archmage of legend! Nya!"
  },
  {
   "id": "event_boss/2/11",
@@ -111,757 +111,757 @@
   "id": "event_boss/2/13",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ニャハハ、恐れ入ったか。",
-  "en": ""
+  "en": "Nyahaha! Speechless with awe, I see."
  },
  {
   "id": "event_boss/2/14",
   "head": "{L03}{n21}\n{L02}",
   "jp": "愚かな人間たちよ。\nひれ伏すがいいニャ！",
-  "en": ""
+  "en": "Foolish humans. Grovel before me! Nya!"
  },
  {
   "id": "event_boss/2/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…ぷっ……",
-  "en": ""
+  "en": "...Pfft..."
  },
  {
   "id": "event_boss/2/16",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…くくっ…！",
-  "en": ""
+  "en": "...Snrk...!"
  },
  {
   "id": "event_boss/2/17",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ニャ？",
-  "en": ""
+  "en": "Nya?"
  },
  {
   "id": "event_boss/2/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あはは～！",
-  "en": ""
+  "en": "Ahahaha!"
  },
  {
   "id": "event_boss/2/19",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ひーっ、面白すぎる！",
-  "en": ""
+  "en": "Hee hee hee! Oh, that's too good!"
  },
  {
   "id": "event_boss/2/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何を言うかと思ったら\n『魔王の部下』だってさ～！",
-  "en": ""
+  "en": "Of all the things to come out with... 'Servant of the Demon Lord,' he says!"
  },
  {
   "id": "event_boss/2/21",
   "head": "{L35}{n29}\n{L33}",
   "jp": "こりゃお姉さん\n一本取られちゃったなぁ！",
-  "en": ""
+  "en": "Okay, okay, you got me. Good one!"
  },
  {
   "id": "event_boss/2/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あはは…{n29}…\nそんなに笑ったら悪いよ…",
-  "en": ""
+  "en": "Ahaha... {n29}... It's not nice to laugh that hard..."
  },
  {
   "id": "event_boss/2/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "この人（？）だって\n場を和ませるつもりで\n言ったんだろうからさぁ…",
-  "en": ""
+  "en": "I'm sure this person (?) was only trying to lighten the mood..."
  },
  {
   "id": "event_boss/2/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…くくっ…あはは…",
-  "en": ""
+  "en": "...Pfft... Ahaha..."
  },
  {
   "id": "event_boss/2/25",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もー、和みすぎよ。",
-  "en": ""
+  "en": "Any lighter and I'll float away."
  },
  {
   "id": "event_boss/2/26",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}も\n少しは見習ったら？",
-  "en": ""
+  "en": "You could learn a thing or two from him, {n30}."
  },
  {
   "id": "event_boss/2/27",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ギャグを言うんだったら\nせめてこれくらいは\nパンチを効かせなきゃ☆",
-  "en": ""
+  "en": "If you're going to tell jokes, they need at least this much punch ☆"
  },
  {
   "id": "event_boss/2/28",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…\n自分の未熟さを思い知ったよ。",
-  "en": ""
+  "en": "Yeah... I see now how far I still have to go."
  },
  {
   "id": "event_boss/2/29",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…キサマら…",
-  "en": ""
+  "en": "...You little..."
  },
  {
   "id": "event_boss/2/30",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、ボクの名前は\n{n30}って言います。",
-  "en": ""
+  "en": "Oh, my name is {n30}."
  },
  {
   "id": "event_boss/2/31",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたし、{n29}。",
-  "en": ""
+  "en": "I'm {n29}."
  },
  {
   "id": "event_boss/2/32",
   "head": "{L35}{n29}\n{L33}",
   "jp": "よろしくね㈱",
-  "en": ""
+  "en": "Nice to meet you㈱"
  },
  {
   "id": "event_boss/2/33",
   "head": "{L03}{n21}\n{L02}",
   "jp": "なに、ほがらかに\n自己紹介しとるかッッ！",
-  "en": ""
+  "en": "Don't you cheerfully introduce yourselves to me--!!"
  },
  {
   "id": "event_boss/2/34",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…子供だから\n見逃してやろうと思ったが\n気が変わった…",
-  "en": ""
+  "en": "...You are only children, so I was going to let you go. But I have changed my mind..."
  },
  {
   "id": "event_boss/2/35",
   "head": "{L03}{n21}\n{L02}",
   "jp": "恐怖のドン底に\n叩き落してくれるニャ！",
-  "en": ""
+  "en": "I shall hurl you into the very pits of terror! Nya!"
  },
  {
   "id": "event_boss/3/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…静寂より出でよ…",
-  "en": ""
+  "en": "...Come forth from the silence..."
  },
  {
   "id": "event_boss/3/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "森の巨人、ダークフット！",
-  "en": ""
+  "en": "Darkfoot, Giant of the Woods!"
  },
  {
   "id": "event_boss/4/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…紅蓮より出でよ…",
-  "en": ""
+  "en": "...Come forth from the crimson flames..."
  },
  {
   "id": "event_boss/4/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "火焔鳥、フェニックス！",
-  "en": ""
+  "en": "Phoenix, the Firebird!"
  },
  {
   "id": "event_boss/5/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…水底より出でよ…",
-  "en": ""
+  "en": "...Come forth from the watery deep..."
  },
  {
   "id": "event_boss/5/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "邪水龍、レヴィアタン！",
-  "en": ""
+  "en": "Leviathan, the Fell Water Dragon!"
  },
  {
   "id": "event_boss/6/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…地底より出でよ…",
-  "en": ""
+  "en": "...Come forth from beneath the earth..."
  },
  {
   "id": "event_boss/6/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "双頭の地竜、ヒュドラ！",
-  "en": ""
+  "en": "Hydra, the Two-Headed Earth Dragon!"
  },
  {
   "id": "event_boss/7/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わぁ…芸が細かい。\nまるで本物みたいだよ。",
-  "en": ""
+  "en": "Wow... Look at all that detail. It's almost like the real thing."
  },
  {
   "id": "event_boss/7/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…{n30}。\nちょっとマズイかも。",
-  "en": ""
+  "en": "...{n30}. We may have a problem."
  },
  {
   "id": "event_boss/7/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なにが？",
-  "en": ""
+  "en": "What's wrong?"
  },
  {
   "id": "event_boss/7/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そのデカブツ、\n正真正銘の本物みたい。",
-  "en": ""
+  "en": "That big lug there? I think it IS the real thing."
  },
  {
   "id": "event_boss/7/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それも、タチの悪い召喚用。",
-  "en": ""
+  "en": "And it's a summon. The nasty kind."
  },
  {
   "id": "event_boss/7/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…え゛…",
-  "en": ""
+  "en": "...Urk..."
  },
  {
   "id": "event_boss/7/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今さら気付いても遅い…",
-  "en": ""
+  "en": "Too late to notice that now..."
  },
  {
   "id": "event_boss/7/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "思い知るがいいニャ！",
-  "en": ""
+  "en": "Now you will learn your lesson! Nya!"
  },
  {
   "id": "event_boss/8/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "で、出たぁ～！",
-  "en": ""
+  "en": "I-it's here!"
  },
  {
   "id": "event_boss/8/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "このバカネコ…\nおいたが過ぎるんじゃない？",
-  "en": ""
+  "en": "You idiot cat... Don't you think this prank's gone a bit far?"
  },
  {
   "id": "event_boss/8/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "計画をジャマしそうな連中は\n芽のうちに摘み取っておく…",
-  "en": ""
+  "en": "Anyone who might get in the way of our plan gets nipped in the bud..."
  },
  {
   "id": "event_boss/8/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それでは、さらばニャ！",
-  "en": ""
+  "en": "And so, farewell! Nya!"
  },
  {
   "id": "event_boss/9/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…出たな！",
-  "en": ""
+  "en": "...There you are!"
  },
  {
   "id": "event_boss/9/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちっ、メンドーね。",
-  "en": ""
+  "en": "Tch. What a pain."
  },
  {
   "id": "event_boss/9/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ニャハハ！",
-  "en": ""
+  "en": "Nyahaha!"
  },
  {
   "id": "event_boss/9/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "たとえ『宝玉』を持っていようが\nわが召喚魔法の前には赤子も同然。",
-  "en": ""
+  "en": "Even with an 'orb' in hand, you are helpless babes before my summoning magic."
  },
  {
   "id": "event_boss/9/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "せいぜい足掻くがいいニャ！",
-  "en": ""
+  "en": "Go on, struggle all you like! Nya!"
  },
  {
   "id": "event_boss/10/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…そろそろ\nパターン化してきたわね～。",
-  "en": ""
+  "en": "...This is turning into a pattern, isn't it?"
  },
  {
   "id": "event_boss/10/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん、たしかに。\n最初ほどの驚きはないね。",
-  "en": ""
+  "en": "Hmm, it is. It's not as shocking as it was the first time."
  },
  {
   "id": "event_boss/10/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "たまにはさー。\nあんた自身がかかってきたら？",
-  "en": ""
+  "en": "How about YOU fight us for once?"
  },
  {
   "id": "event_boss/10/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それとも、あんた自身は\nあんま強くないっていうオチ？",
-  "en": ""
+  "en": "Or is the punchline that you're actually kind of a wimp?"
  },
  {
   "id": "event_boss/10/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "う、うるさいニャ！",
-  "en": ""
+  "en": "Sh-shut up! Nya!"
  },
  {
   "id": "event_boss/10/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今回は、お前たちが苦しむ姿を\nここで見物させてもらうニャ！",
-  "en": ""
+  "en": "This time I shall stay right here and enjoy watching you suffer! Nya!"
  },
  {
   "id": "event_boss/13/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はあはあ…",
-  "en": ""
+  "en": "*pant*... *pant*..."
  },
  {
   "id": "event_boss/13/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "今の…なんだったの？",
-  "en": ""
+  "en": "What... was that just now?"
  },
  {
   "id": "event_boss/13/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "異界から召喚された\n強力なモンスターみたい。",
-  "en": ""
+  "en": "A powerful monster, summoned from another world by the look of it."
  },
  {
   "id": "event_boss/13/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あのネコ\nけっこうやるみたいね。",
-  "en": ""
+  "en": "That cat's got some real talent."
  },
  {
   "id": "event_boss/13/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "可愛くないクセに、ナマイキ。",
-  "en": ""
+  "en": "Not cute AND full of himself. The nerve."
  },
  {
   "id": "event_boss/13/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "可愛いかどうかは\n強さと関係ないと思うけど…",
-  "en": ""
+  "en": "I don't think being cute has anything to do with being strong..."
  },
  {
   "id": "event_boss/13/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なに言ってんの。",
-  "en": ""
+  "en": "What are you talking about?"
  },
  {
   "id": "event_boss/13/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "可愛さは、ネコにとって\n重要なアイデンティティよ。",
-  "en": ""
+  "en": "Cuteness is the very core of a cat's identity."
  },
  {
   "id": "event_boss/14/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あれじゃ、この子の方が\n１００万倍は可愛いわよ。",
-  "en": ""
+  "en": "This one here is a million times cuter than that thing."
  },
  {
   "id": "event_boss/14/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ねー？",
-  "en": ""
+  "en": "Aren't you?"
  },
  {
   "id": "event_boss/14/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うぉん☆",
-  "en": ""
+  "en": "Awoo ☆"
  },
  {
   "id": "event_boss/14/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ははっ…",
-  "en": ""
+  "en": "Haha..."
  },
  {
   "id": "event_boss/14/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも…\nいったい何者なんだろう？",
-  "en": ""
+  "en": "But... what WAS he, exactly?"
  },
  {
   "id": "event_boss/14/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "魔王の部下とか言ってたけど\nまさか、本当なのかな…？",
-  "en": ""
+  "en": "He said he serves the Demon Lord. You don't think it's true, do you...?"
  },
  {
   "id": "event_boss/14/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "魔王なんて\nおとぎ話の存在じゃん。",
-  "en": ""
+  "en": "The Demon Lord's just a fairy tale."
  },
  {
   "id": "event_boss/14/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ただのハッタリ君でしょ。",
-  "en": ""
+  "en": "The guy's all talk."
  },
  {
   "id": "event_boss/14/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それよりさ。\n奥の扉に入ってみない？",
-  "en": ""
+  "en": "Anyway. Why don't we try that door in the back?"
  },
  {
   "id": "event_boss/14/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あのネコ、扉の向こうで\n何かやってたみたいだし。",
-  "en": ""
+  "en": "It looked like that cat was up to something on the other side."
  },
  {
   "id": "event_boss/14/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだね。\n行ってみようか…",
-  "en": ""
+  "en": "You're right. Let's take a look..."
  },
  {
   "id": "event_boss/15/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんなのと一緒にされたら\n{n28}もメイワクよねー？",
-  "en": ""
+  "en": "You don't want to be lumped in with that thing either, do you, {n28}?"
  },
  {
   "id": "event_boss/15/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "みゃん㈱",
-  "en": ""
+  "en": "Mew㈱"
  },
  {
   "id": "event_boss/15/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ははっ…",
-  "en": ""
+  "en": "Haha..."
  },
  {
   "id": "event_boss/15/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも…\nいったい何者なんだろう？",
-  "en": ""
+  "en": "But... what WAS he, exactly?"
  },
  {
   "id": "event_boss/15/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "魔王の部下とか言ってたけど\nまさか、本当なのかな…？",
-  "en": ""
+  "en": "He said he serves the Demon Lord. You don't think it's true, do you...?"
  },
  {
   "id": "event_boss/15/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "魔王なんて\nおとぎ話の存在じゃん。",
-  "en": ""
+  "en": "The Demon Lord's just a fairy tale."
  },
  {
   "id": "event_boss/15/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ただのハッタリ君でしょ。",
-  "en": ""
+  "en": "The guy's all talk."
  },
  {
   "id": "event_boss/15/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それよりさ。\n奥の扉に入ってみない？",
-  "en": ""
+  "en": "Anyway. Why don't we try that door in the back?"
  },
  {
   "id": "event_boss/15/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あのネコ、扉の向こうで\n何かやってたみたいだし。",
-  "en": ""
+  "en": "It looked like that cat was up to something on the other side."
  },
  {
   "id": "event_boss/15/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだね。\n行ってみようか…",
-  "en": ""
+  "en": "You're right. Let's take a look..."
  },
  {
   "id": "event_boss/16/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "可愛くないネコなんて\nネコを名乗るのもおこがましい。",
-  "en": ""
+  "en": "A cat that isn't cute has no business calling itself a cat."
  },
  {
   "id": "event_boss/16/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "な、なるほど…",
-  "en": ""
+  "en": "I-I see..."
  },
  {
   "id": "event_boss/16/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも…\nいったい何者なんだろう？",
-  "en": ""
+  "en": "But... what WAS he, exactly?"
  },
  {
   "id": "event_boss/16/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "魔王の部下とか言ってたけど\nまさか、本当なのかな…？",
-  "en": ""
+  "en": "He said he serves the Demon Lord. You don't think it's true, do you...?"
  },
  {
   "id": "event_boss/16/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "魔王なんて\nおとぎ話の存在じゃん。",
-  "en": ""
+  "en": "The Demon Lord's just a fairy tale."
  },
  {
   "id": "event_boss/16/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ただのハッタリ君でしょ。",
-  "en": ""
+  "en": "The guy's all talk."
  },
  {
   "id": "event_boss/16/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それよりさ。\n奥の扉に入ってみない？",
-  "en": ""
+  "en": "Anyway. Why don't we try that door in the back?"
  },
  {
   "id": "event_boss/16/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あのネコ、扉の向こうで\n何かやってたみたいだし。",
-  "en": ""
+  "en": "It looked like that cat was up to something on the other side."
  },
  {
   "id": "event_boss/16/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだね。\n行ってみようか…",
-  "en": ""
+  "en": "You're right. Let's take a look..."
  },
  {
   "id": "event_boss/18/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "は～っ。\nだだっ広いわね～。",
-  "en": ""
+  "en": "Whew. Talk about wide open spaces."
  },
  {
   "id": "event_boss/18/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "event_boss/18/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "前にもこんな場所が\nあったような\n気がするんだけど…",
-  "en": ""
+  "en": "I get the feeling we've been somewhere like this before..."
  },
  {
   "id": "event_boss/18/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "気のせーじゃないの？",
-  "en": ""
+  "en": "You're imagining things."
  },
  {
   "id": "event_boss/18/4",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…気のせいじゃニャい！",
-  "en": ""
+  "en": "...You are NYOT imagining things!"
  },
  {
   "id": "event_boss/19/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "我輩の召喚モンスターから\n逃れることができたことは…",
-  "en": ""
+  "en": "That you managed to escape my summoned monster is..."
  },
  {
   "id": "event_boss/19/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "運がいい子供たちニャ。",
-  "en": ""
+  "en": "You are a pair of lucky children, nya."
  },
  {
   "id": "event_boss/19/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "な～んだ。\nネコもどきじゃん。",
-  "en": ""
+  "en": "Oh, it's just Fake Cat."
  },
  {
   "id": "event_boss/19/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "驚かさないでよ、まったく。",
-  "en": ""
+  "en": "Geez, don't scare us like that."
  },
  {
   "id": "event_boss/19/4",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ネ、ネコもどき…",
-  "en": ""
+  "en": "F-Fake Cat..."
  },
  {
   "id": "event_boss/19/5",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ネコと呼ぶならまだしも…",
-  "en": ""
+  "en": "Being called a cat is bad enough, but that..."
  },
  {
   "id": "event_boss/19/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}…だめだよ。\nちゃんと名前を呼んであげないと。",
-  "en": ""
+  "en": "{n29}... That's not nice. You should call him by his proper name."
  },
  {
   "id": "event_boss/19/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『コルベット』っていう\n立派な名前があるみたいなんだから。",
-  "en": ""
+  "en": "He's got such a fine name, too. It's 'Corvette', remember?"
  },
  {
   "id": "event_boss/19/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やだ。\n覚えるのめんどくさい。",
-  "en": ""
+  "en": "No. It's too much work to remember."
  },
  {
   "id": "event_boss/19/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それに『ネコ』って呼んだら\n世界中のネコたちに失礼じゃん。",
-  "en": ""
+  "en": "Besides, calling him a cat would be rude to all the cats in the world."
  },
  {
   "id": "event_boss/19/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『ネコもどき』あたりが\nベストフィットだと思うのよね。",
-  "en": ""
+  "en": "I think 'Fake Cat' is the perfect fit."
  },
  {
   "id": "event_boss/19/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "いいよね、ネコもどき㈱",
-  "en": ""
+  "en": "You like it, don't you, Fake Cat㈱"
  },
  {
   "id": "event_boss/19/12",
   "head": "{L03}{n21}\n{L02}",
   "jp": "いいわけあるか──っ！",
-  "en": ""
+  "en": "I do NYOT--!"
  },
  {
   "id": "event_boss/19/13",
   "head": "{L03}{n21}\n{L02}",
   "jp": "黙って聞いていれば\nヒドイことばかり言って…",
-  "en": ""
+  "en": "I stand here in silence, and you say one horrible thing after another..."
  },
  {
   "id": "event_boss/19/14",
   "head": "{L03}{n21}\n{L02}",
   "jp": "イジメっ子か、お前はッ！？",
-  "en": ""
+  "en": "What are you, the school bully!?"
  },
  {
   "id": "event_boss/19/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちっ、しょうがないな～…",
-  "en": ""
+  "en": "Tch. Fine, fine..."
  },
  {
   "id": "event_boss/19/16",
   "head": "{L35}{n29}\n{L33}",
   "jp": "可哀想だから\nネコとして認めてあげる。",
-  "en": ""
+  "en": "I feel sorry for you, so I'll let you be a real cat."
  },
  {
   "id": "event_boss/19/17",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ありがたく思いなさいよね。",
-  "en": ""
+  "en": "You should be grateful."
  },
  {
   "id": "event_boss/19/18",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…こ、小娘がぁ…",
-  "en": ""
+  "en": "...Wh-why, you little brat..."
  },
  {
   "id": "event_boss/19/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}…\nそれくらいにしときなよ。",
-  "en": ""
+  "en": "{n29}... I think he's had enough."
  },
  {
   "id": "event_boss/19/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それよりも…\n聞きたいことがあるんだ。",
-  "en": ""
+  "en": "More importantly... there's something we want to ask you."
  },
  {
   "id": "event_boss/20/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…クロップ洞窟の奥に\n神像を置いたのは、あんたなの？",
-  "en": ""
+  "en": "...Are you the one who put the idol deep in Klopp Caverns?"
  },
  {
   "id": "event_boss/21/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "パーヴェル庭園の奥に\n神像を置いたのは、あんたなの？",
-  "en": ""
+  "en": "Are you the one who put the idol deep in Pavel Gardens?"
  },
  {
   "id": "event_boss/22/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ケノーピ火山の奥に\n神像を置いたのは、あんたなの？",
-  "en": ""
+  "en": "Are you the one who put the idol deep in Mt. St. Kenopi?"
  },
  {
   "id": "event_boss/23/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "カヤパの森の奥に\n神像を置いたのは、あんたなの？",
-  "en": ""
+  "en": "Are you the one who put the idol deep in Caiaphas Woods?"
  },
  {
   "id": "event_boss/24/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "な、なぜそれを知っている？",
-  "en": ""
+  "en": "H-how do you know about that?"
  },
  {
   "id": "event_boss/24/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "召喚したモンスターに\n祭壇を守るように命じたのに…",
-  "en": ""
+  "en": "But I ordered the monster I summoned to guard the altar..."
  },
  {
   "id": "event_boss/24/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "残念でした～。\nあいつは倒しちゃったわよ。",
-  "en": ""
+  "en": "Too bad, so sad. We beat it."
  },
  {
   "id": "event_boss/24/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "心当たりがあるってことは\nあのマスク男と\nなにか関係があるみたいね。",
-  "en": ""
+  "en": "So you DO know something. Which means you've got some kind of connection to Mask Guy."
  },
  {
   "id": "event_boss/24/4",
@@ -873,55 +873,55 @@
   "id": "event_boss/24/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お前たち、ただの生意気な\n子供ではないようだニャ…",
-  "en": ""
+  "en": "It seems you are more than just a pair of cheeky children. Nya..."
  },
  {
   "id": "event_boss/24/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ならば、手加減はなしニャ。",
-  "en": ""
+  "en": "In that case, I shall not hold back. Nya."
  },
  {
   "id": "event_boss/25/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "つ、つらかった～…",
-  "en": ""
+  "en": "Th-that was rough..."
  },
  {
   "id": "event_boss/25/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "死んじゃうかと思った…",
-  "en": ""
+  "en": "I thought we were going to die..."
  },
  {
   "id": "event_boss/25/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さすがのわたしも\nちょっぴり焦ったかも…",
-  "en": ""
+  "en": "Okay, even I got a teensy bit nervous there..."
  },
  {
   "id": "event_boss/25/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "くそネコ、むかつく。",
-  "en": ""
+  "en": "Stupid cat. He makes me so mad."
  },
  {
   "id": "event_boss/25/4",
   "head": "{L03}低い声\n{L02}",
   "jp": "…やれやれ。\nあぶなっかしい戦い方だな。",
-  "en": ""
+  "en": "...Good grief. You fight as if you wish to be killed."
  },
  {
   "id": "event_boss/25/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "だ、だれ！？",
-  "en": ""
+  "en": "Wh-who's there!?"
  },
  {
   "id": "event_boss/25/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "この声、たしか…",
-  "en": ""
+  "en": "I know that voice..."
  },
  {
   "id": "event_boss/26/0",
@@ -933,169 +933,169 @@
   "id": "event_boss/26/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あんたは…！",
-  "en": ""
+  "en": "I-it's you...!"
  },
  {
   "id": "event_boss/26/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "神像を盗んだマスク男！",
-  "en": ""
+  "en": "Mask Guy! The idol thief!"
  },
  {
   "id": "event_boss/26/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…久しぶりだな。\n勇敢な子供たちよ。",
-  "en": ""
+  "en": "...It has been a while, brave children."
  },
  {
   "id": "event_boss/26/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まさか、このような形で\n再会するとは思わなかったぞ。",
-  "en": ""
+  "en": "I did not expect us to meet again like this."
  },
  {
   "id": "event_boss/26/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱり、あのネコは\nあんたの仲間だったのか…",
-  "en": ""
+  "en": "So that cat really was working with you..."
  },
  {
   "id": "event_boss/26/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんな場所で\nいったい何をしてるのさ！？",
-  "en": ""
+  "en": "What are you doing in a place like this!?"
  },
  {
   "id": "event_boss/26/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…それはこちらの台詞だ。",
-  "en": ""
+  "en": "...I should be asking you that."
  },
  {
   "id": "event_boss/26/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここは、お前たちのような\n子供が来るべき場所ではない。",
-  "en": ""
+  "en": "This is no place for children like you."
  },
  {
   "id": "event_boss/26/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ひょっとして…\n像を取り戻しに来たのか？",
-  "en": ""
+  "en": "Could it be... that you came to take back the idols?"
  },
  {
   "id": "event_boss/26/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、当たり前だよっ。\nあれは村の宝なんだから。",
-  "en": ""
+  "en": "W-well, of course! They're our village's treasure."
  },
  {
   "id": "event_boss/26/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "絶対に、返してもらうからね！",
-  "en": ""
+  "en": "You're going to give them back, no matter what!"
  },
  {
   "id": "event_boss/26/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…ふむ。\nなかなかスジは良さそうだ。",
-  "en": ""
+  "en": "...Hm. You do show some promise."
  },
  {
   "id": "event_boss/26/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "しかし若すぎる。",
-  "en": ""
+  "en": "But you are far too young."
  },
  {
   "id": "event_boss/26/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "先程のような戦い方をしていたら\nいくつ命があっても足りないぞ？",
-  "en": ""
+  "en": "Keep fighting as you did just now, and no number of lives will be enough."
  },
  {
   "id": "event_boss/26/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…むっ…",
-  "en": ""
+  "en": "...Hey..."
  },
  {
   "id": "event_boss/26/16",
   "head": "{L35}{n29}\n{L33}",
   "jp": "偉そうじゃん。\nドロボーのくせに。",
-  "en": ""
+  "en": "Pretty high and mighty for a burglar, aren't you?"
  },
  {
   "id": "event_boss/26/17",
   "head": "{L35}{n29}\n{L33}",
   "jp": "したり顔で説教する前に\n残りの神像を返しなさいよね。",
-  "en": ""
+  "en": "Before you lecture us with that smug look, give back the rest of the idols."
  },
  {
   "id": "event_boss/26/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…確かに、それが道理か。",
-  "en": ""
+  "en": "...True. That would be only right."
  },
  {
   "id": "event_boss/26/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "像を奪ったことは詫びよう。",
-  "en": ""
+  "en": "I apologize for taking the idols."
  },
  {
   "id": "event_boss/26/20",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だが、目的を果たすまで\n返してやるわけにはいかない。",
-  "en": ""
+  "en": "But I cannot return them until I have achieved my goal."
  },
  {
   "id": "event_boss/26/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "目的…",
-  "en": ""
+  "en": "Your goal..."
  },
  {
   "id": "event_boss/26/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "いったい何を企んでるのさ？",
-  "en": ""
+  "en": "What in the world are you plotting?"
  },
  {
   "id": "event_boss/26/23",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お前たちのような\n子供は知らなくていい事だ。",
-  "en": ""
+  "en": "That is nothing children like you need to know."
  },
  {
   "id": "event_boss/26/24",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…この奥の部屋に\n像の１つが置いてある。",
-  "en": ""
+  "en": "...One of the idols stands in the room beyond this one."
  },
  {
   "id": "event_boss/26/25",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それを持って、村に帰るがいい。",
-  "en": ""
+  "en": "Take it and go home to your village."
  },
  {
   "id": "event_boss/27/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ま、待てっ！",
-  "en": ""
+  "en": "W-wait!"
  },
  {
   "id": "event_boss/27/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "逃げられたわね～。",
-  "en": ""
+  "en": "And he's gone."
  },
  {
   "id": "event_boss/27/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うーん、謎なヤツ。",
-  "en": ""
+  "en": "Hmm. What a weirdo."
  },
  {
   "id": "event_boss/27/3",
@@ -1107,1435 +1107,1435 @@
   "id": "event_boss/27/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "とりあえず\n奥の部屋に行ってみよ？",
-  "en": ""
+  "en": "Let's go check out the back room, okay?"
  },
  {
   "id": "event_boss/27/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "像の１つがあるみたいだし。",
-  "en": ""
+  "en": "Sounds like one of the idols is in there."
  },
  {
   "id": "event_boss/27/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…そうだね。",
-  "en": ""
+  "en": "Yeah... Let's."
  },
  {
   "id": "event_boss/28/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あれっ…",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "event_boss/28/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どしたの、{n30}？",
-  "en": ""
+  "en": "What's up, {n30}?"
  },
  {
   "id": "event_boss/28/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（しーっ…！）",
-  "en": ""
+  "en": "(Shhh...!)"
  },
  {
   "id": "event_boss/28/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（話し声が聞こえるよ。）",
-  "en": ""
+  "en": "(I can hear someone talking.)"
  },
  {
   "id": "event_boss/29/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "んー…？",
-  "en": ""
+  "en": "Hm...?"
  },
  {
   "id": "event_boss/29/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}、どうした…",
-  "en": ""
+  "en": "{n29}, what's wro--"
  },
  {
   "id": "event_boss/29/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "（シッ、黙って。）",
-  "en": ""
+  "en": "(Shh! Quiet.)"
  },
  {
   "id": "event_boss/29/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "（なんか話してる…）",
-  "en": ""
+  "en": "(Somebody's talking...)"
  },
  {
   "id": "event_boss/30/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "これでやっと３つ目…",
-  "en": ""
+  "en": "The third one, at long last..."
  },
  {
   "id": "event_boss/30/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "やっかいな封印を\n施してくれたものニャ。",
-  "en": ""
+  "en": "She certainly left us some troublesome seals. Nya."
  },
  {
   "id": "event_boss/30/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "女神の祝福を受けた人物だ。",
-  "en": ""
+  "en": "She had the blessing of the goddess."
  },
  {
   "id": "event_boss/30/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その封印が\n簡単に解けるはずもなかろう。",
-  "en": ""
+  "en": "You cannot expect her seals to be undone with ease."
  },
  {
   "id": "event_boss/30/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "残りの３つの封印は\nさらに強力に違いあるまい。",
-  "en": ""
+  "en": "The remaining three will no doubt be stronger still."
  },
  {
   "id": "event_boss/30/5",
   "head": "{L03}{n21}\n{L02}",
   "jp": "まったく…\nいまいましい女ニャ！",
-  "en": ""
+  "en": "Honestly... Curse that infurriating woman!"
  },
  {
   "id": "event_boss/30/6",
   "head": "{L03}{n21}\n{L02}",
   "jp": "だが、せっかく祭壇を造って\n念入りに準備を整えたのニャ…",
-  "en": ""
+  "en": "But after I went to the trouble of building altars and preparing with such care... Nya..."
  },
  {
   "id": "event_boss/30/7",
   "head": "{L03}{n21}\n{L02}",
   "jp": "この計画、絶対に\n失敗するわけにはいかん！",
-  "en": ""
+  "en": "This plan absolutely must not fail!"
  },
  {
   "id": "event_boss/30/8",
   "head": "{L03}{n21}\n{L02}",
   "jp": "お前には、\nしっかりと働いてもらうニャ。",
-  "en": ""
+  "en": "I expect you to work hard for me. Nya."
  },
  {
   "id": "event_boss/30/9",
   "head": "{L03}{n21}\n{L02}",
   "jp": "我々の共通の目的のために…",
-  "en": ""
+  "en": "For the sake of our common goal..."
  },
  {
   "id": "event_boss/30/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…言われるまでもない。",
-  "en": ""
+  "en": "...You need not tell me that."
  },
  {
   "id": "event_boss/30/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ところで…\nひとつだけ言っておく。",
-  "en": ""
+  "en": "However... I will say one thing."
  },
  {
   "id": "event_boss/30/12",
   "head": "{L03}{n21}\n{L02}",
   "jp": "なんニャ？",
-  "en": ""
+  "en": "Nya? What is it?"
  },
  {
   "id": "event_boss/30/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私の前で…\n彼女を侮辱する事は許さん。",
-  "en": ""
+  "en": "You will not insult her... not in front of me."
  },
  {
   "id": "event_boss/30/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いくら協力関係にあろうとな。",
-  "en": ""
+  "en": "Our alliance does not give you that right."
  },
  {
   "id": "event_boss/30/15",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ニャ、ニャんだと～…",
-  "en": ""
+  "en": "Wh-what did mew say...!?"
  },
  {
   "id": "event_boss/30/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "以後、気をつけてもらおう。",
-  "en": ""
+  "en": "See that you remember it."
  },
  {
   "id": "event_boss/31/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "む、むかつく奴ニャ…",
-  "en": ""
+  "en": "Th-that man makes me so fur-ious..."
  },
  {
   "id": "event_boss/31/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "助けてやった恩を忘れおって！",
-  "en": ""
+  "en": "I saved him, and this is the thanks I get!"
  },
  {
   "id": "event_boss/31/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だが、悪魔である我輩が\n像に触れることは不可能ニャ。",
-  "en": ""
+  "en": "But I am a demon. I cannot lay so much as a paw on the idols."
  },
  {
   "id": "event_boss/31/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "何としてでも、あの男に\n全ての封印を解かせるしか…",
-  "en": ""
+  "en": "I have no choice. Whatever it takes, that man must undo every last seal..."
  },
  {
   "id": "event_boss/31/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "な～によ、封印って？",
-  "en": ""
+  "en": "What's this about seals, hm?"
  },
  {
   "id": "event_boss/32/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お、お前らは…",
-  "en": ""
+  "en": "Y-you two..."
  },
  {
   "id": "event_boss/32/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "どうして無事でいるニャ！？",
-  "en": ""
+  "en": "How are you still in one piece!? Nya!"
  },
  {
   "id": "event_boss/32/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "フッ、笑止千万。",
-  "en": ""
+  "en": "Heh. Don't make me laugh."
  },
  {
   "id": "event_boss/32/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんたの召喚モンスターを\n倒したからに決まってるじゃん。",
-  "en": ""
+  "en": "We beat your summoned monster. Duh."
  },
  {
   "id": "event_boss/32/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あんまり、ボクたちを\n見くびらない方がいいと思う。",
-  "en": ""
+  "en": "I don't think you should underestimate us."
  },
  {
   "id": "event_boss/32/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "妖精から、特別製の\n魔宝石を預かってるんだから。",
-  "en": ""
+  "en": "The fairies gave us a very special magic gem, you know."
  },
  {
   "id": "event_boss/32/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "特別製の魔宝石…",
-  "en": ""
+  "en": "A very special magic gem..."
  },
  {
   "id": "event_boss/32/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…もしかして、\n『宝玉』のことかニャ？",
-  "en": ""
+  "en": "...You cannot mean an 'orb'? Nya?"
  },
  {
   "id": "event_boss/32/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "な～んだ。\nよく知ってるじゃん。",
-  "en": ""
+  "en": "Oh, so you do know about them."
  },
  {
   "id": "event_boss/32/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…なるほどニャ。\nそういう事だったのか。",
-  "en": ""
+  "en": "...I see. So that explains it. Nya."
  },
  {
   "id": "event_boss/32/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "妖精どもめ。\nダンジョンの片隅で静かに\n暮らしていればいいものを…",
-  "en": ""
+  "en": "Those blasted fairies. They should have stayed quietly in their little dungeon corners..."
  },
  {
   "id": "event_boss/32/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "５００年前のように\n人間に協力しおって…",
-  "en": ""
+  "en": "Helping humans, just as they did 500 years ago..."
  },
  {
   "id": "event_boss/32/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちっちっちっ。",
-  "en": ""
+  "en": "Tsk tsk tsk."
  },
  {
   "id": "event_boss/32/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『人間』っていう理由で\n協力してくれたんじゃないわ。",
-  "en": ""
+  "en": "They didn't help us because we're 'humans.'"
  },
  {
   "id": "event_boss/32/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしみたいな可愛い子だから\n味方してくれたのよ㈱",
-  "en": ""
+  "en": "They took our side because I'm so darn cute㈱"
  },
  {
   "id": "event_boss/32/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "出たよ、{n29}節…",
-  "en": ""
+  "en": "And there it is. Classic {n29}..."
  },
  {
   "id": "event_boss/32/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "自分で可愛いって言うかなぁ？",
-  "en": ""
+  "en": "Who calls themselves cute?"
  },
  {
   "id": "event_boss/32/17",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それは我輩も同感ニャ…",
-  "en": ""
+  "en": "On that point, I must agree. Nya..."
  },
  {
   "id": "event_boss/32/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "何となく、お前の日頃の苦労が\n目に浮かぶようだニャ。",
-  "en": ""
+  "en": "I can just picture what you must put up with every day. Nya."
  },
  {
   "id": "event_boss/32/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そう？",
-  "en": ""
+  "en": "Y-you can?"
  },
  {
   "id": "event_boss/32/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ああ…他人の理解が\nこんなに嬉しいなんて…",
-  "en": ""
+  "en": "Ahh... I never knew how good it feels to be understood..."
  },
  {
   "id": "event_boss/32/21",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なに、失礼なところで\n意気投合してんのよ…",
-  "en": ""
+  "en": "Could you two NOT bond over insulting me...?"
  },
  {
   "id": "event_boss/32/22",
   "head": "{L35}{n29}\n{L33}",
   "jp": "時と場合をわきまえてよね。",
-  "en": ""
+  "en": "There's a time and a place, you know."
  },
  {
   "id": "event_boss/32/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}にだけは\n言われたくないけど…",
-  "en": ""
+  "en": "You're the last person I want to hear that from, {n29}..."
  },
  {
   "id": "event_boss/32/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…たしかに、その通りだね。",
-  "en": ""
+  "en": "...but you do have a point."
  },
  {
   "id": "event_boss/32/25",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うむ、我輩も同感ニャ。",
-  "en": ""
+  "en": "Mm. Again, I must agree. Nya."
  },
  {
   "id": "event_boss/33/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ふう…やっつけたか。",
-  "en": ""
+  "en": "Phew... I think we got it."
  },
  {
   "id": "event_boss/33/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "何とか、宝玉の方も\n使いこなせてきたみたいだ。",
-  "en": ""
+  "en": "It looks like we're finally getting the hang of the orbs, too."
  },
  {
   "id": "event_boss/33/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、わたしの才能を\n持ってすれば当然よね☆",
-  "en": ""
+  "en": "Well, naturally. With talent like mine ☆"
  },
  {
   "id": "event_boss/33/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいはい。",
-  "en": ""
+  "en": "Yes, yes."
  },
  {
   "id": "event_boss/33/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、覆面の男とコルベットは\nやっぱりグルだったみたいだね。",
-  "en": ""
+  "en": "But it looks like the masked man and Corvette were in it together after all."
  },
  {
   "id": "event_boss/33/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あんまり仲は\n良くなさそうだったけど…",
-  "en": ""
+  "en": "They didn't seem to get along very well, though..."
  },
  {
   "id": "event_boss/33/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "敵の事情なんて\nどーでもいいじゃん。",
-  "en": ""
+  "en": "Who cares about the bad guys' problems?"
  },
  {
   "id": "event_boss/33/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしが興味あるのは\nヤツらが奪った神像だけよ。",
-  "en": ""
+  "en": "The only thing I care about is the idols they swiped."
  },
  {
   "id": "event_boss/33/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱり、\nここにも置かれているかな？",
-  "en": ""
+  "en": "Do you think there's one here, too?"
  },
  {
   "id": "event_boss/33/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしのカンが\nＹＥＳと告げている…",
-  "en": ""
+  "en": "My gut is telling me... YES."
  },
  {
   "id": "event_boss/33/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さ、奥の部屋に行きましょ♪",
-  "en": ""
+  "en": "Come on, to the back room ♪"
  },
  {
   "id": "event_boss/34/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふっふっふっ…",
-  "en": ""
+  "en": "Heh heh heh..."
  },
  {
   "id": "event_boss/34/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "貴様らを待っていたニャ。",
-  "en": ""
+  "en": "I have been waiting for you, brats. Nya."
  },
  {
   "id": "event_boss/35/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "宝玉の加護があったとはいえ\nここまで来るとは大したものニャ。",
-  "en": ""
+  "en": "You had the orbs to protect you, but I am still impressed that you made it this far. Nya."
  },
  {
   "id": "event_boss/35/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "正直、人間に驚かされたのは\n５００年前の戦いの時以来ニャ。",
-  "en": ""
+  "en": "To be honest, no human has surprised me like this since the battle 500 years ago. Nya."
  },
  {
   "id": "event_boss/35/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "買いかぶってくれるなぁ。",
-  "en": ""
+  "en": "You're giving us too much credit."
  },
  {
   "id": "event_boss/35/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、当然の実力ってヤツ？",
-  "en": ""
+  "en": "Well, what can I say? We're just that good."
  },
  {
   "id": "event_boss/35/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だが、それもここまでニャ…",
-  "en": ""
+  "en": "But this is where it ends. Nya..."
  },
  {
   "id": "event_boss/35/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ヤツが第４の封印を解くのを\n邪魔させるわけにはいかないニャ！",
-  "en": ""
+  "en": "I cannot have you getting in his way while he undoes the fourth seal! Nya!"
  },
  {
   "id": "event_boss/35/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ヤツって…",
-  "en": ""
+  "en": "'His' way...?"
  },
  {
   "id": "event_boss/35/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの覆面の男が\n奥の部屋にいるんだね？",
-  "en": ""
+  "en": "So the masked man is in the back room, is he?"
  },
  {
   "id": "event_boss/35/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "し、しまった…\n余計なことを喋ったニャ…",
-  "en": ""
+  "en": "D-drat... I let the cat out of the bag..."
  },
  {
   "id": "event_boss/35/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あはは。\nバカで～㈱",
-  "en": ""
+  "en": "Ahaha. What a dope㈱"
  },
  {
   "id": "event_boss/35/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やかましいニャ！",
-  "en": ""
+  "en": "Be quiet! Nya!"
  },
  {
   "id": "event_boss/35/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とにかく…\nここは絶対に通さんからニャ！",
-  "en": ""
+  "en": "At any rate... you shall not pass! Nya!"
  },
  {
   "id": "event_boss/36/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そ、そんな馬鹿ニャ…",
-  "en": ""
+  "en": "I-impawsible..."
  },
  {
   "id": "event_boss/36/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "召喚モンスターの中でも\nとっておきのお気に入りが…",
-  "en": ""
+  "en": "Of all my summoned monsters, that one was my very favorite..."
  },
  {
   "id": "event_boss/36/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…はーはー…",
-  "en": ""
+  "en": "...Huff... huff..."
  },
  {
   "id": "event_boss/36/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボクたちだって\n冒険をして鍛えてるんだ…",
-  "en": ""
+  "en": "We've been toughening up on this adventure, too..."
  },
  {
   "id": "event_boss/36/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そう簡単には負けないよ！",
-  "en": ""
+  "en": "We won't lose that easily!"
  },
  {
   "id": "event_boss/36/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さーてと。\n今度はあんたの番かしら。",
-  "en": ""
+  "en": "Now, then. Guess it's your turn next."
  },
  {
   "id": "event_boss/36/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それとも、いつものように\n尻尾を巻いて逃げ出しちゃう？",
-  "en": ""
+  "en": "Or are you going to run off with your tail between your legs, like always?"
  },
  {
   "id": "event_boss/36/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…くぬぬっ…",
-  "en": ""
+  "en": "...Grrrr..."
  },
  {
   "id": "event_boss/36/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "な、なにこれ…",
-  "en": ""
+  "en": "Wh-what's going on...?"
  },
  {
   "id": "event_boss/36/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "もしかして、地震！？",
-  "en": ""
+  "en": "Is this an earthquake!?"
  },
  {
   "id": "event_boss/36/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "や、やだぁ！",
-  "en": ""
+  "en": "N-nooo!"
  },
  {
   "id": "event_boss/36/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}、怖いよ～！",
-  "en": ""
+  "en": "{n30}, I'm scared!"
  },
  {
   "id": "event_boss/36/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}…！",
-  "en": ""
+  "en": "{n29}...!"
  },
  {
   "id": "event_boss/36/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "だ、大丈夫だよ！\nボクが付いてるから！",
-  "en": ""
+  "en": "I-it's okay! I'm right here with you!"
  },
  {
   "id": "event_boss/37/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "お、収まったのかな？",
-  "en": ""
+  "en": "Oh. Did it stop?"
  },
  {
   "id": "event_boss/37/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ホ、ホントにぃ…？",
-  "en": ""
+  "en": "R-really...?"
  },
  {
   "id": "event_boss/37/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ニャハハ！\n第４の封印が解けたニャ！",
-  "en": ""
+  "en": "Nyahaha! The fourth seal is undone!"
  },
  {
   "id": "event_boss/37/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "これでようやく\n《{L96}天の回廊{L02}》に入れるニャ！",
-  "en": ""
+  "en": "At last, we can enter the {L96}Celestial Corridor{L02}! Nya!"
  },
  {
   "id": "event_boss/37/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "て、天の回廊…？",
-  "en": ""
+  "en": "Th-the Celestial Corridor...?"
  },
  {
   "id": "event_boss/37/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここの封印が解けた以上\nあとはヤツに任せておこう…",
-  "en": ""
+  "en": "With the seal here undone, I can leave the rest to him..."
  },
  {
   "id": "event_boss/37/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "さらばニャっ！",
-  "en": ""
+  "en": "Farewell! Nya!"
  },
  {
   "id": "event_boss/37/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ま、待てっ！",
-  "en": ""
+  "en": "W-wait!"
  },
  {
   "id": "event_boss/39/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "くそっ…",
-  "en": ""
+  "en": "Darn it..."
  },
  {
   "id": "event_boss/39/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}…大丈夫？",
-  "en": ""
+  "en": "{n29}... Are you all right?"
  },
  {
   "id": "event_boss/39/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うん…なんとか…",
-  "en": ""
+  "en": "Yeah... I think so..."
  },
  {
   "id": "event_boss/39/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それよりも…\n奥の部屋に行きかなきゃ…",
-  "en": ""
+  "en": "Never mind me... We have to get to the back room..."
  },
  {
   "id": "event_boss/39/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "マスク男が\nいるかもしれないもん…",
-  "en": ""
+  "en": "Mask Guy might be in there..."
  },
  {
   "id": "event_boss/39/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そうだね…",
-  "en": ""
+  "en": "Y-you're right..."
  },
  {
   "id": "event_boss/39/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "よし…急ごう！",
-  "en": ""
+  "en": "Okay... Let's hurry!"
  },
  {
   "id": "event_boss/40/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あっ…！",
-  "en": ""
+  "en": "Ah...!"
  },
  {
   "id": "event_boss/41/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "これって、まさか…",
-  "en": ""
+  "en": "Wait, this can't be..."
  },
  {
   "id": "event_boss/41/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おお！\n盗まれた神像の１つじゃん。",
-  "en": ""
+  "en": "Ooh! It's one of the stolen idols."
  },
  {
   "id": "event_boss/41/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ラッキー㈱",
-  "en": ""
+  "en": "Lucky us㈱"
  },
  {
   "id": "event_boss/41/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ラッキー、じゃないよ！",
-  "en": ""
+  "en": "Never mind lucky!"
  },
  {
   "id": "event_boss/41/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どうしてこれが\nこんな場所にあるのさ！？",
-  "en": ""
+  "en": "What is it doing in a place like this!?"
  },
  {
   "id": "event_boss/41/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの覆面の男が\n持っているはずなのに…",
-  "en": ""
+  "en": "The masked man is supposed to have them..."
  },
  {
   "id": "event_boss/41/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "男の子でしょ？\n細かいこと気にしないの。",
-  "en": ""
+  "en": "You're a boy, aren't you? Don't sweat the small stuff."
  },
  {
   "id": "event_boss/42/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}地の神像{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Earth Idol{L33},' come to mama!"
  },
  {
   "id": "event_boss/43/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}風の神像{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Wind Idol{L33},' come to mama!"
  },
  {
   "id": "event_boss/44/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}火の神像{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Fire Idol{L33},' come to mama!"
  },
  {
   "id": "event_boss/45/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}水の神像{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Water Idol{L33},' come to mama!"
  },
  {
   "id": "event_boss/46/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "event_boss/46/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なによ～、ノリが悪いわね。",
-  "en": ""
+  "en": "What's with you? Way to kill the mood."
  },
  {
   "id": "event_boss/46/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "せっかく取り戻したんだから\n素直に喜びなさいよね？",
-  "en": ""
+  "en": "We got it back, didn't we? So be happy already!"
  },
  {
   "id": "event_boss/46/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…そうだね。",
-  "en": ""
+  "en": "Yeah... Let's."
  },
  {
   "id": "event_boss/46/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それじゃ…\nいったん村に帰ろうか？",
-  "en": ""
+  "en": "Well... Should we go back to the village for now?"
  },
  {
   "id": "event_boss/46/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まだ１個だけだけど、\n神像を取り戻すことが出来たし。",
-  "en": ""
+  "en": "It's only one so far, but we did get an idol back."
  },
  {
   "id": "event_boss/46/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そうね～。\nなんだかんだ言って\nけっこう疲れちゃった。",
-  "en": ""
+  "en": "Sure. I'm actually pretty beat, now that you mention it."
  },
  {
   "id": "event_boss/46/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ベッドでグータラ寝たいかも。",
-  "en": ""
+  "en": "I could go for some quality time in bed."
  },
  {
   "id": "event_boss/47/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あったあった☆",
-  "en": ""
+  "en": "There it is ☆"
  },
  {
   "id": "event_boss/48/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "この神像は…\n何ていう名前だったっけ？",
-  "en": ""
+  "en": "This idol is... What was it called again?"
  },
  {
   "id": "event_boss/49/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}地の神像{L33}』。\n石の色でわかるでしょ？",
-  "en": ""
+  "en": "The '{L96}Earth Idol{L33}.' You can tell by the color of the stone, see?"
  },
  {
   "id": "event_boss/50/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}風の神像{L33}』。\n石の色でわかるでしょ？",
-  "en": ""
+  "en": "The '{L96}Wind Idol{L33}.' You can tell by the color of the stone, see?"
  },
  {
   "id": "event_boss/51/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}火の神像{L33}』。\n石の色でわかるでしょ？",
-  "en": ""
+  "en": "The '{L96}Fire Idol{L33}.' You can tell by the color of the stone, see?"
  },
  {
   "id": "event_boss/52/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}水の神像{L33}』。\n石の色でわかるでしょ？",
-  "en": ""
+  "en": "The '{L96}Water Idol{L33}.' You can tell by the color of the stone, see?"
  },
  {
   "id": "event_boss/54/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "２個目ゲ～ット♪",
-  "en": ""
+  "en": "And that makes two ♪"
  },
  {
   "id": "event_boss/54/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "event_boss/54/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わからないなぁ…",
-  "en": ""
+  "en": "I don't understand..."
  },
  {
   "id": "event_boss/54/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なにがよ？",
-  "en": ""
+  "en": "Understand what?"
  },
  {
   "id": "event_boss/54/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あいつら、どうして神像を\nこんな所に置いてるんだろう？",
-  "en": ""
+  "en": "Why would they leave the idols in places like this?"
  },
  {
   "id": "event_boss/54/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボクたちが取っていくのも\n気にしてないみたいだったし…",
-  "en": ""
+  "en": "They didn't even seem to mind if we took them..."
  },
  {
   "id": "event_boss/54/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それでいて、目的のためには\n神像が必要だとか言っている…",
-  "en": ""
+  "en": "And yet they say they need the idols for their goal..."
  },
  {
   "id": "event_boss/54/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "矛盾してると思わない？",
-  "en": ""
+  "en": "Doesn't that seem contradictory to you?"
  },
  {
   "id": "event_boss/54/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "たしかに。",
-  "en": ""
+  "en": "No kidding."
  },
  {
   "id": "event_boss/54/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あと、もう１つ…\n気付いたことがあるわ。",
-  "en": ""
+  "en": "There's one more thing... something I noticed."
  },
  {
   "id": "event_boss/54/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "気付いたこと？",
-  "en": ""
+  "en": "Something you noticed?"
  },
  {
   "id": "event_boss/55/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "このカヤパの森は\n『風』の属性に溢れている。",
-  "en": ""
+  "en": "Caiaphas Woods is overflowing with the 'Wind' element."
  },
  {
   "id": "event_boss/55/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "つまり『風のダンジョン』\nと言っても過言じゃないわ。",
-  "en": ""
+  "en": "You could even call it the 'Wind Dungeon.'"
  },
  {
   "id": "event_boss/55/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そして、その最奥には\n『地の神像』が置かれていた。",
-  "en": ""
+  "en": "And in its deepest part, we found the 'Earth Idol.'"
  },
  {
   "id": "event_boss/55/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…これが\n何を意味するかわかる？",
-  "en": ""
+  "en": "...Do you see what that means?"
  },
  {
   "id": "event_boss/55/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうか、風と地…",
-  "en": ""
+  "en": "Oh! Wind and Earth..."
  },
  {
   "id": "event_boss/56/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "このクロップ洞窟は\n『地』の属性に溢れている。",
-  "en": ""
+  "en": "Klopp Caverns is overflowing with the 'Earth' element."
  },
  {
   "id": "event_boss/56/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "つまり『地のダンジョン』\nと言っても過言じゃないわ。",
-  "en": ""
+  "en": "You could even call it the 'Earth Dungeon.'"
  },
  {
   "id": "event_boss/56/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そして、その最奥には\n『風の神像』が置かれていた。",
-  "en": ""
+  "en": "And in its deepest part, we found the 'Wind Idol.'"
  },
  {
   "id": "event_boss/56/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…これが\n何を意味するかわかる？",
-  "en": ""
+  "en": "...Do you see what that means?"
  },
  {
   "id": "event_boss/56/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうか、地と風…",
-  "en": ""
+  "en": "Oh! Earth and Wind..."
  },
  {
   "id": "event_boss/57/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "このパーヴェル庭園は\n『水』の属性に溢れている。",
-  "en": ""
+  "en": "Pavel Gardens is overflowing with the 'Water' element."
  },
  {
   "id": "event_boss/57/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "つまり『水のダンジョン』\nと言っても過言じゃないわ。",
-  "en": ""
+  "en": "You could even call it the 'Water Dungeon.'"
  },
  {
   "id": "event_boss/57/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そして、その最奥には\n『火の神像』が置かれていた。",
-  "en": ""
+  "en": "And in its deepest part, we found the 'Fire Idol.'"
  },
  {
   "id": "event_boss/57/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…これが\n何を意味するかわかる？",
-  "en": ""
+  "en": "...Do you see what that means?"
  },
  {
   "id": "event_boss/57/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうか、水と火…",
-  "en": ""
+  "en": "Oh! Water and Fire..."
  },
  {
   "id": "event_boss/58/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "このケノーピ火山は\n『火』の属性に溢れている。",
-  "en": ""
+  "en": "Mt. St. Kenopi is overflowing with the 'Fire' element."
  },
  {
   "id": "event_boss/58/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "つまり『火のダンジョン』\nと言っても過言じゃないわ。",
-  "en": ""
+  "en": "You could even call it the 'Fire Dungeon.'"
  },
  {
   "id": "event_boss/58/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そして、その最奥には\n『水の神像』が置かれていた。",
-  "en": ""
+  "en": "And in its deepest part, we found the 'Water Idol.'"
  },
  {
   "id": "event_boss/58/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…これが\n何を意味するかわかる？",
-  "en": ""
+  "en": "...Do you see what that means?"
  },
  {
   "id": "event_boss/58/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうか、火と水…",
-  "en": ""
+  "en": "Oh! Fire and Water..."
  },
  {
   "id": "event_boss/59/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "お互いを打ち消す\n反対属性の関係だね？",
-  "en": ""
+  "en": "They're opposite elements that cancel each other out, right?"
  },
  {
   "id": "event_boss/59/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そーいうコト☆",
-  "en": ""
+  "en": "Bingo ☆"
  },
  {
   "id": "event_boss/59/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "最初の神像を手に入れた時も\n同じような状況だったわ。",
-  "en": ""
+  "en": "It was the same deal when we got the first idol."
  },
  {
   "id": "event_boss/59/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あいつらの目的と\nなんか関係があるのかもね。",
-  "en": ""
+  "en": "Maybe it's got something to do with what they're after."
  },
  {
   "id": "event_boss/59/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なるほど…",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "event_boss/59/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、それはともかく。",
-  "en": ""
+  "en": "Well, whatever."
  },
  {
   "id": "event_boss/59/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "これで、また一歩\n報奨金に近づいたわ㈱",
-  "en": ""
+  "en": "The point is, we're one step closer to that reward㈱"
  },
  {
   "id": "event_boss/59/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "この調子で\nあいつらが行きそうな場所を\n片っ端から探していきましょ。",
-  "en": ""
+  "en": "Let's keep this up and search every last place they might go."
  },
  {
   "id": "event_boss/59/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、そうだね。",
-  "en": ""
+  "en": "Yeah, good idea."
  },
  {
   "id": "event_boss/60/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほ～ら、置いてあった。",
-  "en": ""
+  "en": "See? Right where I said it'd be."
  },
  {
   "id": "event_boss/62/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "この色は『地の神像』だね。",
-  "en": ""
+  "en": "From the color, this is the 'Earth Idol.'"
  },
  {
   "id": "event_boss/62/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そして、このカヤパの森は\n『地』と対になる『風』が強い…",
-  "en": ""
+  "en": "And here in Caiaphas Woods, 'Wind,' the counterpart of 'Earth,' is strong..."
  },
  {
   "id": "event_boss/63/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "この色は『風の神像』だね。",
-  "en": ""
+  "en": "From the color, this is the 'Wind Idol.'"
  },
  {
   "id": "event_boss/63/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そして、このクロップ洞窟は\n『風』の反対である『地』が強い…",
-  "en": ""
+  "en": "And here in Klopp Caverns, 'Earth,' the opposite of 'Wind,' is strong..."
  },
  {
   "id": "event_boss/64/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "この色は『水の神像』だね。",
-  "en": ""
+  "en": "From the color, this is the 'Water Idol.'"
  },
  {
   "id": "event_boss/64/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そして、このケノーピ火山は\n『水』の反対である『火』が強い…",
-  "en": ""
+  "en": "And here in Mt. St. Kenopi, 'Fire,' the opposite of 'Water,' is strong..."
  },
  {
   "id": "event_boss/65/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "この色は『火の神像』だね。",
-  "en": ""
+  "en": "From the color, this is the 'Fire Idol.'"
  },
  {
   "id": "event_boss/65/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そして、このパーヴェル庭園は\n『火』の反対である『水』が強い…",
-  "en": ""
+  "en": "And here in Pavel Gardens, 'Water,' the opposite of 'Fire,' is strong..."
  },
  {
   "id": "event_boss/66/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "えっへん！",
-  "en": ""
+  "en": "Ahem!"
  },
  {
   "id": "event_boss/66/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やっぱり、わたしの推測は\n正しかったみたいね☆",
-  "en": ""
+  "en": "Looks like my theory was right on the money ☆"
  },
  {
   "id": "event_boss/66/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、スゴイや。",
-  "en": ""
+  "en": "Yeah, that's amazing."
  },
  {
   "id": "event_boss/66/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それで…反対属性の\n神像が置かれている理由は？",
-  "en": ""
+  "en": "So... why are the idols left where the opposite element is?"
  },
  {
   "id": "event_boss/66/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…さー？",
-  "en": ""
+  "en": "...Dunno."
  },
  {
   "id": "event_boss/66/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "封印がどうとか言ってたから\nそれと関係はあると思うけど。",
-  "en": ""
+  "en": "They said something about seals, so it probably has to do with that."
  },
  {
   "id": "event_boss/66/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、どーでもいいじゃん。",
-  "en": ""
+  "en": "Eh, who cares?"
  },
  {
   "id": "event_boss/68/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "これで３つ目。\n折り返し地点まで来たわね。",
-  "en": ""
+  "en": "That makes three. We're at the halfway point."
  },
  {
   "id": "event_boss/68/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "event_boss/68/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まさか、ここまで\nうまく行くとは思わなかった。",
-  "en": ""
+  "en": "I never thought things would go this well."
  },
  {
   "id": "event_boss/68/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "よーし、この調子で\n残りの３つも取り戻すわよ。",
-  "en": ""
+  "en": "All right! Let's keep it up and get the other three back, too."
  },
  {
   "id": "event_boss/68/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "世のため、人のため。",
-  "en": ""
+  "en": "For the world. For the people."
  },
  {
   "id": "event_boss/68/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なによりも報奨金のために！",
-  "en": ""
+  "en": "And above all, for the reward money!"
  },
  {
   "id": "event_boss/68/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ノリノリだなぁ…",
-  "en": ""
+  "en": "She's really on a roll..."
  },
  {
   "id": "event_boss/69/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…やっぱり居たな！",
-  "en": ""
+  "en": "...I knew you'd be here!"
  },
  {
   "id": "event_boss/70/0",
   "head": "{L03}{n19}\n{L02}",
   "jp": "やれやれ…\n忠告したはずだぞ。",
-  "en": ""
+  "en": "Good grief... I believe I warned you."
  },
  {
   "id": "event_boss/70/1",
   "head": "{L03}{n19}\n{L02}",
   "jp": "これ以上、首を突っ込むなと。",
-  "en": ""
+  "en": "I told you not to involve yourselves any further."
  },
  {
   "id": "event_boss/70/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うるさいっ！",
-  "en": ""
+  "en": "Be quiet!"
  },
  {
   "id": "event_boss/70/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…言っておくけど\nボクは怒ってるんだからね！",
-  "en": ""
+  "en": "...I'll have you know that I'm angry!"
  },
  {
   "id": "event_boss/70/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "封印だか何だか知らないけど\n{n29}を怖がらせることして…",
-  "en": ""
+  "en": "I don't know what these seals are about, but you went and scared {n29}..."
  },
  {
   "id": "event_boss/70/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}…",
-  "en": ""
+  "en": "{n30}..."
  },
  {
   "id": "event_boss/70/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}はね…{n29}は…",
-  "en": ""
+  "en": "{n29} is... {n29} is..."
  },
  {
   "id": "event_boss/70/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "唯我独尊、傍若無人、\n強気な性格が取り柄なんだから！",
-  "en": ""
+  "en": "She's self-centered, she's shameless, and being a bully is the best thing about her!"
  },
  {
   "id": "event_boss/70/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…あれっ？",
-  "en": ""
+  "en": "...Huh?"
  },
  {
   "id": "event_boss/70/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えっと…そのぅ…",
-  "en": ""
+  "en": "I mean... um..."
  },
  {
   "id": "event_boss/70/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふぅ～ん…",
-  "en": ""
+  "en": "Ohhh, really..."
  },
  {
   "id": "event_boss/70/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}が、わたしのこと\nどー思っているのかわかった。",
-  "en": ""
+  "en": "So that's what you think of me, {n30}. Good to know."
  },
  {
   "id": "event_boss/70/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "唯我独尊、傍若無人ね～…",
-  "en": ""
+  "en": "Self-centered and shameless, huh..."
  },
  {
   "id": "event_boss/70/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ご、誤解だよ～…",
-  "en": ""
+  "en": "Y-you've got me all wrong..."
  },
  {
   "id": "event_boss/70/14",
   "head": "{L03}{n19}\n{L02}",
   "jp": "フフフ…",
-  "en": ""
+  "en": "Heh..."
  },
  {
   "id": "event_boss/70/15",
   "head": "{L03}{n19}\n{L02}",
   "jp": "本当に、大した子供たちだ。",
-  "en": ""
+  "en": "You truly are remarkable children."
  },
  {
   "id": "event_boss/70/16",
   "head": "{L03}{n19}\n{L02}",
   "jp": "我々の後を追って\nここまで来たのも納得できる。",
-  "en": ""
+  "en": "I can see how you managed to follow us all this way."
  },
  {
   "id": "event_boss/70/17",
   "head": "{L03}{n19}\n{L02}",
   "jp": "できれば、このような形で\n出会いたくなかったものだな…",
-  "en": ""
+  "en": "I would have preferred to meet you under other circumstances..."
  },
  {
   "id": "event_boss/70/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それは、こっちのセリフだよ。",
-  "en": ""
+  "en": "I could say the same to you."
  },
  {
   "id": "event_boss/70/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボクたちだって\n争いたいわけじゃない。",
-  "en": ""
+  "en": "It's not like we want to fight you."
  },
  {
   "id": "event_boss/70/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、あんたたちが\n悪いことを企んでいるのなら\n放っておくことはできない…",
-  "en": ""
+  "en": "But if you two are plotting something bad, we can't just stand by..."
  },
  {
   "id": "event_boss/70/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…ボクの尊敬する\n聖騎士パラディスの名に賭けて！",
-  "en": ""
+  "en": "...I swear it on the name of my hero, Holy Knight Paradys!"
  },
  {
   "id": "event_boss/70/22",
   "head": "{L03}{n19}\n{L02}",
   "jp": "…………\n聖騎士パラディスか…",
-  "en": ""
+  "en": "......\nHoly Knight Paradys..."
  },
  {
   "id": "event_boss/70/23",
   "head": "{L03}{n19}\n{L02}",
   "jp": "まさか、こんな所で\nその名前を聞くとはな…",
-  "en": ""
+  "en": "I did not expect to hear that name in a place like this..."
  },
  {
   "id": "event_boss/70/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…えっ？",
-  "en": ""
+  "en": "...Huh?"
  },
  {
   "id": "event_boss/70/25",
   "head": "{L03}{n19}\n{L02}",
   "jp": "フフ…",
-  "en": ""
+  "en": "Heh..."
  },
  {
   "id": "event_boss/70/26",
   "head": "{L03}{n19}\n{L02}",
   "jp": "ハハハハハ！",
-  "en": ""
+  "en": "Hahahahaha!"
  },
  {
   "id": "event_boss/70/27",
   "head": "{L34}{n30}\n{L33}",
   "jp": "な、何がおかしいのさ！",
-  "en": ""
+  "en": "Wh-what's so funny!?"
  },
  {
   "id": "event_boss/70/28",
   "head": "{L03}{n19}\n{L02}",
   "jp": "お前は勘違いをしている。",
-  "en": ""
+  "en": "You are mistaken about him."
  },
  {
   "id": "event_boss/70/29",
   "head": "{L03}{n19}\n{L02}",
   "jp": "なにが聖騎士だ…\n奴は、そんな大層な男ではない。",
-  "en": ""
+  "en": "Holy Knight, indeed... He was never so grand a man."
  },
  {
   "id": "event_boss/70/30",
   "head": "{L03}{n19}\n{L02}",
   "jp": "守るべき人を守れなかった\n無力でちっぽけな人間さ。",
-  "en": ""
+  "en": "He was a small, powerless man who failed the one person he had to protect."
  },
  {
   "id": "event_boss/70/31",
   "head": "{L34}{n30}\n{L33}",
   "jp": "な、な、な…",
-  "en": ""
+  "en": "Wh-wh-wh..."
  },
  {
   "id": "event_boss/70/32",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なんだとー！？",
-  "en": ""
+  "en": "WHAT did you say!?"
  },
  {
   "id": "event_boss/70/33",
   "head": "{L03}{n19}\n{L02}",
   "jp": "あんな下らぬ男に\n憧れるなどやめておけ…",
-  "en": ""
+  "en": "Do not waste your admiration on such a worthless man..."
  },
  {
   "id": "event_boss/70/34",
   "head": "{L03}{n19}\n{L02}",
   "jp": "お前にはふさわしくない。",
-  "en": ""
+  "en": "You deserve a better hero."
  },
  {
   "id": "event_boss/70/35",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ま、待てっ！",
-  "en": ""
+  "en": "W-wait!"
  },
  {
   "id": "event_boss/72/0",
@@ -2547,55 +2547,55 @@
   "id": "event_boss/72/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あーあ。\n逃げられちゃったか。",
-  "en": ""
+  "en": "Aww. He got away."
  },
  {
   "id": "event_boss/72/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あいつ、結局ここで\n何をやってたんだろう？",
-  "en": ""
+  "en": "What was he even doing here, anyway?"
  },
  {
   "id": "event_boss/72/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…せない…",
-  "en": ""
+  "en": "...forgive..."
  },
  {
   "id": "event_boss/72/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}…？",
-  "en": ""
+  "en": "{n30}...?"
  },
  {
   "id": "event_boss/72/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "許せないよ、あいつ…",
-  "en": ""
+  "en": "I can't forgive him..."
  },
  {
   "id": "event_boss/72/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "パラディスのこと\nあんな風に悪く言うなんて…",
-  "en": ""
+  "en": "How could he say such awful things about Paradys...?"
  },
  {
   "id": "event_boss/72/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "えーと…",
-  "en": ""
+  "en": "Let's see..."
  },
  {
   "id": "event_boss/72/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、まあ、\nなんか事情があるかも。",
-  "en": ""
+  "en": "W-well, hey, maybe he's got his reasons."
  },
  {
   "id": "event_boss/72/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "パラディスっていう名前の\n別人に恨みがあるとかさ～。",
-  "en": ""
+  "en": "Like, maybe he's got a grudge against some other guy named Paradys."
  },
  {
   "id": "event_boss/72/10",
@@ -2607,403 +2607,403 @@
   "id": "event_boss/72/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "落ち着いてよ…ね？",
-  "en": ""
+  "en": "So calm down... okay?"
  },
  {
   "id": "event_boss/72/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…そうだね。",
-  "en": ""
+  "en": "...You're right."
  },
  {
   "id": "event_boss/72/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あんなヤツの言うことに\n腹を立ててもしょうがないか。",
-  "en": ""
+  "en": "There's no point getting angry over what someone like him says."
  },
  {
   "id": "event_boss/72/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そーそー！",
-  "en": ""
+  "en": "Exactly!"
  },
  {
   "id": "event_boss/72/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そんなことより\n目の前にある神像だって☆",
-  "en": ""
+  "en": "Now forget him and look at the idol right in front of us ☆"
  },
  {
   "id": "event_boss/73/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}地の神像{L33}』いただき♪",
-  "en": ""
+  "en": "I'll be taking that '{L96}Earth Idol{L33}' ♪"
  },
  {
   "id": "event_boss/74/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}風の神像{L33}』いただき♪",
-  "en": ""
+  "en": "I'll be taking that '{L96}Wind Idol{L33}' ♪"
  },
  {
   "id": "event_boss/75/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}水の神像{L33}』いただき♪",
-  "en": ""
+  "en": "I'll be taking that '{L96}Water Idol{L33}' ♪"
  },
  {
   "id": "event_boss/76/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}火の神像{L33}』いただき♪",
-  "en": ""
+  "en": "I'll be taking that '{L96}Fire Idol{L33}' ♪"
  },
  {
   "id": "event_boss/77/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…これで、\n地水火風の４つが揃ったわ。",
-  "en": ""
+  "en": "...That's all four: Earth, Water, Fire and Wind."
  },
  {
   "id": "event_boss/77/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "残る神像は、\n光と闇の２つよ！",
-  "en": ""
+  "en": "Just two idols left, Light and Dark!"
  },
  {
   "id": "event_boss/77/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "たぶん、残りの２つも\nあの連中が持っているはず…",
-  "en": ""
+  "en": "They probably have the other two as well..."
  },
  {
   "id": "event_boss/77/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "今度は、どこに行ったのかな？",
-  "en": ""
+  "en": "I wonder where they went this time."
  },
  {
   "id": "event_boss/77/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "手がかりになりそうなのは\nネコが言ってた《{L96}天の回廊{L33}》ね。",
-  "en": ""
+  "en": "Our best lead is that {L96}Celestial Corridor{L33} the cat was talking about."
  },
  {
   "id": "event_boss/77/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "その場所に入るために\nここで何かしてたみたいだし…",
-  "en": ""
+  "en": "Sounds like whatever they did here was to get inside..."
  },
  {
   "id": "event_boss/77/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "《天の回廊》か…",
-  "en": ""
+  "en": "The Celestial Corridor..."
  },
  {
   "id": "event_boss/77/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ちょっと、手がかりを\n探してみた方がいいかもね。",
-  "en": ""
+  "en": "Maybe we should look around for some clues."
  },
  {
   "id": "event_boss/77/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "もしかしたら\n村の誰かが知っているかも…",
-  "en": ""
+  "en": "Someone in the village might know something..."
  },
  {
   "id": "event_boss/77/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そうね～。",
-  "en": ""
+  "en": "Guess so."
  },
  {
   "id": "event_boss/77/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…しっかし今回は\nなんだか疲れちゃった。",
-  "en": ""
+  "en": "...Man, this one really wore me out."
  },
  {
   "id": "event_boss/77/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "無理ないよ。\n大きな地震もあったし…",
-  "en": ""
+  "en": "I don't blame you. There was that big earthquake, too..."
  },
  {
   "id": "event_boss/77/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも今回は、{n29}の\n意外な一面を見ちゃったなぁ。",
-  "en": ""
+  "en": "But I got to see a whole new side of you today, {n29}."
  },
  {
   "id": "event_boss/77/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あ、あれはただ\n不意打ちをくらったからで…",
-  "en": ""
+  "en": "Th-that's only because it caught me off guard..."
  },
  {
   "id": "event_boss/77/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "べつに、地震が苦手って\nわけじゃないんだから～っ！",
-  "en": ""
+  "en": "It's NOT like I'm scared of earthquakes or anything!"
  },
  {
   "id": "event_boss/78/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちょっと待って。\n奥の扉に入ってみよう？",
-  "en": ""
+  "en": "Wait a sec. Why don't we try the door in the back?"
  },
  {
   "id": "event_boss/79/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ストップ。\n奥の扉に入らなきゃ。",
-  "en": ""
+  "en": "Stop. We need to go through the door in the back."
  },
  {
   "id": "event_boss/80/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ここは…",
-  "en": ""
+  "en": "Is this...?"
  },
  {
   "id": "event_boss/80/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "面倒な予感がするわね～。",
-  "en": ""
+  "en": "I smell a hassle coming."
  },
  {
   "id": "event_boss/81/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こ、こいつは…",
-  "en": ""
+  "en": "Wh-what is that...?"
  },
  {
   "id": "event_boss/81/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "アホネコの仕業ね。",
-  "en": ""
+  "en": "The dumb cat's handiwork."
  },
  {
   "id": "event_boss/81/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "誰も近づけないように\n前もって召喚しといたのよ。",
-  "en": ""
+  "en": "He summoned it ahead of time to keep everybody out."
  },
  {
   "id": "event_boss/81/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "今までのやつとは\n雰囲気が違うんですけど…",
-  "en": ""
+  "en": "Um, this one feels different from the others..."
  },
  {
   "id": "event_boss/81/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なんか、かなり強そうだし。",
-  "en": ""
+  "en": "It looks really strong, too."
  },
  {
   "id": "event_boss/81/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふふふ…\nどんな敵が来ようと同じこと。",
-  "en": ""
+  "en": "Heh heh heh... It matters not what foe we face."
  },
  {
   "id": "event_boss/81/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "報奨金ゲットを\n邪魔する者は粉砕するのみ！",
-  "en": ""
+  "en": "All who stand between me and my reward shall be crushed!"
  },
  {
   "id": "event_boss/81/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "悪役チックだなぁ…",
-  "en": ""
+  "en": "Now you sound like the villain..."
  },
  {
   "id": "event_boss/82/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ふう、なんとか倒せたね。",
-  "en": ""
+  "en": "Phew. We managed to beat it."
  },
  {
   "id": "event_boss/82/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "たぶん、この先に\nあの２人がいるはずよ。",
-  "en": ""
+  "en": "I bet those two are just up ahead."
  },
  {
   "id": "event_boss/82/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "急ぎましょ、{n30}。",
-  "en": ""
+  "en": "Let's hurry, {n30}."
  },
  {
   "id": "event_boss/82/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん！",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "event_boss/83/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さっさと奥に行きましょ。",
-  "en": ""
+  "en": "Come on, let's get in there already."
  },
  {
   "id": "event_boss/84/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "戻っている場合じゃない。",
-  "en": ""
+  "en": "This is no time to turn back."
  },
  {
   "id": "event_boss/86/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "フフフ…よくやった。",
-  "en": ""
+  "en": "Heh heh heh... Well done."
  },
  {
   "id": "event_boss/86/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "残る封印は１つのみ…",
-  "en": ""
+  "en": "Only one seal remains..."
  },
  {
   "id": "event_boss/86/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "魔王様の復活まで、あと１歩ニャ！",
-  "en": ""
+  "en": "The Demon Lord's revival is but one step away! Nya!"
  },
  {
   "id": "event_boss/86/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ここまで来てしまったか…",
-  "en": ""
+  "en": "So it has come to this..."
  },
  {
   "id": "event_boss/86/4",
   "head": "{L03}{n21}\n{L02}",
   "jp": "だが、これでやっと…",
-  "en": ""
+  "en": "But now, at last..."
  },
  {
   "id": "event_boss/86/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…あんたたち！",
-  "en": ""
+  "en": "...You two!"
  },
  {
   "id": "event_boss/88/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "き、貴様らっ！？",
-  "en": ""
+  "en": "Y-you brats!?"
  },
  {
   "id": "event_boss/88/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なんてしつこいガキどもニャ！\n《天の回廊》まで登って来るとは！",
-  "en": ""
+  "en": "You never give up, do you!? To think you climbed all the way up the Celestial Corridor! Nya!"
  },
  {
   "id": "event_boss/88/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "しつこいのはアンタたち。",
-  "en": ""
+  "en": "You're the ones who never give up."
  },
  {
   "id": "event_boss/88/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "こっちは、いい加減\n鬼ゴッコに飽きてんだけど。",
-  "en": ""
+  "en": "I'm seriously sick of playing tag with you."
  },
  {
   "id": "event_boss/88/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あのさ…",
-  "en": ""
+  "en": "Um, excuse me..."
  },
  {
   "id": "event_boss/88/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "魔王復活…とか言ってたね。",
-  "en": ""
+  "en": "You said something about reviving the Demon Lord."
  },
  {
   "id": "event_boss/88/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それって、５００年前に倒された\n『魔王ヴェスパー』のことなの？",
-  "en": ""
+  "en": "Do you mean 'Demon Lord Vesper,' the one who was defeated 500 years ago?"
  },
  {
   "id": "event_boss/88/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "何をいまさら。\nそうに決まっているニャろう。",
-  "en": ""
+  "en": "What a question. Who else would I mean? Nya."
  },
  {
   "id": "event_boss/88/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そんじゃ、ひょっとして\nあんた魔王の手下ってヤツ？",
-  "en": ""
+  "en": "Wait, so you're, like, one of the Demon Lord's minions?"
  },
  {
   "id": "event_boss/88/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "衝撃の新事実ね～。",
-  "en": ""
+  "en": "Now there's a shocking twist."
  },
  {
   "id": "event_boss/88/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だから我輩は、最初から\n魔王様の部下だと言っている！",
-  "en": ""
+  "en": "I have been telling you I serve the Demon Lord since the day we met!"
  },
  {
   "id": "event_boss/88/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "話を聞かないガキどもニャ…",
-  "en": ""
+  "en": "You brats never listen to a word I say... Nya..."
  },
  {
   "id": "event_boss/88/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "信じられないけど…\n冗談じゃなさそうだね。",
-  "en": ""
+  "en": "I can hardly believe it... but it doesn't sound like a joke."
  },
  {
   "id": "event_boss/88/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…許さないぞ！\nアルジェスの平和を乱すなんて！",
-  "en": ""
+  "en": "...I won't let you! I won't let you ruin the peace of Arges!"
  },
  {
   "id": "event_boss/88/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おお…{n30}が燃えている。",
-  "en": ""
+  "en": "Ooh... {n30}'s all fired up."
  },
  {
   "id": "event_boss/88/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "茶々いれない！",
-  "en": ""
+  "en": "No heckling!"
  },
  {
   "id": "event_boss/88/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "真剣な話をしてるの！",
-  "en": ""
+  "en": "This is serious!"
  },
  {
   "id": "event_boss/88/17",
   "head": "{L35}{n29}\n{L33}",
   "jp": "へいへい。",
-  "en": ""
+  "en": "Yeah, yeah."
  },
  {
   "id": "event_boss/88/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あんたも…魔王の手下なんだね。",
-  "en": ""
+  "en": "And you... You're one of the Demon Lord's minions, too."
  },
  {
   "id": "event_boss/88/19",
@@ -3015,25 +3015,25 @@
   "id": "event_boss/88/20",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…そのようなものだ。",
-  "en": ""
+  "en": "...Something of the sort."
  },
  {
   "id": "event_boss/88/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あんたは今まで\nボクたちに危害を加えなかった。",
-  "en": ""
+  "en": "In all this time, you never once hurt us."
  },
  {
   "id": "event_boss/88/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "だから、何か事情があって\n神像を奪ったと思ってたのに…",
-  "en": ""
+  "en": "So I thought you must have had some reason for taking the idols..."
  },
  {
   "id": "event_boss/88/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "見損なったよ。",
-  "en": ""
+  "en": "I thought better of you."
  },
  {
   "id": "event_boss/88/24",
@@ -3045,67 +3045,67 @@
   "id": "event_boss/88/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あんたなんかに…",
-  "en": ""
+  "en": "Someone like you..."
  },
  {
   "id": "event_boss/88/26",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あんたに、パラディスを\n馬鹿にする資格なんてない！",
-  "en": ""
+  "en": "Someone like you has no right to make fun of Paradys!"
  },
  {
   "id": "event_boss/88/27",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ほほう…\n小僧、ひょっとして。",
-  "en": ""
+  "en": "Oho... Could it be, boy..."
  },
  {
   "id": "event_boss/88/28",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あの『聖騎士パラディス』に\n憧れているのかニャ？",
-  "en": ""
+  "en": "...that you look up to 'Holy Knight Paradys'? Nya?"
  },
  {
   "id": "event_boss/88/29",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだけど…悪い？",
-  "en": ""
+  "en": "I do... Is that a problem?"
  },
  {
   "id": "event_boss/88/30",
   "head": "{L03}{n20}\n{L02}",
   "jp": "くふふふふ…",
-  "en": ""
+  "en": "Heh heh heh heh..."
  },
  {
   "id": "event_boss/88/31",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だったら\n良いことを教えてやるニャ。",
-  "en": ""
+  "en": "In that case, allow me to tell you something nice. Nya."
  },
  {
   "id": "event_boss/88/32",
   "head": "{L03}{n21}\n{L02}",
   "jp": "止めろ…悪趣味だぞ。",
-  "en": ""
+  "en": "Stop... This is in poor taste."
  },
  {
   "id": "event_boss/88/33",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それはこちらの台詞ニャ。",
-  "en": ""
+  "en": "That is my line. Nya."
  },
  {
   "id": "event_boss/88/34",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自分に憧れている少年に\n知らんぷりを決めこむとは…",
-  "en": ""
+  "en": "Here is a boy who worships you, and you play dumb..."
  },
  {
   "id": "event_boss/88/35",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…パラディスよ。\nお前の方が悪趣味ニャ。",
-  "en": ""
+  "en": "...Yours is the poorer taste, Paradys. Nya."
  },
  {
   "id": "event_boss/89/0",
@@ -3117,966 +3117,966 @@
   "id": "event_boss/89/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "……え。",
-  "en": ""
+  "en": "......What?"
  },
  {
   "id": "event_boss/89/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ニャハハ。\nどうだ、面白いニャろう？",
-  "en": ""
+  "en": "Nyahaha. Well? Isn't it amusing?"
  },
  {
   "id": "event_boss/89/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ちょ、ちょっと待って…\nよく…話がわからない。",
-  "en": ""
+  "en": "W-wait a minute... I don't... I don't understand."
  },
  {
   "id": "event_boss/89/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どういうことなのさ…？",
-  "en": ""
+  "en": "What is that supposed to mean...?"
  },
  {
   "id": "event_boss/89/5",
   "head": "{L03}{n21}\n{L02}",
   "jp": "すまない、少年。",
-  "en": ""
+  "en": "I am sorry, boy."
  },
  {
   "id": "event_boss/90/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…いい気味ニャ。\n居たたまれなくなったか。",
-  "en": ""
+  "en": "...Serves him right. Too ashamed to stay, was he? Nya."
  },
  {
   "id": "event_boss/90/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちょっと、アホネコ。\nいい加減なこと言うなっての。",
-  "en": ""
+  "en": "Hey, dumb cat. Don't go making stuff up."
  },
  {
   "id": "event_boss/90/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "５００年前の人間が\nどうして生きてんのよ～？",
-  "en": ""
+  "en": "How's a guy from 500 years ago supposed to be alive?"
  },
  {
   "id": "event_boss/90/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "５００年前、パラディスは\n魔王様との戦いで相打ちになった。",
-  "en": ""
+  "en": "500 years ago, Paradys and the Demon Lord struck each other down."
  },
  {
   "id": "event_boss/90/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そのとき魔王様に、強力きわまる\n石化の呪いをかけられたのニャ。",
-  "en": ""
+  "en": "And as he fell, the Demon Lord laid a curse of terrible power on him, turning him to stone. Nya."
  },
  {
   "id": "event_boss/90/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうしてパラディスは\n長い間、仮死状態で過ごした…",
-  "en": ""
+  "en": "And so Paradys spent many long years in a deathlike sleep..."
  },
  {
   "id": "event_boss/90/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "つい最近\n我輩が目覚めさせるまでニャ。",
-  "en": ""
+  "en": "...until I woke him, not long ago. Nya."
  },
  {
   "id": "event_boss/90/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なーる…",
-  "en": ""
+  "en": "Gotcha..."
  },
  {
   "id": "event_boss/90/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちょっぴり合理的かも。",
-  "en": ""
+  "en": "That almost makes sense."
  },
  {
   "id": "event_boss/90/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ウ、ウソだ…！",
-  "en": ""
+  "en": "Y-you're lying...!"
  },
  {
   "id": "event_boss/90/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どうして、あのパラディスが\n魔王復活の手助けなんかするのさ！",
-  "en": ""
+  "en": "Why would Paradys, of all people, help bring back the Demon Lord!?"
  },
  {
   "id": "event_boss/90/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "デタラメばっかり言うな！",
-  "en": ""
+  "en": "Stop making up nonsense!"
  },
  {
   "id": "event_boss/90/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "デタラメとは失礼ニャ。",
-  "en": ""
+  "en": "Nonsense? How rude. Nya."
  },
  {
   "id": "event_boss/90/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "５００年前、ヤツと†女姫は\n魔王様の力を弱めるため\n各地に６つの封印を仕掛けた。",
-  "en": ""
+  "en": "500 years ago, he and the Priestess Princess set six seals across the land to sap the Demon Lord's power."
  },
  {
   "id": "event_boss/90/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お前たちが神像と呼んでいるのは\n封印を解除するための『鍵』ニャ。",
-  "en": ""
+  "en": "What you call idols are the 'keys' that undo those seals. Nya."
  },
  {
   "id": "event_boss/90/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "悪魔はおろか、普通の人間にも\n使いこなすことのできない『鍵』…",
-  "en": ""
+  "en": "'Keys' that no demon can use, nor any ordinary human..."
  },
  {
   "id": "event_boss/90/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それを使いこなしているのが\n何よりの証拠だと思わんか？",
-  "en": ""
+  "en": "Yet he uses them with ease. What better proof could you ask for?"
  },
  {
   "id": "event_boss/90/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そんな…",
-  "en": ""
+  "en": "N-no..."
  },
  {
   "id": "event_boss/90/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふっふっふっ…",
-  "en": ""
+  "en": "Heh heh heh..."
  },
  {
   "id": "event_boss/90/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "最後の封印を解けば\n魔王様は完全に復活する…",
-  "en": ""
+  "en": "Once the last seal is undone, the Demon Lord will be fully revived..."
  },
  {
   "id": "event_boss/90/20",
   "head": "{L03}{n20}\n{L02}",
   "jp": "楽しみにしているがいいニャ！",
-  "en": ""
+  "en": "Look forward to it! Nya!"
  },
  {
   "id": "event_boss/91/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}…",
-  "en": ""
+  "en": "{n30}..."
  },
  {
   "id": "event_boss/91/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あは…\nなんだかなぁ…",
-  "en": ""
+  "en": "Haha... What can you do...?"
  },
  {
   "id": "event_boss/91/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボク…馬鹿みたいだね…",
-  "en": ""
+  "en": "I'm such an idiot..."
  },
  {
   "id": "event_boss/91/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "憧れのパラディスみたいに\n冒険がしたいって…",
-  "en": ""
+  "en": "Wanting to go on adventures, just like my hero Paradys..."
  },
  {
   "id": "event_boss/91/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}の言うとおりだよ。\nなに夢見ちゃってたんだろ…",
-  "en": ""
+  "en": "It's just like you said, {n29}. What was I dreaming about...?"
  },
  {
   "id": "event_boss/91/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんなことなら…\n神像なんか探さなきゃよかった。",
-  "en": ""
+  "en": "If I'd known it would be like this... I'd never have gone looking for the idols."
  },
  {
   "id": "event_boss/91/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "父さんにもらった絵本だって\n読まなければよかったんだ…",
-  "en": ""
+  "en": "I should never have read the Picture Book Dad gave me, either..."
  },
  {
   "id": "event_boss/91/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうすれば…",
-  "en": ""
+  "en": "If I hadn't..."
  },
  {
   "id": "event_boss/91/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…そうすれば、\nこんな思いをしなくてすんだのに！",
-  "en": ""
+  "en": "...If I hadn't, I wouldn't have to feel like this!"
  },
  {
   "id": "event_boss/91/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "馬鹿{n30}！",
-  "en": ""
+  "en": "{n30}, you idiot!"
  },
  {
   "id": "event_boss/91/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なに、寝ぼけたこと\n抜かしちゃってるかな～！",
-  "en": ""
+  "en": "What kind of half-asleep garbage is that!?"
  },
  {
   "id": "event_boss/91/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あの男が、パラディスだって\n決まったわけじゃないでしょ？",
-  "en": ""
+  "en": "Nobody's proved that guy is Paradys, have they?"
  },
  {
   "id": "event_boss/91/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも…{n29}…",
-  "en": ""
+  "en": "But... {n29}..."
  },
  {
   "id": "event_boss/91/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "仮に、本物だったとしても\n事情があるかもしれないじゃん。",
-  "en": ""
+  "en": "And even if he is the real thing, he might have his reasons."
  },
  {
   "id": "event_boss/91/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}は、ずっと\nパラディスに憧れてたんでしょ？",
-  "en": ""
+  "en": "You've looked up to Paradys your whole life, haven't you, {n30}?"
  },
  {
   "id": "event_boss/91/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "男の子でしょ！？",
-  "en": ""
+  "en": "Are you a man or aren't you!?"
  },
  {
   "id": "event_boss/91/16",
   "head": "{L35}{n29}\n{L33}",
   "jp": "真実から目をそらさないで\n最後まで見届けなさいよねっ！",
-  "en": ""
+  "en": "Then don't look away from the truth. See it through to the end!"
  },
  {
   "id": "event_boss/91/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "………",
-  "en": ""
+  "en": "........."
  },
  {
   "id": "event_boss/91/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "event_boss/91/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そう、だよね。",
-  "en": ""
+  "en": "You're... right."
  },
  {
   "id": "event_boss/91/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ずっと憧れていたんだもん。\n最後まで…見届けなくちゃ！",
-  "en": ""
+  "en": "He's been my hero all this time. I have to see it through... to the very end!"
  },
  {
   "id": "event_boss/91/21",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うんうん、その調子☆",
-  "en": ""
+  "en": "There you go. That's more like it ☆"
  },
  {
   "id": "event_boss/91/22",
   "head": "{L35}{n29}\n{L33}",
   "jp": "だいたいねー、{n30}から\n冒険に憧れている所を取ったら\n寒いギャグしか残らないじゃない。",
-  "en": ""
+  "en": "I mean, take away your love of adventure, {n30}, and only the lame jokes would be left."
  },
  {
   "id": "event_boss/91/23",
   "head": "{L35}{n29}\n{L33}",
   "jp": "これ以上、平凡になるのは\nあんまりオススメしないわよ？",
-  "en": ""
+  "en": "I really wouldn't recommend getting any duller than you already are."
  },
  {
   "id": "event_boss/91/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ひ、ひどいなぁ…",
-  "en": ""
+  "en": "Th-that's harsh..."
  },
  {
   "id": "event_boss/91/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも…ありがとう。",
-  "en": ""
+  "en": "But... thank you."
  },
  {
   "id": "event_boss/91/26",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}のおかげで、元気、出たよ。",
-  "en": ""
+  "en": "You cheered me up, {n29}."
  },
  {
   "id": "event_boss/91/27",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、気にすんな。",
-  "en": ""
+  "en": "Eh, don't mention it."
  },
  {
   "id": "event_boss/91/28",
   "head": "{L35}{n29}\n{L33}",
   "jp": "全部の神像を取り戻さないと\n報奨金が手に入らないからね～。",
-  "en": ""
+  "en": "If we don't get all the idols back, I don't get my reward, that's all."
  },
  {
   "id": "event_boss/91/29",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}には、最後まで\n馬車馬みたいに働いてもらうわよ㈱",
-  "en": ""
+  "en": "You're going to work like a mule right to the end, {n30}㈱"
  },
  {
   "id": "event_boss/91/30",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいはい、判りました。",
-  "en": ""
+  "en": "Yes, yes. I understand."
  },
  {
   "id": "event_boss/91/31",
   "head": "{L34}{n30}\n{L33}",
   "jp": "これは『{L96}闇の神像{L33}』だね…",
-  "en": ""
+  "en": "This must be the '{L96}Dark Idol{L33}'..."
  },
  {
   "id": "event_boss/93/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "これで５つ目。\n残るは『光の神像』だけか…",
-  "en": ""
+  "en": "That makes five. The only one left is the 'Light Idol'..."
  },
  {
   "id": "event_boss/93/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "リーチってやつね。",
-  "en": ""
+  "en": "One more and I hit the jackpot."
  },
  {
   "id": "event_boss/93/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あの連中、今度は\nどこに向かったのかな？",
-  "en": ""
+  "en": "Where do you think those two went this time?"
  },
  {
   "id": "event_boss/93/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん…\n正直、見当もつかないけど。",
-  "en": ""
+  "en": "Hmm... To be honest, I haven't the faintest idea."
  },
  {
   "id": "event_boss/93/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "神殿の扉が開いた時みたいに\n今度も、何か起こってるかもね。",
-  "en": ""
+  "en": "But maybe something's happened somewhere again, like when that door opened in the shrine."
  },
  {
   "id": "event_boss/93/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なるほど納得。",
-  "en": ""
+  "en": "Makes sense to me."
  },
  {
   "id": "event_boss/93/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "色々と、調べてみましょ☆",
-  "en": ""
+  "en": "Let's go snoop around ☆"
  },
  {
   "id": "event_boss/94/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "この気配は…！",
-  "en": ""
+  "en": "I sense something...!"
  },
  {
   "id": "event_boss/94/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おいでなすったか。",
-  "en": ""
+  "en": "Here comes trouble."
  },
  {
   "id": "event_boss/95/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "くっ…\nすごいプレッシャーだ。",
-  "en": ""
+  "en": "Ngh... What incredible pressure."
  },
  {
   "id": "event_boss/95/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、負けるわけにはいかない！",
-  "en": ""
+  "en": "But we can't afford to lose!"
  },
  {
   "id": "event_boss/95/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そいつは同感。",
-  "en": ""
+  "en": "I'm with you there."
  },
  {
   "id": "event_boss/95/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ボコボコにしてやるわ！",
-  "en": ""
+  "en": "Let's beat it to a pulp!"
  },
  {
   "id": "event_boss/96/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "勝った…ね。",
-  "en": ""
+  "en": "We... won."
  },
  {
   "id": "event_boss/96/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "フフン。\n正義は勝つってヤツね。",
-  "en": ""
+  "en": "Heh heh. Justice always wins, or whatever."
  },
  {
   "id": "event_boss/96/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（{n29}が言うと\nなんか違和感があるような…）",
-  "en": ""
+  "en": "(Somehow that sounds wrong coming from {n29}...)"
  },
  {
   "id": "event_boss/96/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "さあ…奥の部屋に行こう。",
-  "en": ""
+  "en": "Come on... Let's go to the back room."
  },
  {
   "id": "event_boss/96/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの２人がいるはずだよ。",
-  "en": ""
+  "en": "Those two should be there."
  },
  {
   "id": "event_boss/96/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほ～い。",
-  "en": ""
+  "en": "Okaaay."
  },
  {
   "id": "event_boss/97/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おっしゃ、地の宝玉みっけ！",
-  "en": ""
+  "en": "Score! Found the earth orb!"
  },
  {
   "id": "event_boss/97/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "これで地属性の魔法が\n使えるようになるわ。",
-  "en": ""
+  "en": "Now I can use Earth magic."
  },
  {
   "id": "event_boss/97/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "event_boss/97/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、この宝玉と呼ばれる魔宝石…\n分からないコトだらけだ。",
-  "en": ""
+  "en": "But there's so much we don't know about these magic gems they call orbs..."
  },
  {
   "id": "event_boss/97/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "最初は神像探しに便利だからって\nもらってたけど…",
-  "en": ""
+  "en": "At first we just took them because they'd help us look for the idols..."
  },
  {
   "id": "event_boss/97/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "妖精たちは何か事情があって\nボクたちに渡してる気がする…",
-  "en": ""
+  "en": "But I get the feeling the fairies have some reason for giving them to us..."
  },
  {
   "id": "event_boss/97/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "話してもくれない\n他人の事情なんて興味ないわ。",
-  "en": ""
+  "en": "If they won't tell us, it's not my problem."
  },
  {
   "id": "event_boss/97/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "とにかく今は\n神像を取り戻すのが先決よ。",
-  "en": ""
+  "en": "Right now, getting the idols back comes first."
  },
  {
   "id": "event_boss/97/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "神像イコール報奨金！\n報奨金イコール新しい服！",
-  "en": ""
+  "en": "Idols equal reward money! Reward money equals new clothes!"
  },
  {
   "id": "event_boss/97/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "新しい服があれば\nハッピー！",
-  "en": ""
+  "en": "And new clothes equal happiness!"
  },
  {
   "id": "event_boss/97/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "邪魔する者は何人たりとも\n容赦はしないわ！",
-  "en": ""
+  "en": "Whoever gets in my way, I'll show no mercy!"
  },
  {
   "id": "event_boss/97/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいはい。",
-  "en": ""
+  "en": "Yes, yes."
  },
  {
   "id": "event_boss/98/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}地の宝玉{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Earth orb{L33},' come to mama!"
  },
  {
   "id": "event_boss/98/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『{L96}地の宝玉{L33}』入手だよ！",
-  "en": ""
+  "en": "We got the '{L96}earth orb{L33}'!"
  },
  {
   "id": "event_boss/99/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "これは…？",
-  "en": ""
+  "en": "What's this...?"
  },
  {
   "id": "event_boss/99/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…魔宝石みたいね。",
-  "en": ""
+  "en": "...Looks like a magic gem."
  },
  {
   "id": "event_boss/99/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それもタダの魔宝石じゃないわ。",
-  "en": ""
+  "en": "And not just any magic gem."
  },
  {
   "id": "event_boss/99/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "かなり強力な水属性の魔力が\n封じられているみたい…",
-  "en": ""
+  "en": "There's some seriously strong Water magic sealed inside..."
  },
  {
   "id": "event_boss/99/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "こんなすごいシロモノ、\n見たことも聞いたコトもないわ。",
-  "en": ""
+  "en": "I've never seen or even heard of anything like it."
  },
  {
   "id": "event_boss/99/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "へー、そんなにすごいんだ？",
-  "en": ""
+  "en": "Wow, it's that amazing?"
  },
  {
   "id": "event_boss/99/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "シルフの族長さんは\nこれを渡したかったのかな？",
-  "en": ""
+  "en": "Do you think this is what the Sylph Chief wanted us to have?"
  },
  {
   "id": "event_boss/99/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "多分ね。",
-  "en": ""
+  "en": "Probably."
  },
  {
   "id": "event_boss/99/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "コレがあれば、\n水の魔法を使いこなせそうだわ。",
-  "en": ""
+  "en": "With this, I bet I could use Water magic like a pro."
  },
  {
   "id": "event_boss/99/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ラッキー㈱\nもらっとくわよ。",
-  "en": ""
+  "en": "Lucky me㈱ I'm keeping it."
  },
  {
   "id": "event_boss/99/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん。",
-  "en": ""
+  "en": "Okay."
  },
  {
   "id": "event_boss/100/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}水の魔宝石{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Water gem{L33},' come to mama!"
  },
  {
   "id": "event_boss/100/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『{L96}水の魔宝石{L33}』入手だよ！",
-  "en": ""
+  "en": "We got the '{L96}water gem{L33}'!"
  },
  {
   "id": "event_boss/100/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "これだけのものなら\n魔法が使えない{n30}でも\n装備したら効果あるかもよ。",
-  "en": ""
+  "en": "This thing's so strong, it might even do something for you, {n30}, and you can't use magic at all."
  },
  {
   "id": "event_boss/100/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ほんと？",
-  "en": ""
+  "en": "Really?"
  },
  {
   "id": "event_boss/100/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "これで神像探しも\nはかどるといいな。",
-  "en": ""
+  "en": "I hope this helps us find the idols faster."
  },
  {
   "id": "event_boss/101/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "魔法の宝玉だ！",
-  "en": ""
+  "en": "It's a magic orb!"
  },
  {
   "id": "event_boss/101/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うん、火の宝玉のようね。\n装備すれば火の魔法が使えるわ。",
-  "en": ""
+  "en": "Yep, looks like the fire orb. Equip it and we can use Fire magic."
  },
  {
   "id": "event_boss/101/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "助かるなぁ。",
-  "en": ""
+  "en": "That'll be a big help."
  },
  {
   "id": "event_boss/101/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さっそく、もらっとくわよ。",
-  "en": ""
+  "en": "Then I'll just help myself."
  },
  {
   "id": "event_boss/101/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん。",
-  "en": ""
+  "en": "Okay."
  },
  {
   "id": "event_boss/102/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}火の宝玉{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Fire orb{L33},' come to mama!"
  },
  {
   "id": "event_boss/102/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『{L96}火の宝玉{L33}』入手だよ！",
-  "en": ""
+  "en": "We got the '{L96}fire orb{L33}'!"
  },
  {
   "id": "event_boss/102/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ダンジョンのモンスターも強力に\nなってきていることだし…",
-  "en": ""
+  "en": "The monsters in these dungeons keep getting tougher..."
  },
  {
   "id": "event_boss/102/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "これでパワーアップして、\nぶっとばしてやる！",
-  "en": ""
+  "en": "But with this power-up, I'll blast them all sky-high!"
  },
  {
   "id": "event_boss/103/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}、これは…",
-  "en": ""
+  "en": "{n29}, is this...?"
  },
  {
   "id": "event_boss/103/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "例の魔法石ね。\n風の力強さを感じるわ。",
-  "en": ""
+  "en": "It's one of those magic gems. I can feel the strength of the Wind in it."
  },
  {
   "id": "event_boss/103/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "妖精たちは宝玉って\n呼んでるみたいだけど。",
-  "en": ""
+  "en": "The fairies seem to call them orbs, though."
  },
  {
   "id": "event_boss/103/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "じゃあ、これがヴォルカンさんの\nプレゼントだね。",
-  "en": ""
+  "en": "Then this must be Vulcan's present to us."
  },
  {
   "id": "event_boss/103/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "これで、またまた\nパワーアップよ！",
-  "en": ""
+  "en": "And that means we power up yet again!"
  },
  {
   "id": "event_boss/103/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "装備すれば風属性の魔法が\n使えるようになるわ。",
-  "en": ""
+  "en": "Equip it, and we can use wind magic."
  },
  {
   "id": "event_boss/103/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん。",
-  "en": ""
+  "en": "Okay."
  },
  {
   "id": "event_boss/104/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}風の宝玉{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Wind orb{L33},' come to mama!"
  },
  {
   "id": "event_boss/104/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『{L96}風の宝玉{L33}』入手だよ！",
-  "en": ""
+  "en": "We got the '{L96}wind orb{L33}'!"
  },
  {
   "id": "event_boss/105/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}…これは…",
-  "en": ""
+  "en": "{n29}... Is this...?"
  },
  {
   "id": "event_boss/105/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うん、魔法の宝玉ね。",
-  "en": ""
+  "en": "Yep, a magic orb."
  },
  {
   "id": "event_boss/105/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "静かに温かく包み込むような波動…\nさしずめ光の属性といったとこかな。",
-  "en": ""
+  "en": "Its aura's all quiet and warm, like it's wrapping around you... I'd say it's the Light element."
  },
  {
   "id": "event_boss/105/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ここにもあったんだ…",
-  "en": ""
+  "en": "So there was one here, too..."
  },
  {
   "id": "event_boss/105/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、十分戦力になりそうだし、\nもらっとこ。",
-  "en": ""
+  "en": "Well, it looks like it'll come in handy. I'm taking it."
  },
  {
   "id": "event_boss/105/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "う、うん。",
-  "en": ""
+  "en": "O-okay."
  },
  {
   "id": "event_boss/106/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}…これって…",
-  "en": ""
+  "en": "{n29}... Is this what I think it is?"
  },
  {
   "id": "event_boss/106/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うん、魔法の宝玉ね。",
-  "en": ""
+  "en": "Yep, a magic orb."
  },
  {
   "id": "event_boss/106/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "妖精たちがくれたもので\n全部じゃなかったんだ。",
-  "en": ""
+  "en": "So the ones the fairies gave us weren't all of them."
  },
  {
   "id": "event_boss/106/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "今までの宝玉とは\nちょっと変わってるわね。",
-  "en": ""
+  "en": "This one's kind of different from the other orbs."
  },
  {
   "id": "event_boss/106/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "静かに温かく包み込むような波動…\nさしずめ光の属性といったとこかな。",
-  "en": ""
+  "en": "Its aura's all quiet and warm, like it's wrapping around you... I'd say it's the Light element."
  },
  {
   "id": "event_boss/106/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どうして、この場所に…",
-  "en": ""
+  "en": "But why would it be here...?"
  },
  {
   "id": "event_boss/106/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わからん。\n５００年前の戦争で使われたなら\nそれと関係があるのかもね。",
-  "en": ""
+  "en": "Dunno. If they were used in that war 500 years ago, maybe it's got something to do with that."
  },
  {
   "id": "event_boss/106/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、十分戦力になりそうだし、\nもらっとこ。",
-  "en": ""
+  "en": "Well, it looks like it'll come in handy. I'm taking it."
  },
  {
   "id": "event_boss/106/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "う、うん。",
-  "en": ""
+  "en": "O-okay."
  },
  {
   "id": "event_boss/107/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}光の宝玉{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Light orb{L33},' come to mama!"
  },
  {
   "id": "event_boss/107/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『{L96}光の宝玉{L33}』入手だよ！",
-  "en": ""
+  "en": "We got the '{L96}light orb{L33}'!"
  },
  {
   "id": "event_boss/108/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お、宝玉発見！",
-  "en": ""
+  "en": "Ooh, orb ahoy!"
  },
  {
   "id": "event_boss/108/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんな不気味な場所にも\nあるなんて…",
-  "en": ""
+  "en": "I can't believe there's one even in a creepy place like this..."
  },
  {
   "id": "event_boss/108/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うーん…宝玉そのものも\n何だかダークな波動を\n放ってるわね。",
-  "en": ""
+  "en": "Hmm... The orb itself is giving off a pretty dark aura, too."
  },
  {
   "id": "event_boss/108/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "闇の属性といったとこかな。",
-  "en": ""
+  "en": "I'd say it's the Dark element."
  },
  {
   "id": "event_boss/108/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "触って大丈夫？",
-  "en": ""
+  "en": "Is it safe to touch?"
  },
  {
   "id": "event_boss/108/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、へーきでしょ。",
-  "en": ""
+  "en": "Eh, it's probably fine."
  },
  {
   "id": "event_boss/108/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "モンスターが持つ邪気みたいなのは\n感じられないわ。",
-  "en": ""
+  "en": "I'm not getting that evil vibe you get from monsters."
  },
  {
   "id": "event_boss/109/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}…これって…",
-  "en": ""
+  "en": "{n29}... Is this what I think it is?"
  },
  {
   "id": "event_boss/109/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うん、魔法の宝玉ね。",
-  "en": ""
+  "en": "Yep, a magic orb."
  },
  {
   "id": "event_boss/109/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "妖精たちがくれたもので\n全部じゃなかったんだ。",
-  "en": ""
+  "en": "So the ones the fairies gave us weren't all of them."
  },
  {
   "id": "event_boss/109/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんな場所にも\nあるなんて…",
-  "en": ""
+  "en": "I can't believe there's one even in a place like this..."
  },
  {
   "id": "event_boss/109/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うーん…今までの宝玉とは\nちょっと変わってるわね。",
-  "en": ""
+  "en": "Hmm... This one's kind of different from the other orbs."
  },
  {
   "id": "event_boss/109/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何だかダークな波動を\n放ってる…",
-  "en": ""
+  "en": "It's giving off a pretty dark aura..."
  },
  {
   "id": "event_boss/109/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "闇の属性といったとこかな。",
-  "en": ""
+  "en": "I'd say it's the Dark element."
  },
  {
   "id": "event_boss/109/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "触って大丈夫？",
-  "en": ""
+  "en": "Is it safe to touch?"
  },
  {
   "id": "event_boss/109/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、へーきでしょ。",
-  "en": ""
+  "en": "Eh, it's probably fine."
  },
  {
   "id": "event_boss/109/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "モンスターが持つ邪気みたいなのは\n感じられないわ。",
-  "en": ""
+  "en": "I'm not getting that evil vibe you get from monsters."
  },
  {
   "id": "event_boss/110/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}闇の宝玉{L33}』いただきよ！",
-  "en": ""
+  "en": "'{L96}Dark orb{L33},' come to mama!"
  },
  {
   "id": "event_boss/110/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『{L96}闇の宝玉{L33}』入手だよ！",
-  "en": ""
+  "en": "We got the '{L96}dark orb{L33}'!"
  }
 ]

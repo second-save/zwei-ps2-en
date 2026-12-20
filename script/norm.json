@@ -3,515 +3,515 @@
   "id": "norm/0/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ここも妖精が住んでるみたいね。",
-  "en": ""
+  "en": "Looks like fairies live here, too."
  },
  {
   "id": "norm/0/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん。",
-  "en": ""
+  "en": "Okay."
  },
  {
   "id": "norm/1/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんにちは。\nボク、{n30}です。",
-  "en": ""
+  "en": "Hello. I'm {n30}."
  },
  {
   "id": "norm/1/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたし、{n29}よ。",
-  "en": ""
+  "en": "And I'm {n29}."
  },
  {
   "id": "norm/1/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "イッヒッヒッ、よう来たな。",
-  "en": ""
+  "en": "Ee-hee-hee! So you've come, have you?"
  },
  {
   "id": "norm/1/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わしゃ、このノームの村の長老、\nジークリートじゃ。",
-  "en": ""
+  "en": "I'm Siegried, Elder of this here Gnome village."
  },
  {
   "id": "norm/1/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ノーム？",
-  "en": ""
+  "en": "Gnome?"
  },
  {
   "id": "norm/1/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "さよう、地の妖精のことじゃ。",
-  "en": ""
+  "en": "That's right, sonny and missy. Earth fairies, we are."
  },
  {
   "id": "norm/1/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "この地で色々な物を掘り出して\n生活しておる。",
-  "en": ""
+  "en": "We get by on whatever we dig up around here."
  },
  {
   "id": "norm/1/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "む…",
-  "en": ""
+  "en": "Hm..."
  },
  {
   "id": "norm/1/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ほう、この気配は…\nお前たち、もしかして\n魔法の宝玉を持っているか？",
-  "en": ""
+  "en": "Oho, I know that feeling... You two wouldn't be carrying magic orbs, would you?"
  },
  {
   "id": "norm/1/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "へー…よく分かるわね。",
-  "en": ""
+  "en": "Huh... Good eye."
  },
  {
   "id": "norm/1/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どうして分かったの？",
-  "en": ""
+  "en": "How did he know?"
  },
  {
   "id": "norm/1/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "上級レベルの魔法使いなら\nこの珍しいエネルギーの放出を\n感じ取れるわ。",
-  "en": ""
+  "en": "An advanced mage can sense it when a rare energy like this is being given off."
  },
  {
   "id": "norm/1/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "外へ漏れだしている波動は\nほんの少しなのに、\nこの宝玉の存在感…",
-  "en": ""
+  "en": "Only a teeny bit is leaking out, but these orbs have such a presence..."
  },
  {
   "id": "norm/1/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "内側に強力な\n魔力を秘めている証拠ね。",
-  "en": ""
+  "en": "That proves there's some serious magic packed inside."
  },
  {
   "id": "norm/1/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "この爺さん、なかなかヤルわ。",
-  "en": ""
+  "en": "This old guy's pretty good."
  },
  {
   "id": "norm/1/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そっか…\nボクには全然わかんないや。",
-  "en": ""
+  "en": "O-oh... I can't feel a thing."
  },
  {
   "id": "norm/1/16",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}って、アレだけ教えても\n使える魔法１つもなかったじゃん。",
-  "en": ""
+  "en": "Well, {n30}, I taught you and taught you, and you never managed a single spell."
  },
  {
   "id": "norm/1/17",
   "head": "{L35}{n29}\n{L33}",
   "jp": "くふっ、才能の差よね～㈱",
-  "en": ""
+  "en": "Teehee, some of us have talent, and some of us don't㈱"
  },
  {
   "id": "norm/1/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ちぇっ…",
-  "en": ""
+  "en": "Aww..."
  },
  {
   "id": "norm/1/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの、確かにボクたち\n２つの宝玉を持っています。",
-  "en": ""
+  "en": "Um, you're right. We do have two orbs."
  },
  {
   "id": "norm/1/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "シルフのエンプルフ族長と\nサラマンダーのヴォルカンさんから\n預かりました。",
-  "en": ""
+  "en": "Chief Empulf of the Sylphs and Vulcan of the Salamanders entrusted them to us."
  },
  {
   "id": "norm/1/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "イッヒッヒッ、そうかそうか。\nあの２人が…。",
-  "en": ""
+  "en": "Ee-hee-hee! Well, well. Those two, eh...?"
  },
  {
   "id": "norm/1/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "知り合いなんですか？",
-  "en": ""
+  "en": "Do you know them?"
  },
  {
   "id": "norm/1/23",
   "head": "{L03}{n20}\n{L02}",
   "jp": "２人とも戦友じゃよ。\n５００年前の戦争のな。\nイッヒッヒッ、古い話じゃ。",
-  "en": ""
+  "en": "Comrades-in-arms, the both of them. From the war 500 years back. Ee-hee-hee! Ancient history."
  },
  {
   "id": "norm/1/24",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もう１人、水の精霊ウンディーネの\n戦士もおったんじゃが…",
-  "en": ""
+  "en": "There was one more of us, a warrior of the Undines, the water fairies..."
  },
  {
   "id": "norm/1/25",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わしら４人はティアラ姫のもとで\n戦ったんじゃ。",
-  "en": ""
+  "en": "The four of us fought under Princess Tiara."
  },
  {
   "id": "norm/1/26",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お前さんがたが持っている宝玉は\nティアラ姫がわしら妖精に\n授けてくださったものじゃ。",
-  "en": ""
+  "en": "Those orbs you're carrying were bestowed on us fairies by Princess Tiara herself."
  },
  {
   "id": "norm/1/27",
   "head": "{L35}{n29}\n{L33}",
   "jp": "へー。\n新事実ね。",
-  "en": ""
+  "en": "Huh. That's news to me."
  },
  {
   "id": "norm/1/28",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ティアラ姫…\nやっぱり本当にいた人なんだ…",
-  "en": ""
+  "en": "Princess Tiara... So she really was a real person..."
  },
  {
   "id": "norm/1/29",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あのっ…それじゃ、\nパラディスは？",
-  "en": ""
+  "en": "U-um... Then what about Paradys?"
  },
  {
   "id": "norm/1/30",
   "head": "{L03}{n20}\n{L02}",
   "jp": "パラディス…\nそりゃまた懐かしい名前じゃな。",
-  "en": ""
+  "en": "Paradys... Now there's a name I haven't heard in a while."
  },
  {
   "id": "norm/1/31",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もちろん聖騎士パラディスも\n実際にいた人物じゃぞ。",
-  "en": ""
+  "en": "Why, sure, Holy Knight Paradys was a real man, too."
  },
  {
   "id": "norm/1/32",
   "head": "{L34}{n30}\n{L33}",
   "jp": "！！…",
-  "en": ""
+  "en": "!!..."
  },
  {
   "id": "norm/1/33",
   "head": "{L34}{n30}\n{L33}",
   "jp": "聞いた、{n29}？",
-  "en": ""
+  "en": "Did you hear that, {n29}?"
  },
  {
   "id": "norm/1/34",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱりパラディスは\n本当にいたんだ！",
-  "en": ""
+  "en": "I knew it! Paradys really did exist!"
  },
  {
   "id": "norm/1/35",
   "head": "{L34}{n30}\n{L33}",
   "jp": "おとぎ話なんかじゃなかったんだ…\nはぁ、じーんとしちゃうなぁ。",
-  "en": ""
+  "en": "He wasn't just a fairy tale... Ahh, I'm so moved..."
  },
  {
   "id": "norm/1/36",
   "head": "{L34}{n30}\n{L33}",
   "jp": "生きていてよかった…",
-  "en": ""
+  "en": "I'm so glad I lived to see this day..."
  },
  {
   "id": "norm/1/37",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あーあ、また向こうの世界に\n行っちゃったよ。",
-  "en": ""
+  "en": "Great, we've lost him to dreamland again."
  },
  {
   "id": "norm/1/38",
   "head": "{L03}{n20}\n{L02}",
   "jp": "この村にも宝玉を封じた鍵がある。",
-  "en": ""
+  "en": "We've got a key in this village too, for an orb that's sealed away."
  },
  {
   "id": "norm/1/39",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お前さんたちが必要なら\n渡してやらんこともないが…",
-  "en": ""
+  "en": "If you two need it, I might just let you have it..."
  },
  {
   "id": "norm/1/40",
   "head": "{L34}{n30}\n{L33}",
   "jp": "本当ですか？\nそうして頂けると助かります。",
-  "en": ""
+  "en": "Really? That would be a big help."
  },
  {
   "id": "norm/1/41",
   "head": "{L03}{n20}\n{L02}",
   "jp": "たーだーし、じゃ。",
-  "en": ""
+  "en": "Buuut... there's a catch."
  },
  {
   "id": "norm/1/42",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ノームの世界では\nギブ・アンド・テイクが原則じゃ。",
-  "en": ""
+  "en": "Down here with us Gnomes, the rule is give and take."
  },
  {
   "id": "norm/1/43",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かわりに何かしてもらうぞい。\nイッヒッヒッ！",
-  "en": ""
+  "en": "You'll have to do something for me, sonny. Ee-hee-hee!"
  },
  {
   "id": "norm/1/44",
   "head": "{L35}{n29}\n{L33}",
   "jp": "めんどくさー。",
-  "en": ""
+  "en": "Too much work."
  },
  {
   "id": "norm/1/45",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まぁまぁ。\nまずは聞いてみようよ。\n宝玉は神像探しに役立つし。",
-  "en": ""
+  "en": "Now, now. Let's at least hear him out. The orbs help us look for the idols."
  },
  {
   "id": "norm/1/46",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それで、ボクたちは\n何をすればいいんでしょう？",
-  "en": ""
+  "en": "So, what would you like us to do?"
  },
  {
   "id": "norm/1/47",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうじゃのう…",
-  "en": ""
+  "en": "Let me see, now..."
  },
  {
   "id": "norm/1/48",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うむ！\n酒を持ってきてもらおうか。",
-  "en": ""
+  "en": "Aha! You can bring me some liquor."
  },
  {
   "id": "norm/1/49",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お酒～？",
-  "en": ""
+  "en": "Liquor?"
  },
  {
   "id": "norm/1/50",
   "head": "{L03}{n20}\n{L02}",
   "jp": "イッヒッヒッ、わしらノームは\nどいつも働くのが好きじゃが\nそれ以上に酒が好きでな。",
-  "en": ""
+  "en": "Ee-hee-hee! We Gnomes love our work, every last one of us, but we love our drink even more."
  },
  {
   "id": "norm/1/51",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今度の宴会では、\nいつもの酒じゃなくて、\n珍しくてウマい酒を飲みたいのう。",
-  "en": ""
+  "en": "For our next feast, I want something rare and tasty, not the same old swill."
  },
  {
   "id": "norm/1/52",
   "head": "{L03}{n20}\n{L02}",
   "jp": "どうじゃ、ワシをうならせるような\n美酒を持ってきたら鍵を渡すぞ。",
-  "en": ""
+  "en": "How about it? Bring me a brew that knocks my socks off, and the key's yours."
  },
  {
   "id": "norm/1/53",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん、お酒の味なんて\n分からないし、難しそうだなぁ…",
-  "en": ""
+  "en": "Hmm, I don't know the first thing about liquor. This sounds tricky..."
  },
  {
   "id": "norm/1/54",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ぬー。\nでも…お酒と言ったら…",
-  "en": ""
+  "en": "Ugh. But hey... when it comes to booze..."
  },
  {
   "id": "norm/1/55",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ピョートル村長！",
-  "en": ""
+  "en": "Mayor Pyotr!"
  },
  {
   "id": "norm/1/56",
   "head": "{L35}{n29}\n{L33}",
   "jp": "だよね。",
-  "en": ""
+  "en": "Who else?"
  },
  {
   "id": "norm/1/57",
   "head": "{L34}{n30}\n{L33}",
   "jp": "よし、ピョートル村長を\n探しだして聞いてみよう！",
-  "en": ""
+  "en": "All right, let's find Mayor Pyotr and ask him!"
  },
  {
   "id": "norm/1/58",
   "head": "{L03}{n20}\n{L02}",
   "jp": "イッヒッヒッ、\n交渉成立のようじゃな。",
-  "en": ""
+  "en": "Ee-hee-hee! Looks like we've got a deal."
  },
  {
   "id": "norm/1/59",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それじゃ、頼んだぞ。",
-  "en": ""
+  "en": "I'm counting on you, then."
  },
  {
   "id": "norm/1/60",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うー、あのじいさん\nいつも同じ場所にいないから\n探すの面倒なのよねー。",
-  "en": ""
+  "en": "Ugh, that old man's never in the same place twice. Finding him's such a pain."
  },
  {
   "id": "norm/2/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こちらがプック村銘酒の\n『美青年』でございます。",
-  "en": ""
+  "en": "May I present Puck Village's finest brew, 'Bishonen'."
  },
  {
   "id": "norm/2/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふむ…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "norm/2/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おほっ、この芳醇な香り。\nそして、まろやかさと\nコクのハーモニー…",
-  "en": ""
+  "en": "Oho, what a rich bouquet! So mellow, yet so full-bodied. Such harmony..."
  },
  {
   "id": "norm/2/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いい酒じゃな。\n文句なしで合格じゃ！",
-  "en": ""
+  "en": "Now that's good liquor. You pass, no complaints!"
  },
  {
   "id": "norm/2/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "本当ですか？",
-  "en": ""
+  "en": "Really?"
  },
  {
   "id": "norm/2/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "イッヒッヒッ。\nほら、約束の鍵じゃ。",
-  "en": ""
+  "en": "Ee-hee-hee! Here, the key I promised you."
  },
  {
   "id": "norm/2/6",
   "jp": "{L96}火の鍵{L33}を手に入れた！",
-  "en": ""
+  "en": "Got the {L96}Fire Key{L33}!"
  },
  {
   "id": "norm/2/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さんきゅー。",
-  "en": ""
+  "en": "Thanks."
  },
  {
   "id": "norm/2/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…それにしても毎回めんどーね。\nあんたたち地の妖精なんでしょ？",
-  "en": ""
+  "en": "...But seriously, it's a hassle every time. You guys are earth fairies, right?"
  },
  {
   "id": "norm/2/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なんで持っているのが、\n火の鍵なのよ？",
-  "en": ""
+  "en": "So how come you've got the Fire Key?"
  },
  {
   "id": "norm/2/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うむ、それには\nいきさつがあってな。",
-  "en": ""
+  "en": "Well now, there's a story behind that."
  },
  {
   "id": "norm/2/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "５００年前の戦いが終わった後、\nグランヴァレンに平和が戻って\n宝玉は必要ないものとなった。",
-  "en": ""
+  "en": "When the war ended 500 years ago, peace came back to Granvallen, and nobody needed the orbs anymore."
  },
  {
   "id": "norm/2/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そこで、ワシらは\nそれぞれの宝玉を封印して、\nお互いに鍵を交換したんじゃ。",
-  "en": ""
+  "en": "So each of us sealed our own orb away, and then we all swapped keys."
  },
  {
   "id": "norm/2/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "封印した場所は鍵を渡した相手にも\n知らせておらん。",
-  "en": ""
+  "en": "We never told the one who got our key where we'd sealed the orb."
  },
  {
   "id": "norm/2/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふーん…\nずいぶんと念入りに封印したのね。",
-  "en": ""
+  "en": "Huh... You guys really didn't take any chances."
  },
  {
   "id": "norm/2/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そりゃ、悪いヤツに持ち出されたら\n困るじゃろ。",
-  "en": ""
+  "en": "Well, we'd be in a right pickle if some scoundrel ran off with them."
  },
  {
   "id": "norm/2/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そのわりには、どの妖精も\nあっさり鍵を渡してくれる\n気がするんですけど…",
-  "en": ""
+  "en": "And yet it feels like every fairy we meet just hands us the key..."
  },
  {
   "id": "norm/2/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボクたちが持っていって\nいいんでしょうか？",
-  "en": ""
+  "en": "Is it really okay for us to take them?"
  },
  {
   "id": "norm/2/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "さ、さーて、次の宴会が\n楽しみじゃのう。",
-  "en": ""
+  "en": "W-well now, I sure am looking forward to that next feast."
  },
  {
   "id": "norm/2/19",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あ、ごまかした。",
-  "en": ""
+  "en": "Hey, he dodged the question."
  },
  {
   "id": "norm/2/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん…分からないなぁ。",
-  "en": ""
+  "en": "Hmm... I don't get it."
  },
  {
   "id": "norm/2/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そもそも必要なくなったなら\nティアラ姫に返せば\nよかったんじゃないかな？",
-  "en": ""
+  "en": "If they didn't need the orbs, couldn't they have just given them back to Princess Tiara?"
  },
  {
   "id": "norm/2/22",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、いいじゃん。\n神像探すのに役立つし。",
-  "en": ""
+  "en": "Oh, who cares? They help us find the idols."
  }
 ]

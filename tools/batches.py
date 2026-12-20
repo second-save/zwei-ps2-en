@@ -73,12 +73,14 @@ def width_problems(entry, en):
             if len(lines) > entry["jp"].count("\n") + 1:
                 out.append(f"{len(lines)} lines, the Japanese has {entry['jp'].count(chr(10)) + 1}")
             for line in lines:
-                if zscript.vis_len(line) > entry["w"]:
-                    out.append(f"line is {zscript.vis_len(line)} px, limit {entry['w']}: {line!r}")
+                w = max(entry["w"], max(zscript.vis_len(x) for x in entry["jp"].split("\n")))  # %s counts as 56 px in both
+                if zscript.vis_len(line) > w:
+                    out.append(f"line is {zscript.vis_len(line)} px, limit {w}: {line!r}")
         else:  # dialogue: wrapped by the build
             enc, n = zscript.encode(en)
-            if n > zscript.MAX_LINES:
-                out.append(f"wraps to {n} lines, limit {zscript.MAX_LINES}")
+            most = max(zscript.MAX_LINES, entry["jp"].count("\n") + 1)
+            if n > most:
+                out.append(f"wraps to {n} lines, limit {most}")
             if len(enc) > zscript.MAX_BYTES - 16:
                 out.append(f"{len(enc)} bytes, limit {zscript.MAX_BYTES - 16}")
     except ValueError as x:

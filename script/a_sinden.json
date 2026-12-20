@@ -3,73 +3,73 @@
   "id": "a_sinden/0/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…あんたもしつこいなぁ。",
-  "en": ""
+  "en": "...Geez, you just don't give up, do you."
  },
  {
   "id": "a_sinden/0/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "この先には、村の宝である\n６つの神像が奉ってあるんだ。",
-  "en": ""
+  "en": "The 6 idols in there are the village's treasure."
  },
  {
   "id": "a_sinden/0/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いくら参拝客だからって\n名前も言わないようなヤツを\n通すわけにはいかないんだよ。",
-  "en": ""
+  "en": "I don't care if you came to pray. I can't let a guy through when he won't even give me his name."
  },
  {
   "id": "a_sinden/0/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…ならば仕方がない。",
-  "en": ""
+  "en": "...Then I have no choice."
  },
  {
   "id": "a_sinden/0/4",
   "head": "{L03}{n21}\n{L02}",
   "jp": "少し眠っていてもらうぞ。",
-  "en": ""
+  "en": "You will sleep for a while."
  },
  {
   "id": "a_sinden/0/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "えっ…",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "a_sinden/1/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…すまんな…",
-  "en": ""
+  "en": "...Forgive me..."
  },
  {
   "id": "a_sinden/2/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わわわっ！\nポ、ポールさんが…！",
-  "en": ""
+  "en": "Whoa! P-Paul's been...!"
  },
  {
   "id": "a_sinden/2/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おお…！\nこれは思わぬ展開ね。",
-  "en": ""
+  "en": "Ooh...! Now there's a plot twist."
  },
  {
   "id": "a_sinden/2/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ポールさん！\nだいじょうぶですか！？",
-  "en": ""
+  "en": "Paul! Are you all right!?"
  },
  {
   "id": "a_sinden/2/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おーい、生きてるか～？",
-  "en": ""
+  "en": "Hellooo, still alive in there~?"
  },
  {
   "id": "a_sinden/2/4",
   "head": "{L03}{n19}\n{L02}",
   "jp": "…きゅう……",
-  "en": ""
+  "en": "...Urgh......"
  },
  {
   "id": "a_sinden/2/5",
@@ -81,763 +81,763 @@
   "id": "a_sinden/2/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ホッ…良かった。\n気絶しているだけみたいだ。",
-  "en": ""
+  "en": "Phew... Thank goodness. I think he's only been knocked out."
  },
  {
   "id": "a_sinden/2/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "みね打ちかな？\nケガもなさそうだよ。",
-  "en": ""
+  "en": "With the flat of a blade, maybe? He doesn't look hurt."
  },
  {
   "id": "a_sinden/2/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やっぱ、あの男の仕業か…\n怪しいヤツだと思ったのよね。",
-  "en": ""
+  "en": "So that guy did do it... I knew he was shady."
  },
  {
   "id": "a_sinden/2/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（スカウトとか言ってたクセに…）",
-  "en": ""
+  "en": "(You said he was a talent scout...)"
  },
  {
   "id": "a_sinden/2/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…とにかく、あの男は\n奥の祭壇に行ったみたいだ。",
-  "en": ""
+  "en": "...Anyway, it looks like he went on to the altar in the back."
  },
  {
   "id": "a_sinden/2/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボクたちも行ってみよう！",
-  "en": ""
+  "en": "Let's go after him!"
  },
  {
   "id": "a_sinden/2/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やる気マンマンね。",
-  "en": ""
+  "en": "Somebody's fired up."
  },
  {
   "id": "a_sinden/2/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、いっちょ追いかけますか。",
-  "en": ""
+  "en": "Oh well. Guess we're giving chase."
  },
  {
   "id": "a_sinden/3/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "いたいた…！",
-  "en": ""
+  "en": "There he is...!"
  },
  {
   "id": "a_sinden/3/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ああっ…！",
-  "en": ""
+  "en": "Aah...!"
  },
  {
   "id": "a_sinden/4/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あなた…\n何をしてるんですか！？",
-  "en": ""
+  "en": "E-excuse me... What do you think you're doing!?"
  },
  {
   "id": "a_sinden/4/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どろぼーの現行犯ね。",
-  "en": ""
+  "en": "Thief. Caught red-handed."
  },
  {
   "id": "a_sinden/4/2",
   "head": "{L03}{n19}\n{L02}",
   "jp": "…まずい所を見られたな。",
-  "en": ""
+  "en": "...You have caught me at a bad moment."
  },
  {
   "id": "a_sinden/4/3",
   "head": "{L03}{n19}\n{L02}",
   "jp": "見逃してくれないか？",
-  "en": ""
+  "en": "Could you let this pass?"
  },
  {
   "id": "a_sinden/4/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ふ、ふざけないでよ！",
-  "en": ""
+  "en": "Th-that's not funny!"
  },
  {
   "id": "a_sinden/4/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "人に暴力をふるった挙げ句\n村の宝を盗もうとするなんて！",
-  "en": ""
+  "en": "First you attack someone, and now you're trying to steal the village's treasure!"
  },
  {
   "id": "a_sinden/5/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "と、とにかく、\nすぐに神像を元に戻して…",
-  "en": ""
+  "en": "A-anyway, put those idols back right now, and..."
  },
  {
   "id": "a_sinden/5/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…うりゃ！",
-  "en": ""
+  "en": "...Hi-yah!"
  },
  {
   "id": "a_sinden/9/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちっ、外したか。",
-  "en": ""
+  "en": "Tch. Missed."
  },
  {
   "id": "a_sinden/9/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}ってば…",
-  "en": ""
+  "en": "Oh, {n29}..."
  },
  {
   "id": "a_sinden/9/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "いきなり撃つなんて\nなに考えてんのさ～。",
-  "en": ""
+  "en": "You can't just open fire on people! What were you thinking?"
  },
  {
   "id": "a_sinden/9/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "驚いたな…",
-  "en": ""
+  "en": "I am surprised..."
  },
  {
   "id": "a_sinden/9/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今の世に、これほどの\n魔法の使い手が残っていたとは。",
-  "en": ""
+  "en": "I did not think anyone with such a command of magic was left in this age."
  },
  {
   "id": "a_sinden/9/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えっ…",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "a_sinden/9/6",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…お、おい。\n大丈夫か、ポール？",
-  "en": ""
+  "en": "...H-hey. Are you okay, Paul?"
  },
  {
   "id": "a_sinden/9/7",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…いったい\n何が起こっているんだ？",
-  "en": ""
+  "en": "...What in the world is going on here?"
  },
  {
   "id": "a_sinden/9/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…潮時か。",
-  "en": ""
+  "en": "...Time to go."
  },
  {
   "id": "a_sinden/9/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "さらばだ\n勇敢な子供たちよ。",
-  "en": ""
+  "en": "Farewell, brave children."
  },
  {
   "id": "a_sinden/9/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もう会うこともないだろう。",
-  "en": ""
+  "en": "I doubt that we will meet again."
  },
  {
   "id": "a_sinden/9/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちょっと、あんた…",
-  "en": ""
+  "en": "Hey, you! Hold it..."
  },
  {
   "id": "a_sinden/10/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "き、消えた…",
-  "en": ""
+  "en": "H-he disappeared..."
  },
  {
   "id": "a_sinden/10/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "空間を操る魔法…\nテレポートってやつか…",
-  "en": ""
+  "en": "Magic that bends space... So that's teleporting, huh..."
  },
  {
   "id": "a_sinden/10/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "むかつく。\nわたしだって使えないのに。",
-  "en": ""
+  "en": "That ticks me off. Even I can't do that one."
  },
  {
   "id": "a_sinden/11/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…早く追いかけよう！",
-  "en": ""
+  "en": "...Quick, let's go after him!"
  },
  {
   "id": "a_sinden/11/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "追いかけないの？",
-  "en": ""
+  "en": "Aren't we going after him?"
  },
  {
   "id": "a_sinden/12/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "…あれっ？",
-  "en": ""
+  "en": "...Huh?"
  },
  {
   "id": "a_sinden/12/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "…あれっ？",
-  "en": ""
+  "en": "...Huh?"
  },
  {
   "id": "a_sinden/13/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "はあ…\n勢いこんで入ったはいいけど…",
-  "en": ""
+  "en": "*sigh*... Chargin' in here was the easy part..."
  },
  {
   "id": "a_sinden/13/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "オレ、魔法を使ったトラップは\n苦手なんだよなぁ…",
-  "en": ""
+  "en": "But I'm no good with magic traps..."
  },
  {
   "id": "a_sinden/13/2",
   "head": "{L03}{n21}\n{L02}",
   "jp": "モンスターはやたらと強いし…",
-  "en": ""
+  "en": "And the monsters are crazy strong..."
  },
  {
   "id": "a_sinden/13/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "は～あ…",
-  "en": ""
+  "en": "*siiigh*..."
  },
  {
   "id": "a_sinden/13/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おーい。",
-  "en": ""
+  "en": "Yoo-hoo."
  },
  {
   "id": "a_sinden/14/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "お、お前たちだったのか…",
-  "en": ""
+  "en": "Oh... It's just you two..."
  },
  {
   "id": "a_sinden/14/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "驚かすなよ！\n姐さんかと思ったじゃないか！",
-  "en": ""
+  "en": "Don't scare me like that! I thought you were the Boss!"
  },
  {
   "id": "a_sinden/15/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…トムさん。",
-  "en": ""
+  "en": "...Hello, Tom."
  },
  {
   "id": "a_sinden/15/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ナターリャさんと\n一緒じゃないんですか？",
-  "en": ""
+  "en": "Isn't Natalya with you?"
  },
  {
   "id": "a_sinden/15/2",
   "head": "{L03}{n19}\n{L02}",
   "jp": "…うっせーな。\nお前に説明する義務はねぇ。",
-  "en": ""
+  "en": "...Butt out. I don't gotta explain nothin' to you."
  },
  {
   "id": "a_sinden/15/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "しゅん…",
-  "en": ""
+  "en": "(Sniff...)"
  },
  {
   "id": "a_sinden/15/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それじゃ、わたしには？",
-  "en": ""
+  "en": "Then how about me?"
  },
  {
   "id": "a_sinden/15/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしとあんたの仲でしょ。\n教えてくれてもいーんじゃない？",
-  "en": ""
+  "en": "After all we've been through together, you can tell little old me, can't you?"
  },
  {
   "id": "a_sinden/15/6",
   "head": "{L03}{n19}\n{L02}",
   "jp": "どういう仲だ！",
-  "en": ""
+  "en": "We ain't been through anything!"
  },
  {
   "id": "a_sinden/15/7",
   "head": "{L03}{n19}\n{L02}",
   "jp": "だいたい、ガキのくせに\nこんな場所まで来やがって…",
-  "en": ""
+  "en": "And what are a couple of brats doin' all the way up here, anyway..."
  },
  {
   "id": "a_sinden/15/8",
   "head": "{L03}{n19}\n{L02}",
   "jp": "ここは、お前たちが遊んできた\nダンジョンとはワケが違うんだ。",
-  "en": ""
+  "en": "This ain't like those dungeons you've been playin' around in."
  },
  {
   "id": "a_sinden/15/9",
   "head": "{L03}{n19}\n{L02}",
   "jp": "とっとと村に帰りやがれ！",
-  "en": ""
+  "en": "Go on, scram! Back to your village!"
  },
  {
   "id": "a_sinden/15/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "で、でも…\nボクたち、神像を盗んだ犯人を\nまだ追っているんです。",
-  "en": ""
+  "en": "B-but... we're still after the people who stole the idols."
  },
  {
   "id": "a_sinden/15/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "覆面の男と、しゃべるネコを…",
-  "en": ""
+  "en": "The masked man, and a talking cat..."
  },
  {
   "id": "a_sinden/15/12",
   "head": "{L03}{n19}\n{L02}",
   "jp": "覆面の男だって…",
-  "en": ""
+  "en": "The masked man...?"
  },
  {
   "id": "a_sinden/15/13",
   "head": "{L03}{n19}\n{L02}",
   "jp": "そいつだったら\n奥にある階段を登って、\n上の方に向かっていったけど…",
-  "en": ""
+  "en": "If that's who you want, he took the stairs in the back and headed on up..."
  },
  {
   "id": "a_sinden/15/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "フン、やっぱり来てたか。",
-  "en": ""
+  "en": "Hmph. So he IS here."
  },
  {
   "id": "a_sinden/15/15",
   "head": "{L03}{n19}\n{L02}",
   "jp": "お、おい…",
-  "en": ""
+  "en": "H-hey..."
  },
  {
   "id": "a_sinden/15/16",
   "head": "{L03}{n19}\n{L02}",
   "jp": "あいつは止めとけ。\nお前たちがかなう相手じゃない。",
-  "en": ""
+  "en": "Leave that guy alone. He's way out of your league."
  },
  {
   "id": "a_sinden/15/17",
   "head": "{L03}{n19}\n{L02}",
   "jp": "たぶん、姐さんよりもはるかに…",
-  "en": ""
+  "en": "He's probably a whole lot stronger than even the Boss..."
  },
  {
   "id": "a_sinden/15/18",
   "head": "{L03}{n19}\n{L02}",
   "jp": "や、やばい…",
-  "en": ""
+  "en": "Uh-oh..."
  },
  {
   "id": "a_sinden/15/19",
   "head": "{L03}{n19}\n{L02}",
   "jp": "頼む…\nオレの事は黙っててくれ！",
-  "en": ""
+  "en": "Please... You never saw me, okay!?"
  },
  {
   "id": "a_sinden/16/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あっ、テレポート？",
-  "en": ""
+  "en": "Oh! Did he teleport?"
  },
  {
   "id": "a_sinden/16/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そんなわけないでしょ。\n『冒険の翼』を使っただけよ。",
-  "en": ""
+  "en": "As if. He just used an Adventurer's Wing."
  },
  {
   "id": "a_sinden/16/2",
   "head": "{L03}{n19}\n{L02}",
   "jp": "…おーい！",
-  "en": ""
+  "en": "...Heeey!"
  },
  {
   "id": "a_sinden/16/3",
   "head": "{L03}{n19}\n{L02}",
   "jp": "はあはあ…",
-  "en": ""
+  "en": "*pant*... *pant*..."
  },
  {
   "id": "a_sinden/16/4",
   "head": "{L03}{n19}\n{L02}",
   "jp": "なんだ、あんたたちか…",
-  "en": ""
+  "en": "Oh, it's only you two..."
  },
  {
   "id": "a_sinden/16/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ナターリャさん…",
-  "en": ""
+  "en": "Natalya..."
  },
  {
   "id": "a_sinden/16/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どしたの？\n息切らせちゃってさ。",
-  "en": ""
+  "en": "What's up? You're all out of breath."
  },
  {
   "id": "a_sinden/16/7",
   "head": "{L03}{n19}\n{L02}",
   "jp": "いやね…\nトムを追ってるんだが。",
-  "en": ""
+  "en": "Well, you see... I've been chasing after Tom."
  },
  {
   "id": "a_sinden/16/8",
   "head": "{L03}{n19}\n{L02}",
   "jp": "おかしいな…\n声が聞こえたと思ったのに。",
-  "en": ""
+  "en": "That's funny... I could've sworn I heard his voice."
  },
  {
   "id": "a_sinden/16/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え、えっと…",
-  "en": ""
+  "en": "U-um, well..."
  },
  {
   "id": "a_sinden/16/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "気のせいでしょ。",
-  "en": ""
+  "en": "You're hearing things."
  },
  {
   "id": "a_sinden/16/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "でも、いつも一緒だったのに\n別行動だなんて珍しいじゃん。",
-  "en": ""
+  "en": "But you two are always together. Since when do you split up?"
  },
  {
   "id": "a_sinden/16/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まだ仲直りしてないんですか？",
-  "en": ""
+  "en": "You still haven't made up?"
  },
  {
   "id": "a_sinden/16/13",
   "head": "{L03}{n19}\n{L02}",
   "jp": "…恥ずかしながらその通りさ。",
-  "en": ""
+  "en": "...Afraid not, embarrassing as it is."
  },
  {
   "id": "a_sinden/16/14",
   "head": "{L03}{n19}\n{L02}",
   "jp": "洞窟でのことを\n謝ろうとしているんだが\nトムが捕まらなくってね…",
-  "en": ""
+  "en": "I want to apologize for what I said in the caverns, but I just can't catch the boy..."
  },
  {
   "id": "a_sinden/16/15",
   "head": "{L03}{n19}\n{L02}",
   "jp": "どうやら、あたしから\n逃げ回っているみたいなんだ。",
-  "en": ""
+  "en": "Seems he's running away from me."
  },
  {
   "id": "a_sinden/16/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そうなんですか…",
-  "en": ""
+  "en": "O-oh, I see..."
  },
  {
   "id": "a_sinden/16/17",
   "head": "{L03}{n19}\n{L02}",
   "jp": "ふう…あたしもバカだね。",
-  "en": ""
+  "en": "*sigh*... I'm a real fool, aren't I."
  },
  {
   "id": "a_sinden/16/18",
   "head": "{L03}{n19}\n{L02}",
   "jp": "自分だって、まだまだなのに\nトムだけ半人前呼ばわりして…",
-  "en": ""
+  "en": "I've got a long way to go myself, and there I was calling Tom the amateur..."
  },
  {
   "id": "a_sinden/16/19",
   "head": "{L03}{n19}\n{L02}",
   "jp": "愛想つかされるのも無理ないか。",
-  "en": ""
+  "en": "Can't blame him if he's had his fill of me."
  },
  {
   "id": "a_sinden/16/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あはは！",
-  "en": ""
+  "en": "Ahaha!"
  },
  {
   "id": "a_sinden/16/21",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あの犬チックなトムが\n愛想つかすわけないじゃん。",
-  "en": ""
+  "en": "Tom? Get sick of you? The guy's practically a puppy."
  },
  {
   "id": "a_sinden/16/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "犬チックって…",
-  "en": ""
+  "en": "A puppy...?"
  },
  {
   "id": "a_sinden/16/23",
   "head": "{L35}{n29}\n{L33}",
   "jp": "たぶん、良い所見せたくて\n頑張っちゃってるだけじゃない？",
-  "en": ""
+  "en": "He's probably just knocking himself out trying to impress you."
  },
  {
   "id": "a_sinden/16/24",
   "head": "{L03}{n19}\n{L02}",
   "jp": "そ、そうだといいんだが…",
-  "en": ""
+  "en": "I-I sure hope that's all it is..."
  },
  {
   "id": "a_sinden/16/25",
   "head": "{L03}{n19}\n{L02}",
   "jp": "まあいいや…\n少しは気がラクになったよ。",
-  "en": ""
+  "en": "Ah, well... I do feel a little better now."
  },
  {
   "id": "a_sinden/16/26",
   "head": "{L03}{n19}\n{L02}",
   "jp": "もし、トムと会ったら\n宿屋で待っているってことを\n伝えておいてくれないか？",
-  "en": ""
+  "en": "If you run into Tom, would you tell him I'll be waiting at the inn?"
  },
  {
   "id": "a_sinden/16/27",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい、わかりました。",
-  "en": ""
+  "en": "Yes, of course."
  },
  {
   "id": "a_sinden/16/28",
   "head": "{L35}{n29}\n{L33}",
   "jp": "貸しにしとくわよ。",
-  "en": ""
+  "en": "You owe me one."
  },
  {
   "id": "a_sinden/16/29",
   "head": "{L03}{n19}\n{L02}",
   "jp": "サンクス。",
-  "en": ""
+  "en": "Thanks."
  },
  {
   "id": "a_sinden/16/30",
   "head": "{L03}{n19}\n{L02}",
   "jp": "あんたたちも無理しないで\n適当な所で切り上げるんだよ。",
-  "en": ""
+  "en": "Don't you two push yourselves, either. Know when to call it a day."
  },
  {
   "id": "a_sinden/16/31",
   "head": "{L03}{n19}\n{L02}",
   "jp": "…この空に浮かぶ回廊は\nなんだか危険な匂いがする。",
-  "en": ""
+  "en": "...This corridor in the sky has a whiff of danger about it."
  },
  {
   "id": "a_sinden/16/32",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…早いところ\n仲直りできるといいんだけど。",
-  "en": ""
+  "en": "...I hope they can make up soon."
  },
  {
   "id": "a_sinden/16/33",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、何とかなるって。",
-  "en": ""
+  "en": "Eh, they'll work it out."
  },
  {
   "id": "a_sinden/16/34",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それより、マスク男たち\nやっぱりここに来てるみたい。",
-  "en": ""
+  "en": "More importantly, it sounds like Mask Guy and his pal really are here."
  },
  {
   "id": "a_sinden/16/35",
   "head": "{L35}{n29}\n{L33}",
   "jp": "早く後を追いかけないと。",
-  "en": ""
+  "en": "Let's hurry up and get after them."
  },
  {
   "id": "a_sinden/16/36",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだね…",
-  "en": ""
+  "en": "You're right..."
  },
  {
   "id": "a_sinden/16/37",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（これ以上、あんな連中に\n神像を持たせてはおけない…）",
-  "en": ""
+  "en": "(I can't leave the idols with people like that any longer...)"
  },
  {
   "id": "a_sinden/16/38",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（パラディスを\n馬鹿にしたあいつなんかに…）",
-  "en": ""
+  "en": "(Not with a man who makes fun of Paradys...)"
  },
  {
   "id": "a_sinden/17/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なによう。\nぜんぜん崩れてないじゃない。",
-  "en": ""
+  "en": "Hey, what gives? Nothing's caved in at all."
  },
  {
   "id": "a_sinden/17/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こ、こら！\n勝手に入ってくるなよ！",
-  "en": ""
+  "en": "H-hey! You can't just walk in here!"
  },
  {
   "id": "a_sinden/17/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…なんですか、これ？",
-  "en": ""
+  "en": "...What is this?"
  },
  {
   "id": "a_sinden/17/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まったく…\n見られたからにはしょうがない。",
-  "en": ""
+  "en": "Geez... Well, you've seen it now. Can't be helped."
  },
  {
   "id": "a_sinden/17/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "頼むから、\n他の連中には言わないでくれよ？",
-  "en": ""
+  "en": "Look, just don't tell anyone else, okay? Please?"
  },
  {
   "id": "a_sinden/17/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "態度次第によるわね～。\nとっとと白状しなさい。",
-  "en": ""
+  "en": "Depends on your attitude~ Now spill it."
  },
  {
   "id": "a_sinden/17/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まったく…\nどうしてこう次々と…",
-  "en": ""
+  "en": "Geez... Why is it always one thing after another..."
  },
  {
   "id": "a_sinden/18/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…このアプリエス神殿には\n１つの言い伝えが残っているんだ。",
-  "en": ""
+  "en": "...There's an old legend about Aplieste Shrine."
  },
  {
   "id": "a_sinden/18/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "村の上空、雲に隠れた場所に\n神殿の本体が隠されているってね。",
-  "en": ""
+  "en": "They say the main body of the shrine is hidden in the clouds, high above the village."
  },
  {
   "id": "a_sinden/18/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "伝承では\n《天の回廊》と言われている。",
-  "en": ""
+  "en": "In the old stories, it's called the Celestial Corridor."
  },
  {
   "id": "a_sinden/18/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "て、天の回廊！？",
-  "en": ""
+  "en": "Th-the Celestial Corridor!?"
  },
  {
   "id": "a_sinden/18/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "この光の柱は\nそこに登るためのワープゲートさ。",
-  "en": ""
+  "en": "This pillar of light is the warp gate that takes you up there."
  },
  {
   "id": "a_sinden/18/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "厳重に封印されていたのに\nどうして開いちまったんだか…",
-  "en": ""
+  "en": "It was sealed up tight. I don't know why it had to go and open now..."
  },
  {
   "id": "a_sinden/18/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "灯台もと暗しね。",
-  "en": ""
+  "en": "It was right under our noses."
  },
  {
   "id": "a_sinden/18/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "これで、あいつらが\nどこに行ったか判明したわ。",
-  "en": ""
+  "en": "Well, now we know where those guys went."
  },
  {
   "id": "a_sinden/18/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだね。\n早く追いかけなくちゃ。",
-  "en": ""
+  "en": "Right. We'd better hurry after them."
  },
  {
   "id": "a_sinden/18/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お、おい…",
-  "en": ""
+  "en": "H-hey..."
  },
  {
   "id": "a_sinden/18/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まさか、このワープゲートに\n入るつもりじゃないだろうな？",
-  "en": ""
+  "en": "You're not thinking of going into this warp gate, are you?"
  },
  {
   "id": "a_sinden/18/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "フッ、言わずもがな。",
-  "en": ""
+  "en": "Heh. Need you ask?"
  },
  {
   "id": "a_sinden/18/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "入るに決まっているじゃない。",
-  "en": ""
+  "en": "Of course we're going in."
  },
  {
   "id": "a_sinden/18/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "じょ、冗談じゃない。",
-  "en": ""
+  "en": "Y-you've got to be kidding me."
  },
  {
   "id": "a_sinden/18/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そんなことを許したら\nサイラス兄から怒られちまう。",
-  "en": ""
+  "en": "If I let you do that, my brother Cyrus will have my hide."
  },
  {
   "id": "a_sinden/18/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "神像を奪った犯人が\n居るかもしれないんです。",
-  "en": ""
+  "en": "The people who stole the idols might be up there."
  },
  {
   "id": "a_sinden/18/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "危なくなったら戻りますから。",
-  "en": ""
+  "en": "We'll come back if it gets dangerous."
  },
  {
   "id": "a_sinden/18/17",
@@ -849,156 +849,156 @@
   "id": "a_sinden/18/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "しょうがないな。\n神像のためと言われちゃ…",
-  "en": ""
+  "en": "Fine, fine... If it's for the idols, I can't exactly say no..."
  },
  {
   "id": "a_sinden/18/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それに、ついさっきも\nあいつらに入られちまったし…",
-  "en": ""
+  "en": "Besides, those other two already got past me a little while ago..."
  },
  {
   "id": "a_sinden/18/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あいつら？",
-  "en": ""
+  "en": "What other two?"
  },
  {
   "id": "a_sinden/18/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "外から来た\nトレジャーハンターどもさ。",
-  "en": ""
+  "en": "Those treasure hunters from outside."
  },
  {
   "id": "a_sinden/18/22",
   "head": "{L03}{n20}\n{L02}",
   "jp": "止める暇もなく入られちまった。",
-  "en": ""
+  "en": "They were in before I could stop them."
  },
  {
   "id": "a_sinden/18/23",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ナターリャとトムか。",
-  "en": ""
+  "en": "Natalya and Tom, huh."
  },
  {
   "id": "a_sinden/18/24",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あいつら、こういう事には\nハイエナみたいに鼻が利くわね～。",
-  "en": ""
+  "en": "Those two can sniff out this stuff like a pair of hyenas."
  },
  {
   "id": "a_sinden/18/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まあ、あの人たちは\nそれが商売だから…",
-  "en": ""
+  "en": "Well, it IS their job..."
  },
  {
   "id": "a_sinden/18/26",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そういう訳で、ポールさん。\nボクたちも行ってみます。",
-  "en": ""
+  "en": "So that's why we'd like to go too, Paul."
  },
  {
   "id": "a_sinden/18/27",
   "head": "{L03}{n20}\n{L02}",
   "jp": "くれぐれも気をつけろよ。",
-  "en": ""
+  "en": "Just be really careful, okay?"
  },
  {
   "id": "a_sinden/18/28",
   "head": "{L03}{n20}\n{L02}",
   "jp": "危なくなったら\n『冒険の翼』を使うんだぞ。",
-  "en": ""
+  "en": "If things get dicey, use your Adventurer's Wing."
  },
  {
   "id": "a_sinden/19/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "よし、これで最後だね。",
-  "en": ""
+  "en": "Okay, that's the last one."
  },
  {
   "id": "a_sinden/19/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ふーう…",
-  "en": ""
+  "en": "Phew..."
  },
  {
   "id": "a_sinden/19/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "問題は解決してないけど\nなんだか達成感があるよね。",
-  "en": ""
+  "en": "It doesn't solve the real problem, but it still feels like we accomplished something."
  },
  {
   "id": "a_sinden/19/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}もそう思わない？",
-  "en": ""
+  "en": "Don't you think so too, {n29}?"
  },
  {
   "id": "a_sinden/19/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "むふ…",
-  "en": ""
+  "en": "Mmhee..."
  },
  {
   "id": "a_sinden/19/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "むふふふふ㈱",
-  "en": ""
+  "en": "Mmheeheehee㈱"
  },
  {
   "id": "a_sinden/19/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "夢にまで見た報奨金が\nついにこの手に…",
-  "en": ""
+  "en": "The reward money of my dreams, mine at last..."
  },
  {
   "id": "a_sinden/19/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なに買おっかな～。",
-  "en": ""
+  "en": "What should I buy~?"
  },
  {
   "id": "a_sinden/19/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あの女が着てるみたいな\n豪華なドレスもいいわね～。",
-  "en": ""
+  "en": "Maybe a fancy dress, like the one that woman's wearing~"
  },
  {
   "id": "a_sinden/19/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "幸せそうだなぁ…",
-  "en": ""
+  "en": "You sure look happy..."
  },
  {
   "id": "a_sinden/19/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、このままだと\n服を買うどころじゃないよ？",
-  "en": ""
+  "en": "But this isn't really the time to be shopping for clothes, you know?"
  },
  {
   "id": "a_sinden/19/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "魔王復活の危機なんだから。",
-  "en": ""
+  "en": "The Demon Lord is about to come back."
  },
  {
   "id": "a_sinden/19/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちっ、現実的なヤツ。",
-  "en": ""
+  "en": "Tch. Way to kill the mood."
  },
  {
   "id": "a_sinden/19/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それはともかく\nプシュケの屋敷に行きましょ。",
-  "en": ""
+  "en": "Anyway, let's get over to Psyche's mansion."
  },
  {
   "id": "a_sinden/19/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "１０万ペンネ、いただきよ！",
-  "en": ""
+  "en": "100,000 penne, come to mama!"
  }
 ]

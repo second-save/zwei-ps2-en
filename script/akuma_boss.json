@@ -3,60 +3,60 @@
   "id": "akuma_boss/1/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}…",
-  "en": ""
+  "en": "{L96}..."
  },
  {
   "id": "akuma_boss/2/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}…我は、魔王に仕えし四魔将が１人…",
-  "en": ""
+  "en": "{L96}...I am one of the Four Demon Generals who serve the Demon Lord..."
  },
  {
   "id": "akuma_boss/2/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}氷結のアスタロトなり！",
-  "en": ""
+  "en": "{L96}I am Astaroth of Ice!"
  },
  {
   "id": "akuma_boss/2/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}女神の宝玉使いたる\nサラマンダーに封じられし\n我が嘆き、思い知るがいい！",
-  "en": ""
+  "en": "{L96}Sealed was I by the Salamanders, wielders of the goddess's orb! Now shall you know my sorrow!"
  },
  {
   "id": "akuma_boss/3/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}…我は、魔王に仕えし四魔将が１人…",
-  "en": ""
+  "en": "{L96}...I am one of the Four Demon Generals who serve the Demon Lord..."
  },
  {
   "id": "akuma_boss/3/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}業火のベリアルなり！",
-  "en": ""
+  "en": "{L96}I am Belial of Hellfire!"
  },
  {
   "id": "akuma_boss/3/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}女神の宝玉使いたる\nウンディーネに封じられし\n我が怒り、とくと味わえ！",
-  "en": ""
+  "en": "{L96}Sealed was I by the Undines, wielders of the goddess's orb! Now shall you taste my wrath!"
  },
  {
   "id": "akuma_boss/4/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}…我は、魔王に仕えし四魔将が１人…",
-  "en": ""
+  "en": "{L96}...I am one of the Four Demon Generals who serve the Demon Lord..."
  },
  {
   "id": "akuma_boss/4/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}血風のベルゼバブなり！",
-  "en": ""
+  "en": "{L96}I am Beelzebub of the Blood Wind!"
  },
  {
   "id": "akuma_boss/4/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}女神の宝玉使いたる\nノームどもに封じられし\n我が憎悪、受け取るがいい！",
-  "en": ""
+  "en": "{L96}Sealed was I by the Gnomes, wielders of the goddess's orb! Now shall you bear my hatred!"
  }
 ]

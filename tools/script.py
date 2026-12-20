@@ -25,7 +25,9 @@ CODE = re.compile(r'(\{[A-Za-z]\d+\}|' + FMT + ')')
 WIDTH = 340         # pixels per line (the Japanese script goes up to 18 full-width characters = 360)
 MAX_LINES = 6       # body lines (the window allows 7 with the speaker line)
 MAX_BYTES = 250     # message buffer is 256 bytes, head included
-SJIS_OK = '♪★☆→←↑↓○×△□…㈱'   # symbols kept as Shift-JIS double-byte characters (full width); ㈱ is drawn as a heart
+# symbols kept as Shift-JIS double-byte characters (full width). The game's font draws ㈱ as a heart, ㍾ and ￥ as the
+# penne sign; ＃＃＃＃ and ○○○○ are replaced by the heroes' names, ＠＠＠＠ by the pet's
+SJIS_OK = '♪★☆→←↑↓○●×△□…㈱㍾￥■＃＠'
 HEAD = re.compile(r'L?w?[nT]w?Rw?Lw?')
 
 
@@ -97,11 +99,11 @@ def wrap(en, width=WIDTH):
     """Greedy word wrap; a newline in `en` is a forced break."""
     lines = []
     for para in en.split('\n'):
-        cur = ''
-        for word in para.split(' '):
+        cur, *words = para.split(' ')       # a leading space stays: some lines continue a number the game prints
+        for word in words:
             if cur and vis_len(cur + ' ' + word) > width:
                 lines.append(cur); cur = word
-            else: cur = cur + ' ' + word if cur else word
+            else: cur += ' ' + word
         lines.append(cur)
     return lines
 

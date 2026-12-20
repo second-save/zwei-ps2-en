@@ -3,4770 +3,4770 @@
   "id": "talk/0/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "初会話。",
-  "en": ""
+  "en": "First conversation."
  },
  {
   "id": "talk/1/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "村をこのように\n派手に改造をしても\n客などこないというのに……",
-  "en": ""
+  "en": "All this gaudy remodeling of the village, and still no guests will ever come..."
  },
  {
   "id": "talk/1/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "パール姫にも\n困ったものだ……",
-  "en": ""
+  "en": "Princess Pearl is quite a handful..."
  },
  {
   "id": "talk/1/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ねえねえ\nちょっと聞いてもいい。",
-  "en": ""
+  "en": "Hey, hey, can I ask you something?"
  },
  {
   "id": "talk/1/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "ちょっと\n失礼します。",
-  "en": ""
+  "en": "Excuse us for a moment."
  },
  {
   "id": "talk/1/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なんだ、人間か……\nこんなところまで\n何をしに来たんだ？",
-  "en": ""
+  "en": "Hm, humans... What brings you all the way out here?"
  },
  {
   "id": "talk/1/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お姫さましらない？",
-  "en": ""
+  "en": "Seen a princess around?"
  },
  {
   "id": "talk/1/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "姫……\nウンディーネの長\nパール姫のことか？",
-  "en": ""
+  "en": "A princess... Do you mean Princess Pearl, leader of the Undines?"
  },
  {
   "id": "talk/1/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うーんとねぇ\n魔物にさらわれた\n姫が居るんだけど……",
-  "en": ""
+  "en": "Ummm, no. A different princess. She got snatched by a monster..."
  },
  {
   "id": "talk/1/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なにかしりませんか？",
-  "en": ""
+  "en": "Do you know anything about it?"
  },
  {
   "id": "talk/1/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それだけの情報じゃ\nちょっとわからんな。",
-  "en": ""
+  "en": "I can't tell you much with so little to go on."
  },
  {
   "id": "talk/1/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それじゃあ何か\n変わったことは\nありませんか？",
-  "en": ""
+  "en": "Then, um, has anything unusual happened lately?"
  },
  {
   "id": "talk/1/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうだな……\nそういえば最近\n空気が重たい気がする。",
-  "en": ""
+  "en": "Let me think... Come to mention it, the air has felt heavy of late."
  },
  {
   "id": "talk/1/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "くうき？？",
-  "en": ""
+  "en": "The air??"
  },
  {
   "id": "talk/1/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なんだか邪悪な空気が\nパーヴェル庭園に\n漂っている気がするのだ。",
-  "en": ""
+  "en": "It feels as if something wicked is hanging in the air over Pavel Gardens."
  },
  {
   "id": "talk/1/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "一体なんなのだろうな……？",
-  "en": ""
+  "en": "What in the world could it be...?"
  },
  {
   "id": "talk/2/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あら……どなた？\nウンディーネランドの\nお客さんかしら？",
-  "en": ""
+  "en": "Oh my... And who might you be? Guests of Undine Land?"
  },
  {
   "id": "talk/2/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたくし\nここの責任者の\nパールと申しますの……",
-  "en": ""
+  "en": "I am Pearl, and I am in charge here..."
  },
  {
   "id": "talk/2/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "どうか楽しんでらしてね㈱",
-  "en": ""
+  "en": "Please do enjoy yourselves.㈱"
  },
  {
   "id": "talk/2/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（なんか……\nのんびりした人だなぁ……）",
-  "en": ""
+  "en": "(She's, um... kind of a slow-paced person...)"
  },
  {
   "id": "talk/2/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "外界との接触を絶って\n随分経ちますが……\n外はどうなってるんでしょう？",
-  "en": ""
+  "en": "It has been so very long since we cut ourselves off from the outside... What is it like out there now?"
  },
  {
   "id": "talk/2/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "興味はあるけれど\n争いは怖いので\nここから出られないのです。",
-  "en": ""
+  "en": "I am curious, but fighting frightens me, so I cannot bring myself to leave."
  },
  {
   "id": "talk/2/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "人間たちの戦いは\nもう終わったのかしら……？",
-  "en": ""
+  "en": "I wonder, is the humans' war over yet...?"
  },
  {
   "id": "talk/2/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（戦い……？？）",
-  "en": ""
+  "en": "(War...??)"
  },
  {
   "id": "talk/3/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "パール姫に\n失礼なことしちゃ\nダメだからね。",
-  "en": ""
+  "en": "Don't you dare be rude to Princess Pearl, okay?"
  },
  {
   "id": "talk/3/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それだけは注意してよ。",
-  "en": ""
+  "en": "Just watch yourselves on that one point."
  },
  {
   "id": "talk/4/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ねえねえ\n魔物にさらわれた\nお姫さまをしらない？",
-  "en": ""
+  "en": "Hey, hey, seen a princess who got snatched by a monster?"
  },
  {
   "id": "talk/4/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "あの……\n誘拐されたお姫さまを\nしりませんか？",
-  "en": ""
+  "en": "Um... Do you know anything about a kidnapped princess?"
  },
  {
   "id": "talk/4/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "え？\nパール姫がさらわれたの！",
-  "en": ""
+  "en": "What?! Princess Pearl's been kidnapped?!"
  },
  {
   "id": "talk/4/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "パール姫？",
-  "en": ""
+  "en": "Princess Pearl?"
  },
  {
   "id": "talk/4/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うちの姫さまよ。",
-  "en": ""
+  "en": "She's OUR princess."
  },
  {
   "id": "talk/4/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そーじゃなくって～\nそれとは別の\n人間のお姫さまー。",
-  "en": ""
+  "en": "Nooo, not her~ Some other princess. A human one."
  },
  {
   "id": "talk/4/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "人間のお姫さまねぇ……\nうーん、わからないわ。",
-  "en": ""
+  "en": "A human princess, hmm... Nope, can't say I know."
  },
  {
   "id": "talk/4/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうですか……",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "talk/4/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも数日前に\n目つきの鋭い魔物を\n村の外で見たわ。",
-  "en": ""
+  "en": "But a few days ago, I did see a sharp-eyed monster outside the village."
  },
  {
   "id": "talk/4/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うちの姫さまも\nさらわれないように\nお守りしなくちゃね。",
-  "en": ""
+  "en": "We'd better guard our own princess, so she doesn't get kidnapped too."
  },
  {
   "id": "talk/4/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あれ……",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "talk/4/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "よくみたら人間じゃない！\nなんでこんなところに\nいるわけ……",
-  "en": ""
+  "en": "Wait a minute, you're humans! What are you doing in a place like this...?"
  },
  {
   "id": "talk/4/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "遅いよ……",
-  "en": ""
+  "en": "Took you long enough..."
  },
  {
   "id": "talk/5/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "人間とは珍しい……\nようこそおいでやす。\n（仮です）",
-  "en": ""
+  "en": "Well now, humans. How rare... Y'all come on in! (placeholder)"
  },
  {
   "id": "talk/6/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お前、洞窟の奥に行くのか？",
-  "en": ""
+  "en": "Say, are you headed deeper into the cave?"
  },
  {
   "id": "talk/6/1",
   "head": "{L35}{n00}\n{L33}",
   "jp": "うん、そだよ。",
-  "en": ""
+  "en": "Yup, sure am."
  },
  {
   "id": "talk/6/2",
   "head": "{L34}{n00}\n{L33}",
   "jp": "はい、そうなんです。",
-  "en": ""
+  "en": "Yes, that's right."
  },
  {
   "id": "talk/6/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なら、ひとつ\nアドバイスをしてやろう。",
-  "en": ""
+  "en": "Then let me give you a piece of advice."
  },
  {
   "id": "talk/6/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "合言葉は、３０１２じゃ。",
-  "en": ""
+  "en": "The password is 3012."
  },
  {
   "id": "talk/6/5",
   "head": "{L35}{n00}\n{L33}",
   "jp": "合言葉？\nよくわかんないけど、わかった。",
-  "en": ""
+  "en": "Password? I don't really get it, but okay."
  },
  {
   "id": "talk/6/6",
   "head": "{L34}{n00}\n{L33}",
   "jp": "合言葉ですか……\nわかりました。",
-  "en": ""
+  "en": "A password... All right, I'll remember it."
  },
  {
   "id": "talk/6/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "３０１２ね。",
-  "en": ""
+  "en": "3012, got it."
  },
  {
   "id": "talk/6/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "３０１２ですね。",
-  "en": ""
+  "en": "3012, right?"
  },
  {
   "id": "talk/7/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あっ、シスター！",
-  "en": ""
+  "en": "Oh, Sister!"
  },
  {
   "id": "talk/7/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "もう大丈夫なんですか？",
-  "en": ""
+  "en": "Are you all right now?"
  },
  {
   "id": "talk/7/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "心配かけてごめんなさい。\nもう大丈夫だから\n安心してね。",
-  "en": ""
+  "en": "I'm sorry to have worried you. I'm quite all right now, so put your minds at ease."
  },
  {
   "id": "talk/7/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "心配してくれて\nどうもありがとう。",
-  "en": ""
+  "en": "Thank you so much for worrying about me."
  },
  {
   "id": "talk/7/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……行くのね？",
-  "en": ""
+  "en": "...You're going, aren't you?"
  },
  {
   "id": "talk/7/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "……はい。",
-  "en": ""
+  "en": "...Yes."
  },
  {
   "id": "talk/7/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "よくわかったね！",
-  "en": ""
+  "en": "How'd you know?!"
  },
  {
   "id": "talk/7/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もちろん。",
-  "en": ""
+  "en": "Of course I know."
  },
  {
   "id": "talk/7/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はあなたたちの\n母親だもの。",
-  "en": ""
+  "en": "I'm your mother, after all."
  },
  {
   "id": "talk/7/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "……シスター……",
-  "en": ""
+  "en": "...Sister..."
  },
  {
   "id": "talk/7/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "大丈夫。\nあなたたちなら\nなんでもできるわ。",
-  "en": ""
+  "en": "You'll be fine. There is nothing you two can't do."
  },
  {
   "id": "talk/7/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたしが保証する。\nだから……",
-  "en": ""
+  "en": "You have my word on that. So, please..."
  },
  {
   "id": "talk/7/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちも\n無事に帰るって……\n約束してね……？",
-  "en": ""
+  "en": "Promise me... that you'll both come home safe and sound...?"
  },
  {
   "id": "talk/7/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "するよ。",
-  "en": ""
+  "en": "I promise."
  },
  {
   "id": "talk/7/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "必ずこの村に\n帰ってきます。",
-  "en": ""
+  "en": "We'll come back to this village, no matter what."
  },
  {
   "id": "talk/7/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……行ってらっしゃい。\nあなたたちに\n祝福がありますように！",
-  "en": ""
+  "en": "...Off you go, then. May you both be blessed!"
  },
  {
   "id": "talk/8/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……行くのね？",
-  "en": ""
+  "en": "...You're going, aren't you?"
  },
  {
   "id": "talk/8/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "……はい。",
-  "en": ""
+  "en": "...Yes."
  },
  {
   "id": "talk/8/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "よくわかったね！",
-  "en": ""
+  "en": "How'd you know?!"
  },
  {
   "id": "talk/8/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もちろん。",
-  "en": ""
+  "en": "Of course I know."
  },
  {
   "id": "talk/8/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はあなたたちの\n母親だもの。",
-  "en": ""
+  "en": "I'm your mother, after all."
  },
  {
   "id": "talk/8/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "……シスター……",
-  "en": ""
+  "en": "...Sister..."
  },
  {
   "id": "talk/8/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "大丈夫。\nあなたたちなら\nなんでもできるわ。",
-  "en": ""
+  "en": "You'll be fine. There is nothing you two can't do."
  },
  {
   "id": "talk/8/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたしが保証する。\nだから……",
-  "en": ""
+  "en": "You have my word on that. So, please..."
  },
  {
   "id": "talk/8/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちも\n無事に帰るって……\n約束してね……？",
-  "en": ""
+  "en": "Promise me... that you'll both come home safe and sound...?"
  },
  {
   "id": "talk/8/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "するよ。",
-  "en": ""
+  "en": "I promise."
  },
  {
   "id": "talk/8/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "必ずこの村に\n帰ってきます。",
-  "en": ""
+  "en": "We'll come back to this village, no matter what."
  },
  {
   "id": "talk/8/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……行ってらっしゃい。\nあなたたちに\n祝福がありますように！",
-  "en": ""
+  "en": "...Off you go, then. May you both be blessed!"
  },
  {
   "id": "talk/9/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "行ってらっしゃい。\nあなたたちに\n祝福がありますように！",
-  "en": ""
+  "en": "Off you go, then. May you both be blessed!"
  },
  {
   "id": "talk/10/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あっ、シスター！",
-  "en": ""
+  "en": "Oh, Sister!"
  },
  {
   "id": "talk/10/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "もう大丈夫なんですか？",
-  "en": ""
+  "en": "Are you all right now?"
  },
  {
   "id": "talk/10/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "心配かけてごめんなさい。\nもう大丈夫だから\n安心してね。",
-  "en": ""
+  "en": "I'm sorry to have worried you. I'm quite all right now, so put your minds at ease."
  },
  {
   "id": "talk/10/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "心配してくれて\nどうもありがとう。",
-  "en": ""
+  "en": "Thank you so much for worrying about me."
  },
  {
   "id": "talk/10/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ところで……\n浮かない顔してるけど\n一体どうしたの？",
-  "en": ""
+  "en": "By the way... you both look rather glum. Whatever is the matter?"
  },
  {
   "id": "talk/10/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それがね……",
-  "en": ""
+  "en": "Well, you see..."
  },
  {
   "id": "talk/10/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……そんなことに\nなってたなんて……",
-  "en": ""
+  "en": "...Good heavens. I had no idea things had come to that..."
  },
  {
   "id": "talk/10/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "すみません。\n僕らがもっと\n注意していれば……",
-  "en": ""
+  "en": "I'm sorry. If only we'd been more careful..."
  },
  {
   "id": "talk/10/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちが\n責任を感じる必要はありませんよ。",
-  "en": ""
+  "en": "You have no need to feel responsible."
  },
  {
   "id": "talk/10/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ただね、あなたたちがこのあと\nどんな行動に出ようとも……",
-  "en": ""
+  "en": "But whatever the two of you decide to do from here on..."
  },
  {
   "id": "talk/10/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自分が１番好きな自分で\nいられるように\n後悔しない行動してほしいの。",
-  "en": ""
+  "en": "I want you to act without regrets, so that you can always be the self you like best."
  },
  {
   "id": "talk/10/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "……わかりました。",
-  "en": ""
+  "en": "...I understand."
  },
  {
   "id": "talk/10/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "でも、絶対にとめて\nみせるからさ！\nまかしといてよ！",
-  "en": ""
+  "en": "But we're totally gonna stop them! Just leave it to us!"
  },
  {
   "id": "talk/10/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はいつでも\nあなたたちの幸運を\n祈っていますよ。",
-  "en": ""
+  "en": "I will always be praying for your good fortune."
  },
  {
   "id": "talk/11/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちがこのあと\nどんな行動に出ようとも……",
-  "en": ""
+  "en": "Whatever the two of you decide to do from here on..."
  },
  {
   "id": "talk/11/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自分が１番好きな自分で\nいられるように\n後悔しない行動してね。",
-  "en": ""
+  "en": "Act without regrets, so that you can always be the self you like best."
  },
  {
   "id": "talk/11/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はいつでも\nあなたたちの幸運を\n祈っていますよ。",
-  "en": ""
+  "en": "I will always be praying for your good fortune."
  },
  {
   "id": "talk/12/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "すー……\nすー……",
-  "en": ""
+  "en": "Zzz... Zzz..."
  },
  {
   "id": "talk/12/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "（ねてるよ）",
-  "en": ""
+  "en": "(She's asleep.)"
  },
  {
   "id": "talk/12/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（大丈夫みたいだね）",
-  "en": ""
+  "en": "(She seems to be all right.)"
  },
  {
   "id": "talk/12/3",
   "head": "{L03}★ナレーション★\n{L02}",
   "jp": "シスターは診療所で\n寝てます。\n教会に戻ってたら間違いです",
-  "en": ""
+  "en": "The Sister is asleep at the clinic. If she's back at the church, it's a bug."
  },
  {
   "id": "talk/13/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ただいま！",
-  "en": ""
+  "en": "I'm home!"
  },
  {
   "id": "talk/13/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おかえりなさい。",
-  "en": ""
+  "en": "Welcome back."
  },
  {
   "id": "talk/13/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "封印されていた\n光の神殿の入り口が\nさっき突然開いたの。",
-  "en": ""
+  "en": "The sealed entrance to the Temple of Light suddenly opened a moment ago."
  },
  {
   "id": "talk/13/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "一体どうしたのかしら……",
-  "en": ""
+  "en": "What on earth could have happened...?"
  },
  {
   "id": "talk/13/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "実は今……",
-  "en": ""
+  "en": "Actually, we just..."
  },
  {
   "id": "talk/13/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なるほど。\n魔物の像をこわして\n力のバランスを戻したのね。",
-  "en": ""
+  "en": "I see. You smashed the monster statues and restored the balance of power."
  },
  {
   "id": "talk/13/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "４元素のバランスが狂ったために\n抑制されてた光の力が\n戻ったみたいですね。",
-  "en": ""
+  "en": "The four elements were out of balance, and that was holding back the power of light. It seems to have returned now."
  },
  {
   "id": "talk/13/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも、光の力が戻ったといっても\nやっぱりまだどこか\nおかしな感じがするわ。",
-  "en": ""
+  "en": "But even with the power of light restored, something still feels not quite right."
  },
  {
   "id": "talk/13/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "光の力がまだ\n完全じゃないってことかな。",
-  "en": ""
+  "en": "So maybe the light isn't back to full power yet."
  },
  {
   "id": "talk/13/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "たぶんね。\n行って調べてこよう。",
-  "en": ""
+  "en": "Probably. Let's go and find out."
  },
  {
   "id": "talk/13/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……心配だわ。\n気をつけてね。",
-  "en": ""
+  "en": "...I do worry about you. Please be careful."
  },
  {
   "id": "talk/13/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うん。",
-  "en": ""
+  "en": "Okay."
  },
  {
   "id": "talk/14/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "光の神殿は\n代々のシスターが\n管理してきたの。",
-  "en": ""
+  "en": "The Temple of Light has been looked after by one Sister after another, for generations."
  },
  {
   "id": "talk/14/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今は残念ながら\n魔物が入りこんで\nいるけれど……",
-  "en": ""
+  "en": "Sadly, monsters have gotten inside it now..."
  },
  {
   "id": "talk/14/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "入るときは注意してね。",
-  "en": ""
+  "en": "Do be careful if you go in."
  },
  {
   "id": "talk/15/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お帰りなさい。\n帰ってきてくれて\nうれしいわ。",
-  "en": ""
+  "en": "Welcome home. I'm so glad you've come back."
  },
  {
   "id": "talk/15/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "天才が魔物なんかに\n負けるわけないじゃん！",
-  "en": ""
+  "en": "As if a genius like me would lose to some monsters!"
  },
  {
   "id": "talk/15/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "高慢なんだから……",
-  "en": ""
+  "en": "Honestly, such conceit..."
  },
  {
   "id": "talk/15/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "また出かけますので。",
-  "en": ""
+  "en": "We'll be heading out again soon."
  },
  {
   "id": "talk/15/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わかったわ。\n気をつけてね。",
-  "en": ""
+  "en": "I see. Please be careful."
  },
  {
   "id": "talk/15/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はいつでも\nあなたたちの幸運を\n祈っていますよ。",
-  "en": ""
+  "en": "I will always be praying for your good fortune."
  },
  {
   "id": "talk/16/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "無理は絶対しないで\n気をつけてね。",
-  "en": ""
+  "en": "Be careful, and never push yourselves too hard."
  },
  {
   "id": "talk/16/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はいつでも\nあなたたちの幸運を\n祈っていますよ。",
-  "en": ""
+  "en": "I will always be praying for your good fortune."
  },
  {
   "id": "talk/17/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "たっだいまー！",
-  "en": ""
+  "en": "I'm hooome!"
  },
  {
   "id": "talk/17/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おかえりなさい。\n今回も無事に\n帰ってこれたのね。",
-  "en": ""
+  "en": "Welcome back. You made it home safely again, I see."
  },
  {
   "id": "talk/17/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "怪我しなかった？",
-  "en": ""
+  "en": "You're not hurt, are you?"
  },
  {
   "id": "talk/17/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "魔法ダメージが痛かった\n物理的ダメージが痛かった\n平気！！",
-  "en": ""
+  "en": "The magic damage hurt\nThe physical damage hurt\nWe're fine!!"
  },
  {
   "id": "talk/17/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まあ……それじゃあ\nこれを持っていきなさい。",
-  "en": ""
+  "en": "Oh dear... Then take this with you."
  },
  {
   "id": "talk/17/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なに？",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "talk/17/6",
   "head": "{L03}★ナレーション★\n{L02}",
   "jp": "「魔法防御力が高いアイテム」\nアイテムの振り分けが終わりしだい\nもらえるものも決まる。\nとりあえず今は\n仮ということで（奥）",
-  "en": ""
+  "en": "\"Item with high magic defense\"\nThe actual gift will be decided once items have been assigned. This is a placeholder for now. (Oku)"
  },
  {
   "id": "talk/17/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "役に立つかどうかわからないけど\nないよりはマシだと思うの。",
-  "en": ""
+  "en": "I don't know how useful it will be, but it should be better than nothing."
  },
  {
   "id": "talk/17/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わーい♪",
-  "en": ""
+  "en": "Yaaay♪"
  },
  {
   "id": "talk/17/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まあ……それじゃあ\nこれを持っていきなさい。",
-  "en": ""
+  "en": "Oh dear... Then take this with you."
  },
  {
   "id": "talk/17/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なんですか？",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "talk/17/11",
   "head": "{L03}★ナレーション★\n{L02}",
   "jp": "「物理防御力が高いアイテム」\nアイテムの振り分けが終わりしだい\nもらえるものも決まる。\nとりあえず今は\n仮ということで（奥）",
-  "en": ""
+  "en": "\"Item with high physical defense\"\nThe actual gift will be decided once items have been assigned. This is a placeholder for now. (Oku)"
  },
  {
   "id": "talk/17/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "役に立つかどうかわからないけど\nないよりはマシだと思うの。",
-  "en": ""
+  "en": "I don't know how useful it will be, but it should be better than nothing."
  },
  {
   "id": "talk/17/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ありがとうございます！",
-  "en": ""
+  "en": "Thank you very much!"
  },
  {
   "id": "talk/17/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ご苦労さまだったわね。\n人の役に立つために\nがんばるなんて……",
-  "en": ""
+  "en": "You've both worked so hard. To go to such lengths just to help others..."
  },
  {
   "id": "talk/17/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "これは本当に立派なことよ。\nすばらしいわ。",
-  "en": ""
+  "en": "It is a truly admirable thing. Simply wonderful."
  },
  {
   "id": "talk/17/16",
   "head": "{L35}{n29}\n{L33}",
   "jp": "（………………）",
-  "en": ""
+  "en": "(...............)"
  },
  {
   "id": "talk/17/17",
   "head": "{L03}{n20}\n{L02}",
   "jp": "本当はダンジョンに行くなんて\n危険なことは\n止めたいけれど……",
-  "en": ""
+  "en": "To be honest, I'd like to stop you from going anywhere as dangerous as a dungeon..."
  },
  {
   "id": "talk/17/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたち２人の\n人救いたいという\nその心を大事にしてあげたい。",
-  "en": ""
+  "en": "But you both want so much to help people, and I want to cherish that spirit."
  },
  {
   "id": "talk/17/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だからせめて\n細心の注意を払って行動してね。",
-  "en": ""
+  "en": "So at the very least, please take the utmost care in everything you do."
  },
  {
   "id": "talk/17/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ありがとう、シスター。\n気をつけます……！",
-  "en": ""
+  "en": "Thank you, Sister. We'll be careful...!"
  },
  {
   "id": "talk/17/21",
   "head": "{L35}{n29}\n{L33}",
   "jp": "（なんかいたたまれない……）",
-  "en": ""
+  "en": "(Ugh, I can't even look at her...)"
  },
  {
   "id": "talk/18/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "本当はダンジョンに行くなんて\n危険なことは\n止めたいけれど……",
-  "en": ""
+  "en": "To be honest, I'd like to stop you from going anywhere as dangerous as a dungeon..."
  },
  {
   "id": "talk/18/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちの人を思う心を\nむげにすることはできないから\n見守ることしかできない。",
-  "en": ""
+  "en": "I can't trample on your concern for others, so all I can do is watch over you."
  },
  {
   "id": "talk/18/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だからせめて\n細心の注意を払って\n行動してね。",
-  "en": ""
+  "en": "So at the very least, please take the utmost care in everything you do."
  },
  {
   "id": "talk/19/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あら２人とも。\nダンジョンには\n行ってきたの？",
-  "en": ""
+  "en": "Oh, hello, you two. Have you been to the dungeon?"
  },
  {
   "id": "talk/19/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "行って来たよ！",
-  "en": ""
+  "en": "Sure have!"
  },
  {
   "id": "talk/19/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "何かわかった？",
-  "en": ""
+  "en": "Did you learn anything?"
  },
  {
   "id": "talk/19/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。\n姫をさらった魔物に\n遭遇しました。",
-  "en": ""
+  "en": "Yes. We ran into the monster that kidnapped the princess."
  },
  {
   "id": "talk/19/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "引き続き\n調査を続けようと\n思います。",
-  "en": ""
+  "en": "We're planning to go on investigating."
  },
  {
   "id": "talk/19/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうなの……",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "talk/19/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わかったわ。\nわざわざ報告\n御苦労さま。",
-  "en": ""
+  "en": "Very well. Thank you for coming all this way to report."
  },
  {
   "id": "talk/19/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "無理はしないでね。\n細心の注意を払って\n冒険するのですよ。",
-  "en": ""
+  "en": "Don't push yourselves. Take the utmost care on your adventure."
  },
  {
   "id": "talk/20/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "無理はしないでね。\n細心の注意を払って\n冒険するのですよ。",
-  "en": ""
+  "en": "Don't push yourselves. Take the utmost care on your adventure."
  },
  {
   "id": "talk/21/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "姫。\nぺろりん無事だよ。",
-  "en": ""
+  "en": "Hey, Princess. Perorin's okay."
  },
  {
   "id": "talk/21/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふーん。\n（仮です）",
-  "en": ""
+  "en": "Oh, really. (placeholder)"
  },
  {
   "id": "talk/22/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "どうかパラディスを\n助けてください。",
-  "en": ""
+  "en": "Please, save Paradys."
  },
  {
   "id": "talk/22/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そして世界を……\n魔物の手から\n救ってください……",
-  "en": ""
+  "en": "And please save the world... from the clutches of the monsters..."
  },
  {
   "id": "talk/22/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はここで\nお２人の無事を\n祈っています。",
-  "en": ""
+  "en": "I will be here, praying that you both return safely."
  },
  {
   "id": "talk/23/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "どうかパラディスを\n助けてください。",
-  "en": ""
+  "en": "Please, save Paradys."
  },
  {
   "id": "talk/23/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そして世界を……\n魔物の手から\n救ってください……",
-  "en": ""
+  "en": "And please save the world... from the clutches of the monsters..."
  },
  {
   "id": "talk/24/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここ、はじめて来たのに\nどこか懐かしいと\n感じてしまうんです。",
-  "en": ""
+  "en": "This is my first time here, and yet it feels somehow familiar."
  },
  {
   "id": "talk/24/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私の先祖は昔\n唯一『イコン』操作ができる\n特別な一族でした。",
-  "en": ""
+  "en": "Long ago, my ancestors were a special clan, the only ones able to control the 'Icon'."
  },
  {
   "id": "talk/24/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私の中に流れる先祖の血が\nそう感じさせて\nいるのでしょうか。",
-  "en": ""
+  "en": "Perhaps it is their blood in my veins that makes me feel this way."
  },
  {
   "id": "talk/25/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "魔法の石、６つ集まりました？",
-  "en": ""
+  "en": "Have you gathered all six magic stones?"
  },
  {
   "id": "talk/25/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": ""
+  "en": "Yes, sir."
  },
  {
   "id": "talk/25/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "御苦労様でした。\nこれでセルペンティナへ\n行く事ができます。",
-  "en": ""
+  "en": "Well done. Now we can go to Serpentina."
  },
  {
   "id": "talk/25/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "それじゃあセルプ廃虚へ\n行きましょう！",
-  "en": ""
+  "en": "Then let us be off to the Serp Mine!"
  },
  {
   "id": "talk/25/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わくわく㈱",
-  "en": ""
+  "en": "This is so exciting!㈱"
  },
  {
   "id": "talk/26/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "魔法の石、６つ集まりました？",
-  "en": ""
+  "en": "Have you gathered all six magic stones?"
  },
  {
   "id": "talk/26/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まだ、たんない。",
-  "en": ""
+  "en": "Not yet. We're short."
  },
  {
   "id": "talk/26/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "石は６つ必要なんです。\n残りを探してきて\nもらえませんか？",
-  "en": ""
+  "en": "We need all six stones. Would you please go and find the rest?"
  },
  {
   "id": "talk/26/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "よろしくお願いします。",
-  "en": ""
+  "en": "I am counting on you."
  },
  {
   "id": "talk/26/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まかしといて！",
-  "en": ""
+  "en": "Leave it to me!"
  },
  {
   "id": "talk/27/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もう、大丈夫？",
-  "en": ""
+  "en": "You okay now?"
  },
  {
   "id": "talk/27/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "姫、事態はわかりますね。",
-  "en": ""
+  "en": "Princess, you understand the situation, don't you?"
  },
  {
   "id": "talk/27/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……はい。",
-  "en": ""
+  "en": "...Yes."
  },
  {
   "id": "talk/27/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "一体、どうしたらいいのか……",
-  "en": ""
+  "en": "What in the world are we to do...?"
  },
  {
   "id": "talk/27/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "彼らはイコンを操るために\nセルペンティナに\n行ったのです。",
-  "en": ""
+  "en": "They have gone to Serpentina to take control of the Icon."
  },
  {
   "id": "talk/27/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "セルペンティナ？\nイコンと言うのは\n一体何なんですか？",
-  "en": ""
+  "en": "Serpentina? And what exactly is this Icon?"
  },
  {
   "id": "talk/27/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "超古代文明によって\n生み出された大いなる力。\nそれが『イコン』です。",
-  "en": ""
+  "en": "A great power created by an ancient supercivilization. That is the 'Icon'."
  },
  {
   "id": "talk/27/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "水を乾したり生物を生み出したり\nまるで神のよな影響を\n及ぼすことができるんです。",
-  "en": ""
+  "en": "It can dry up the waters, create living things... Its influence is like that of a god."
  },
  {
   "id": "talk/27/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "彼らは『イコン』を用いて\n魔物だけの世界を\n作り上げるつもりなのです。",
-  "en": ""
+  "en": "They mean to use the 'Icon' to create a world of nothing but monsters."
  },
  {
   "id": "talk/27/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そしてセルペンティナとは\nイコンにつながる\nただひとつの道なのです。",
-  "en": ""
+  "en": "And Serpentina is the one and only path that leads to the Icon."
  },
  {
   "id": "talk/27/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それじゃあ\nセルペンティナに\nコルベットを止めにいこう。",
-  "en": ""
+  "en": "Then let's go to Serpentina and stop Corvette."
  },
  {
   "id": "talk/27/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "姫……何か方法があるなら\n教えてください。\nできる限りのことをしましょう。",
-  "en": ""
+  "en": "Princess... if there's a way to do it, please tell us. We'll do everything we can."
  },
  {
   "id": "talk/27/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わかりました。",
-  "en": ""
+  "en": "Very well."
  },
  {
   "id": "talk/27/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "余計な説明は省いて\nセルペンティナへの\n行き方を教えましょう。",
-  "en": ""
+  "en": "I will spare you the long explanation and tell you how to reach Serpentina."
  },
  {
   "id": "talk/27/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "セルペンティナは\nこの大陸の上空にあります。",
-  "en": ""
+  "en": "Serpentina lies in the skies above this continent."
  },
  {
   "id": "talk/27/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "６つのオーブがあれば\n道はひらけるはずです。\nセルプ廃㈹から。",
-  "en": ""
+  "en": "With the six orbs, the way should open. From the Serp Mine."
  },
  {
   "id": "talk/27/16",
   "head": "{L03}★ナレーション★\n{L02}",
   "jp": "ここの情報の出し方は仮。\n取り急ぎ情報だけを\n伝えるものになってます。",
-  "en": ""
+  "en": "The way this information is delivered is a placeholder. For now it just gets the facts across."
  },
  {
   "id": "talk/27/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わかりました。",
-  "en": ""
+  "en": "Very well."
  },
  {
   "id": "talk/27/18",
   "head": "{L35}{n29}\n{L33}",
   "jp": "オーブって、遺跡で見つけた\nきれいな石のこと？",
-  "en": ""
+  "en": "By orbs, do you mean those pretty stones we found in the ruins?"
  },
  {
   "id": "talk/27/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "たぶんね。",
-  "en": ""
+  "en": "Probably."
  },
  {
   "id": "talk/27/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "６つあるよ。",
-  "en": ""
+  "en": "We've got six of them."
  },
  {
   "id": "talk/27/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "本当ですか！\nそれじゃあもう\nすぐにでも行けます。",
-  "en": ""
+  "en": "Truly?! Then we can leave this very moment."
  },
  {
   "id": "talk/27/22",
   "head": "{L03}{n21}\n{L02}",
   "jp": "それじゃあセルプ廃㈹へ\n行きましょう！",
-  "en": ""
+  "en": "Then let's be off to the Serp Mine!"
  },
  {
   "id": "talk/27/23",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わくわく㈱",
-  "en": ""
+  "en": "This is so exciting!㈱"
  },
  {
   "id": "talk/28/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もう、大丈夫？",
-  "en": ""
+  "en": "You okay now?"
  },
  {
   "id": "talk/28/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "姫、事態はわかりますね。",
-  "en": ""
+  "en": "Princess, you understand the situation, don't you?"
  },
  {
   "id": "talk/28/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……はい。",
-  "en": ""
+  "en": "...Yes."
  },
  {
   "id": "talk/28/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "一体、どうしたらいいのか……",
-  "en": ""
+  "en": "What in the world are we to do...?"
  },
  {
   "id": "talk/28/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "彼らはイコンを操るために\nセルペンティナに\n行ったのです。",
-  "en": ""
+  "en": "They have gone to Serpentina to take control of the Icon."
  },
  {
   "id": "talk/28/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "セルペンティナ？\nイコンと言うのは\n一体何なんですか？",
-  "en": ""
+  "en": "Serpentina? And what exactly is this Icon?"
  },
  {
   "id": "talk/28/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "超古代文明によって\n生み出された大いなる力。\nそれが『イコン』です。",
-  "en": ""
+  "en": "A great power created by an ancient supercivilization. That is the 'Icon'."
  },
  {
   "id": "talk/28/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "水を乾したり生物を生み出したり\nまるで神のよな影響を\n及ぼすことができるんです。",
-  "en": ""
+  "en": "It can dry up the waters, create living things... Its influence is like that of a god."
  },
  {
   "id": "talk/28/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "彼らは『イコン』を用いて\n魔物だけの世界を\n作り上げるつもりなのです。",
-  "en": ""
+  "en": "They mean to use the 'Icon' to create a world of nothing but monsters."
  },
  {
   "id": "talk/28/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そしてセルペンティナとは\nイコンにつながる\nただひとつの道なのです。",
-  "en": ""
+  "en": "And Serpentina is the one and only path that leads to the Icon."
  },
  {
   "id": "talk/28/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それじゃあ\nセルペンティナに\nコルベットを止めにいこう。",
-  "en": ""
+  "en": "Then let's go to Serpentina and stop Corvette."
  },
  {
   "id": "talk/28/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "姫……何か方法があるなら\n教えてください。\nできる限りのことをしましょう。",
-  "en": ""
+  "en": "Princess... if there's a way to do it, please tell us. We'll do everything we can."
  },
  {
   "id": "talk/28/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わかりました。",
-  "en": ""
+  "en": "Very well."
  },
  {
   "id": "talk/28/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "余計な説明は省いて\nセルペンティナへの\n行き方を教えましょう。",
-  "en": ""
+  "en": "I will spare you the long explanation and tell you how to reach Serpentina."
  },
  {
   "id": "talk/28/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "セルペンティナは\nこの大陸の上空にあります。",
-  "en": ""
+  "en": "Serpentina lies in the skies above this continent."
  },
  {
   "id": "talk/28/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "６つのオーブがあれば\n道はひらけるはずです。\nセルプ廃㈹から。",
-  "en": ""
+  "en": "With the six orbs, the way should open. From the Serp Mine."
  },
  {
   "id": "talk/28/16",
   "head": "{L03}★ナレーション★\n{L02}",
   "jp": "ここの情報の出し方は仮。\n取り急ぎ情報だけを\n伝えるものになってます。",
-  "en": ""
+  "en": "The way this information is delivered is a placeholder. For now it just gets the facts across."
  },
  {
   "id": "talk/28/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わかりました。",
-  "en": ""
+  "en": "Very well."
  },
  {
   "id": "talk/28/18",
   "head": "{L35}{n29}\n{L33}",
   "jp": "オーブって、遺跡で見つけた\nきれいな石のこと？",
-  "en": ""
+  "en": "By orbs, do you mean those pretty stones we found in the ruins?"
  },
  {
   "id": "talk/28/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "たぶんね。",
-  "en": ""
+  "en": "Probably."
  },
  {
   "id": "talk/28/20",
   "head": "{L03}{n20}\n{L02}",
   "jp": "石は６つ必要なんです。\n残りを探してきて\nもらえませんか？",
-  "en": ""
+  "en": "We need all six stones. Would you please go and find the rest?"
  },
  {
   "id": "talk/28/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ダンジョンで見つけたから\n残りもきっと\nダンジョンの中だね。",
-  "en": ""
+  "en": "We found these in dungeons, so the rest must be in dungeons too."
  },
  {
   "id": "talk/28/22",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私もついていきたいけれど……\n足手まといになるのは\n目に見えています。",
-  "en": ""
+  "en": "I wish I could go with you... but it is plain that I would only slow you down."
  },
  {
   "id": "talk/28/23",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おとなしくお２人の帰りを\nここで待っています。",
-  "en": ""
+  "en": "I will stay here quietly and wait for you both to return."
  },
  {
   "id": "talk/28/24",
   "head": "{L03}{n21}\n{L02}",
   "jp": "私も引き続き\n王国との連絡を取るために\n飛行機の完成を目指します。",
-  "en": ""
+  "en": "And I'll keep working to get the plane finished, so we can contact the kingdom."
  },
  {
   "id": "talk/28/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それじゃ行こう！",
-  "en": ""
+  "en": "All right, let's go!"
  },
  {
   "id": "talk/29/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "はじめまして。",
-  "en": ""
+  "en": "Nice to meet you."
  },
  {
   "id": "talk/29/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "シルバです",
-  "en": ""
+  "en": "I'm Silva."
  },
  {
   "id": "talk/30/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あれ、すっげー久しぶり！\nおまえらずっと\n村にいたの？",
-  "en": ""
+  "en": "Whoa, long time no see! Have you guys been in the village this whole time?"
  },
  {
   "id": "talk/30/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "村の外に行ったりしてた。",
-  "en": ""
+  "en": "We've been going outside the village and stuff."
  },
  {
   "id": "talk/30/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だからかぁ……\n最近ぜんぜんあわなかったもんな。",
-  "en": ""
+  "en": "So that's why... I never run into you guys anymore."
  },
  {
   "id": "talk/30/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ジュノー君はあいかわらず\n暇してるの？",
-  "en": ""
+  "en": "And you, Juno? Still got nothing to do?"
  },
  {
   "id": "talk/30/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "暇じゃねーよ。\nニナミナのお守りだぜ。\nったくもー……",
-  "en": ""
+  "en": "I've got plenty to do! I'm stuck babysitting Nina and Mina. Man, what a pain..."
  },
  {
   "id": "talk/30/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それよりさー\nオレも村の外に\n連れてってよ！",
-  "en": ""
+  "en": "Anyway, take me outside the village with you!"
  },
  {
   "id": "talk/30/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ダメダメ。\nお子さまはおことわりよ。",
-  "en": ""
+  "en": "Nope, nope. No little kids allowed."
  },
  {
   "id": "talk/30/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "２歳しか違わないじゃん！\nふーんだ！",
-  "en": ""
+  "en": "You're only two years older than me! Hmph!"
  },
  {
   "id": "talk/31/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{n29}{n30}！\n最近急がしそうにしてたけど\nなにやってんの？",
-  "en": ""
+  "en": "{n29}! {n30}! You guys look busy lately. What're you up to?"
  },
  {
   "id": "talk/31/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "俺もまぜてよ！",
-  "en": ""
+  "en": "Let me in on it!"
  },
  {
   "id": "talk/31/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ダメダメ！\n子供はおことわりよ！",
-  "en": ""
+  "en": "Nope, nope! No kids allowed!"
  },
  {
   "id": "talk/31/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "２歳しか違わないじゃん！",
-  "en": ""
+  "en": "You're only two years older than me!"
  },
  {
   "id": "talk/31/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "人助けしてるんだ。\n魔物と戦ったりするから\nジュノー君はつれてけないよ。",
-  "en": ""
+  "en": "We're out helping people, Juno. We have to fight monsters and things, so we can't take you along."
  },
  {
   "id": "talk/31/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "う、ま、魔物か……\nかあちゃんもシスターも\nこわくないけど……",
-  "en": ""
+  "en": "Urk, m-monsters...? I'm not scared of Mom, and I'm not scared of the Sister..."
  },
  {
   "id": "talk/31/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "オレ、魔物だけは\n苦手なんだよなぁ……",
-  "en": ""
+  "en": "But monsters are the one thing I can't handle..."
  },
  {
   "id": "talk/31/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "またこんどね。",
-  "en": ""
+  "en": "Maybe next time."
  },
  {
   "id": "talk/32/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。\n{n29}と{n30}だ。\nどっかいくの？",
-  "en": ""
+  "en": "Hey, it's {n29} and {n30}. You going somewhere?"
  },
  {
   "id": "talk/32/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お姫さまを助けにいくの！",
-  "en": ""
+  "en": "We're off to rescue a princess!"
  },
  {
   "id": "talk/32/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なんかちょっと\nちがうけど……\nまあ、そんな感じだね。",
-  "en": ""
+  "en": "Um, that's not quite it... but, well, close enough, I think."
  },
  {
   "id": "talk/32/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おおー！\nかっこいい！！",
-  "en": ""
+  "en": "Whoa! That's so cool!!"
  },
  {
   "id": "talk/32/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お姫さまってやっぱ\n{n29}と違って\nおしとやかなのかな。",
-  "en": ""
+  "en": "I bet a princess is all ladylike. You know, not like {n29}."
  },
  {
   "id": "talk/32/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うっさいわね……",
-  "en": ""
+  "en": "Oh, shut up..."
  },
  {
   "id": "talk/32/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まあがんばってよ。",
-  "en": ""
+  "en": "Well, good luck, you guys."
  },
  {
   "id": "talk/32/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ありがとう。",
-  "en": ""
+  "en": "Thank you."
  },
  {
   "id": "talk/34/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どうよ、もうかってる？",
-  "en": ""
+  "en": "So, raking it in?"
  },
  {
   "id": "talk/34/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おう！\n遊びにきたか！\nジュノーなら外だぜ！",
-  "en": ""
+  "en": "Hey there! Come to play? Juno's outside!"
  },
  {
   "id": "talk/34/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ところで……\n今村に外の大陸の人間が\nいるんだって？",
-  "en": ""
+  "en": "By the way... I hear there's somebody from another continent in the village?"
  },
  {
   "id": "talk/34/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "早くキズが治るといいな。",
-  "en": ""
+  "en": "Hope he heals up soon."
  },
  {
   "id": "talk/34/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "情報おそいなー……",
-  "en": ""
+  "en": "That's old news..."
  },
  {
   "id": "talk/34/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここを片時もはなれず\n商売してるんだ。\nしょーがねぇだろ。",
-  "en": ""
+  "en": "I'm minding the store here every minute of the day. What do you expect?"
  },
  {
   "id": "talk/34/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも遅すぎです……",
-  "en": ""
+  "en": "Even so, that's awfully late..."
  },
  {
   "id": "talk/35/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どうよ、もうかってる？",
-  "en": ""
+  "en": "So, raking it in?"
  },
  {
   "id": "talk/35/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おう！\n遊びにきたか！\nジュノーなら外だぜ！",
-  "en": ""
+  "en": "Hey there! Come to play? Juno's outside!"
  },
  {
   "id": "talk/35/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ところで……\n今村に外の大陸の人間が\nいるんだって？",
-  "en": ""
+  "en": "By the way... I hear there's somebody from another continent in the village?"
  },
  {
   "id": "talk/35/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "早くキズが治るといいな。",
-  "en": ""
+  "en": "Hope he heals up soon."
  },
  {
   "id": "talk/35/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "情報おそいなー……",
-  "en": ""
+  "en": "That's old news..."
  },
  {
   "id": "talk/35/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここを片時もはなれず\n商売してるんだ。\nしょーがねぇだろ。",
-  "en": ""
+  "en": "I'm minding the store here every minute of the day. What do you expect?"
  },
  {
   "id": "talk/35/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ご苦労さまです。",
-  "en": ""
+  "en": "Thank you for all your hard work."
  },
  {
   "id": "talk/36/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どうよ、もうかってる？",
-  "en": ""
+  "en": "So, raking it in?"
  },
  {
   "id": "talk/36/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おう！\n遊びにきたか！\nジュノーなら外だぜ！",
-  "en": ""
+  "en": "Hey there! Come to play? Juno's outside!"
  },
  {
   "id": "talk/36/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "さっき森で\nなんかあったみたいだが……\nいったいなんがあったんだ？",
-  "en": ""
+  "en": "Sounds like something went on in the woods just now... What in blazes happened?"
  },
  {
   "id": "talk/36/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "僕たち\n森で遭難者を\n助けてきたんです。",
-  "en": ""
+  "en": "Someone was stranded in the woods, and we rescued him."
  },
  {
   "id": "talk/36/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なに、遭難者？\nそりゃまた\nご苦労だったな。",
-  "en": ""
+  "en": "What, a castaway? Well, that's some fine work you two did."
  },
  {
   "id": "talk/38/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おや、元気かい。\nしばらくあわなかったね。",
-  "en": ""
+  "en": "Well now, how've you been? Haven't seen you in a while."
  },
  {
   "id": "talk/38/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "エーフェさんこんにちは。",
-  "en": ""
+  "en": "Hello, Effe."
  },
  {
   "id": "talk/38/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なんだか最近は\nぶっそうでやだねぇ……",
-  "en": ""
+  "en": "Things have gotten so dangerous lately. I don't like it one bit..."
  },
  {
   "id": "talk/38/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ダンジョンに行ってるそうだけど\n無理はいけないよ。\nみんな心配してるんだからね。",
-  "en": ""
+  "en": "I hear you've been going into dungeons. Don't you overdo it. Everybody's worried about you."
  },
  {
   "id": "talk/38/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "りょーかい。",
-  "en": ""
+  "en": "Gotcha."
  },
  {
   "id": "talk/39/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "おばさんこんちは。",
-  "en": ""
+  "en": "Hello, ma'am."
  },
  {
   "id": "talk/39/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おや、あんたたち\nダンジョンまで\nでかけてるんだって？",
-  "en": ""
+  "en": "Well now, what's this I hear about you two going all the way out to the dungeons?"
  },
  {
   "id": "talk/39/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あぶないねぇ……",
-  "en": ""
+  "en": "That's dangerous, you know..."
  },
  {
   "id": "talk/39/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "大丈夫。\nちょーつよいもん！\nよゆーよ！",
-  "en": ""
+  "en": "It's fine. I'm, like, super strong! Piece of cake!"
  },
  {
   "id": "talk/39/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "過信は事故を招くよ。\nまあ気をつけてね。",
-  "en": ""
+  "en": "Overconfidence is how accidents happen. You just be careful."
  },
  {
   "id": "talk/40/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おばさんこんちは。",
-  "en": ""
+  "en": "Hello, ma'am."
  },
  {
   "id": "talk/40/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おや、ふたりとも\n今日も元気そうだね。",
-  "en": ""
+  "en": "Well now, you both look full of beans today."
  },
  {
   "id": "talk/40/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "僕らはいつでも\n元気ですよ♪",
-  "en": ""
+  "en": "We're always full of beans♪"
  },
  {
   "id": "talk/40/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それはよかった。",
-  "en": ""
+  "en": "Glad to hear it."
  },
  {
   "id": "talk/40/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ところでふたりとも\n村の外へ行くなら\n怪我しないようにね。",
-  "en": ""
+  "en": "By the way, if you two are going outside the village, mind you don't get hurt."
  },
  {
   "id": "talk/40/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほーい！",
-  "en": ""
+  "en": "'Kaaay!"
  },
  {
   "id": "talk/40/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わかりました。",
-  "en": ""
+  "en": "Very well."
  },
  {
   "id": "talk/42/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……あんたら……だれじゃったっけ？",
-  "en": ""
+  "en": "...And who might you two be, again?"
  },
  {
   "id": "talk/42/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ばーさん……もうボケたの。",
-  "en": ""
+  "en": "Granny... you've gone senile already?"
  },
  {
   "id": "talk/42/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ユーディットばあさん\n{n30}と{n29}ですよ。",
-  "en": ""
+  "en": "Judith, it's us, {n30} and {n29}."
  },
  {
   "id": "talk/42/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わかっとるわい！\nいやみを言ったんじゃ！",
-  "en": ""
+  "en": "I know that! It's called sarcasm!"
  },
  {
   "id": "talk/42/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "同じ村にすんどって\nこんなに長い間\n挨拶も無しとはなにごとか！",
-  "en": ""
+  "en": "We live in the same village, and you haven't so much as said hello in ages! The nerve!"
  },
  {
   "id": "talk/42/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "老人は孤独を恐れるもの……\n長い間ほっといて\nわるかったわね。",
-  "en": ""
+  "en": "The elderly do fear loneliness... Sorry we left you alone so long."
  },
  {
   "id": "talk/42/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "老人言うな！\nアタシゃまだ若いわい！！",
-  "en": ""
+  "en": "Who're you calling elderly?! I'm still in my prime!!"
  },
  {
   "id": "talk/43/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おまえら……\nアタシをさけとるのか？",
-  "en": ""
+  "en": "You two... Are you avoiding me?"
  },
  {
   "id": "talk/43/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なにがです？",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "talk/43/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "しばらく顔も見せんで\nなにをやっとるんじゃい！",
-  "en": ""
+  "en": "You haven't shown your faces in ages! What have you been up to?!"
  },
  {
   "id": "talk/43/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さみしがりやねぇ……\nわかったわよ。\nたまに会いに来るから。",
-  "en": ""
+  "en": "Aww, you get lonely, don't you... All right already. I'll come see you once in a while."
  },
  {
   "id": "talk/43/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "アイドルって罪ね……",
-  "en": ""
+  "en": "It's hard being this adored..."
  },
  {
   "id": "talk/43/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "言ってろ。",
-  "en": ""
+  "en": "Dream on."
  },
  {
   "id": "talk/44/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やっほーばーさん！",
-  "en": ""
+  "en": "Yoo-hoo, Granny!"
  },
  {
   "id": "talk/44/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おう、{n29}か。\nあいかわらず\nでかい声じゃのぅ……",
-  "en": ""
+  "en": "Oh, it's {n29}. Loud as ever, I see..."
  },
  {
   "id": "talk/44/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんにちは、おばあさん。\nお元気そうで\n何よりです。",
-  "en": ""
+  "en": "Hello, Judith. I'm so glad to see you're well."
  },
  {
   "id": "talk/44/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "元気に遊ぶのはいいが\n怪我はするなよ。",
-  "en": ""
+  "en": "Run around all you like, but don't go getting hurt."
  },
  {
   "id": "talk/44/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "りょーかい♪",
-  "en": ""
+  "en": "Yes, ma'am♪"
  },
  {
   "id": "talk/46/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かなり久しぶり。\n色男です。",
-  "en": ""
+  "en": "It's been quite a while. I'm the ladies' man."
  },
  {
   "id": "talk/47/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。久しぶり。\n色男です。",
-  "en": ""
+  "en": "Oh. Long time no see. I'm the ladies' man."
  },
  {
   "id": "talk/48/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ならずものの\nエリヤさんだ。",
-  "en": ""
+  "en": "Look, it's Elijah the hoodlum."
  },
  {
   "id": "talk/48/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ちょっとまて。\nなんだその\n『ならずもの』ってのは……",
-  "en": ""
+  "en": "Hold it. What do you mean, 'hoodlum'...?"
  },
  {
   "id": "talk/48/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "女の人ばっかり\n追いかけてるじゃん。",
-  "en": ""
+  "en": "You're always running after some woman or other."
  },
  {
   "id": "talk/48/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}、それって\nプレイボーイって\n言いたいんじゃないの？",
-  "en": ""
+  "en": "{n29}, I think the word you're looking for is \"playboy\"."
  },
  {
   "id": "talk/48/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そう、それ。",
-  "en": ""
+  "en": "Yeah, that."
  },
  {
   "id": "talk/48/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "意味もあってないし\n言葉もぜんぜん\n違うじゃねーか……",
-  "en": ""
+  "en": "They don't mean the same thing, and they don't sound anything alike..."
  },
  {
   "id": "talk/48/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ポリーさんとは\n仲良くやってる？",
-  "en": ""
+  "en": "So are you and Polly getting along?"
  },
  {
   "id": "talk/48/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そっか……\nエリヤさん\n新婚さんだもんね♪",
-  "en": ""
+  "en": "Oh, right... You two are newlyweds, aren't you, Elijah?♪"
  },
  {
   "id": "talk/48/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うるさいな……\nガキの口出すことじゃねぇ。",
-  "en": ""
+  "en": "Butt out... It's none of a kid's business."
  },
  {
   "id": "talk/48/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ブー、なによぉ！",
-  "en": ""
+  "en": "Boo! What's THAT supposed to mean?!"
  },
  {
   "id": "talk/48/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "大人の世界ってのは\nいろいろあるんだよ……",
-  "en": ""
+  "en": "The grown-up world is a complicated place..."
  },
  {
   "id": "talk/50/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かなり久しぶり。\nポリーです。\nダーリンゆるさないっちゃ！",
-  "en": ""
+  "en": "It's been quite a while. I'm Polly. I'll zap you for this, darling!"
  },
  {
   "id": "talk/51/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。久しぶり。\nポリーです。\nダーリンゆるさないっちゃ！",
-  "en": ""
+  "en": "Oh. Long time no see. I'm Polly. I'll zap you for this, darling!"
  },
  {
   "id": "talk/52/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なんかちょーだい！",
-  "en": ""
+  "en": "Gimme something!"
  },
  {
   "id": "talk/52/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたらしいわね……\nそうね、それじゃあ\nはい、たまご。",
-  "en": ""
+  "en": "That's just like you... Let me see. Here, have an egg."
  },
  {
   "id": "talk/52/2",
   "jp": "キャンディーを手に入れた！",
-  "en": ""
+  "en": "Got the Candy!"
  },
  {
   "id": "talk/52/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もっといいもの\nちょうだいよ……",
-  "en": ""
+  "en": "Don't you have anything better...?"
  },
  {
   "id": "talk/52/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "人から物をもらって\n文句いわないの！",
-  "en": ""
+  "en": "Don't complain when somebody gives you something!"
  },
  {
   "id": "talk/52/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ごちそうさまです。",
-  "en": ""
+  "en": "Thank you for the treat."
  },
  {
   "id": "talk/52/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そういえばあんたたち。\nさっき森に\n行ってなかった？",
-  "en": ""
+  "en": "Say, you two. Weren't you in the woods a little while ago?"
  },
  {
   "id": "talk/52/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ぺろりんを\n拾ってきた。",
-  "en": ""
+  "en": "We picked up a Perorin."
  },
  {
   "id": "talk/52/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（ぺろりんって……飴？）\n拾い食いには気をつけてね。\nおなかこわすのもあるからね。",
-  "en": ""
+  "en": "(A Perorin... Is that a lollipop?) Be careful about eating things off the ground. You could get a tummy ache."
  },
  {
   "id": "talk/52/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほーい！",
-  "en": ""
+  "en": "'Kaaay!"
  },
  {
   "id": "talk/54/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かなり久しぶり。\nウェミックです。",
-  "en": ""
+  "en": "It's been quite a while. I'm Wemmick."
  },
  {
   "id": "talk/55/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。久しぶり。\nウェミックです。",
-  "en": ""
+  "en": "Oh. Long time no see. I'm Wemmick."
  },
  {
   "id": "talk/56/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ねえ、きいてよ！\nじんめいきゅうじょ\nしてきたの！！",
-  "en": ""
+  "en": "Hey, guess what! We saved somebody's LIFE!!"
  },
  {
   "id": "talk/56/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "えっ、本当に？\nすごいじゃないか。\nよし、ご褒美をあげよう！",
-  "en": ""
+  "en": "What, really? That's amazing. Right, you've earned a reward!"
  },
  {
   "id": "talk/56/2",
   "jp": "キャンディーを手に入れた！",
-  "en": ""
+  "en": "Got the Candy!"
  },
  {
   "id": "talk/56/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なにこれ、キャンディー？",
-  "en": ""
+  "en": "What's this, candy?"
  },
  {
   "id": "talk/56/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うち、キャンディーが\nありあまってて……\nよかったら食べてよ。",
-  "en": ""
+  "en": "We've got candy coming out of our ears at home... Help us eat it, would you?"
  },
  {
   "id": "talk/56/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もらっとこ。",
-  "en": ""
+  "en": "Don't mind if I do."
  },
  {
   "id": "talk/56/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "で、だれを助けたの？",
-  "en": ""
+  "en": "So who did you save?"
  },
  {
   "id": "talk/56/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "外の大陸から来た\n若い男の人なんですけど……",
-  "en": ""
+  "en": "Um, he's a young man from another continent..."
  },
  {
   "id": "talk/56/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "具合悪いのかい？",
-  "en": ""
+  "en": "Is he in bad shape?"
  },
  {
   "id": "talk/56/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ええ。",
-  "en": ""
+  "en": "Yes, he is."
  },
  {
   "id": "talk/56/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "今ピーチャムさんの\nところにいるよ。",
-  "en": ""
+  "en": "He's over at Peacham's place now."
  },
  {
   "id": "talk/56/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "えっ、そうなの！！\nそれは大変だ！\nどうしよー！？",
-  "en": ""
+  "en": "What, he IS?! This is terrible! What do I do?!"
  },
  {
   "id": "talk/56/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "talk/58/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かなり久しぶり。\nリュシルです。",
-  "en": ""
+  "en": "It's been quite a while. I'm Lucille."
  },
  {
   "id": "talk/59/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。久しぶり。\nリュシルです。",
-  "en": ""
+  "en": "Oh. Long time no see. I'm Lucille."
  },
  {
   "id": "talk/60/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あら、あなたたち！\n具合はもういいの？",
-  "en": ""
+  "en": "Oh, it's you two! Are you feeling better now?"
  },
  {
   "id": "talk/60/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なにが？",
-  "en": ""
+  "en": "What's wrong?"
  },
  {
   "id": "talk/60/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "診療所に行ってたでしょ？",
-  "en": ""
+  "en": "You were at the clinic, weren't you?"
  },
  {
   "id": "talk/60/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ああ……\n具合が悪いのは\n僕たちじゃないんです。",
-  "en": ""
+  "en": "Oh, that... We're not the ones who are unwell."
  },
  {
   "id": "talk/60/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あらそう。\n誰が具合悪いの？\n大丈夫？",
-  "en": ""
+  "en": "I see. Then who is? Will they be all right?"
  },
  {
   "id": "talk/60/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも、ピーチャムちゃんは\n腕がいいから\n安心できるわよね。",
-  "en": ""
+  "en": "Well, Peacham knows what she's doing, so there's no need to worry."
  },
  {
   "id": "talk/60/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（美人だし……㈱）",
-  "en": ""
+  "en": "(And she's so pretty...㈱)"
  },
  {
   "id": "talk/60/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}……\nなに赤くなってんの？",
-  "en": ""
+  "en": "{n30}... Why are you turning red?"
  },
  {
   "id": "talk/61/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "水の庭園って\n行ってきた？",
-  "en": ""
+  "en": "Have you been to the water gardens?"
  },
  {
   "id": "talk/61/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "魔物が１番弱いらしいわよ。",
-  "en": ""
+  "en": "I hear the monsters there are the weakest of all."
  },
  {
   "id": "talk/63/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かなり久しぶり。\nカイトです。",
-  "en": ""
+  "en": "It's been quite a while. I'm Kite."
  },
  {
   "id": "talk/64/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。久しぶり。\nカイトです。",
-  "en": ""
+  "en": "Oh. Long time no see. I'm Kite."
  },
  {
   "id": "talk/65/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やっほー、カイトさん！",
-  "en": ""
+  "en": "Yoo-hoo, Kite!"
  },
  {
   "id": "talk/65/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "君たち、さっき\nカヤパの森へ\n行ってただろう？",
-  "en": ""
+  "en": "You two went into Caiaphas Woods a little while ago, didn't you?"
  },
  {
   "id": "talk/65/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "見てたんですか？",
-  "en": ""
+  "en": "You saw us?"
  },
  {
   "id": "talk/65/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "遺跡なんかに\n何しにいったんだいー？",
-  "en": ""
+  "en": "What were you doing out at some old ruins, hmm?"
  },
  {
   "id": "talk/65/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "飛行機が\n墜落するのを目撃したんで\n見に行ったんです。",
-  "en": ""
+  "en": "We saw a plane crash, so we went to take a look."
  },
  {
   "id": "talk/65/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "けが人がいたけど\nちゃんと助けたよ♪",
-  "en": ""
+  "en": "There was an injured guy, but we rescued him just fine♪"
  },
  {
   "id": "talk/65/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうか……\n無事でよかったねぇ。\n君たちはえらいなぁー。",
-  "en": ""
+  "en": "I see... I'm glad everyone's safe. You two did a fine thing."
  },
  {
   "id": "talk/65/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まかしてよ！",
-  "en": ""
+  "en": "No sweat!"
  },
  {
   "id": "talk/67/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かなり久しぶり。\nニナです。",
-  "en": ""
+  "en": "It's been quite a while. I'm Nina."
  },
  {
   "id": "talk/68/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。久しぶり。\nニナです。",
-  "en": ""
+  "en": "Oh. Long time no see. I'm Nina."
  },
  {
   "id": "talk/69/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やっほー、あそぼー。",
-  "en": ""
+  "en": "Hiya! Let's play!"
  },
  {
   "id": "talk/69/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ダメダメ。\nじゅうようにんむが\nあるんだから！",
-  "en": ""
+  "en": "Nope, nope. We're on an important mission!"
  },
  {
   "id": "talk/69/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "えー、なにそれ！\nつまんないのぉ。",
-  "en": ""
+  "en": "Whaaat? No faaair! You're no fun."
  },
  {
   "id": "talk/69/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "またこんど遊ぼうね。",
-  "en": ""
+  "en": "We'll play with you next time, okay?"
  },
  {
   "id": "talk/69/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ぜったいだよー。",
-  "en": ""
+  "en": "You gotta promise!"
  },
  {
   "id": "talk/71/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かなり久しぶり。\nミナです～。",
-  "en": ""
+  "en": "It's been quite a while. I'm Mina~"
  },
  {
   "id": "talk/72/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。久しぶり。\nミナです～。",
-  "en": ""
+  "en": "Oh. Long time no see. I'm Mina~"
  },
  {
   "id": "talk/73/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あ、{n29}姉と{n30}兄～㈱",
-  "en": ""
+  "en": "Oh, it's big sis {n29} and big bro {n30}~㈱"
  },
  {
   "id": "talk/73/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やあ、ミナちゃん。",
-  "en": ""
+  "en": "Hello there, Mina."
  },
  {
   "id": "talk/73/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}……\nニナミナって双子なのに\nよく見分けつくよね。",
-  "en": ""
+  "en": "{n30}... Nina and Mina are twins. How can you tell which is which?"
  },
  {
   "id": "talk/73/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いまだに\n見分けつかないのは\n{n29}姉ぐらいだよぉ～……",
-  "en": ""
+  "en": "You're the only one who still can't, {n29}..."
  },
  {
   "id": "talk/73/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "口調で見分けると\nいいかもね。\n服の色も違うし。",
-  "en": ""
+  "en": "You could go by the way they talk. Their clothes are different colors, too."
  },
  {
   "id": "talk/73/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "……そうなの？",
-  "en": ""
+  "en": "...They are?"
  },
  {
   "id": "talk/73/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今度ミナをニナちゃんと\n間違えたらばっきんね～。",
-  "en": ""
+  "en": "Next time you mix me up with Nina, you have to pay a fine~"
  },
  {
   "id": "talk/73/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "がーん！！！",
-  "en": ""
+  "en": "Gah!!!"
  },
  {
   "id": "talk/74/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ピーチャムさん。\nぺろりん無事だよ。",
-  "en": ""
+  "en": "Hey, Peacham. Perorin's okay."
  },
  {
   "id": "talk/74/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふーん。\n（仮です）",
-  "en": ""
+  "en": "Oh, really. (placeholder)"
  },
  {
   "id": "talk/75/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "どーんと胸をはって\n行ってらっしゃい。",
-  "en": ""
+  "en": "Hold your heads up high, and off you go."
  },
  {
   "id": "talk/75/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちが帰る\nこの村で\n帰りをまってるわ。",
-  "en": ""
+  "en": "I'll be waiting for you here, in the village you call home."
  },
  {
   "id": "talk/76/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やみボス倒したわ。\nピーチャムよ。",
-  "en": ""
+  "en": "You beat the Dark boss. It's me, Peacham."
  },
  {
   "id": "talk/77/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ぺろりん君の治療薬は\n取ってこれたの？",
-  "en": ""
+  "en": "Were you able to get the medicine for Perorin?"
  },
  {
   "id": "talk/77/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "早く渡してあげたら\nよろこぶわよ。",
-  "en": ""
+  "en": "Hurry and give it to him. He'll be so happy."
  },
  {
   "id": "talk/78/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あら……ぺろりん君\nどこいっちゃったの？",
-  "en": ""
+  "en": "Oh my... Where did Perorin go?"
  },
  {
   "id": "talk/78/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "気がはやって\nさっそく魔王のところへ\n行っちゃったのかしら。",
-  "en": ""
+  "en": "I wonder if he got impatient and ran off to face the Demon Lord."
  },
  {
   "id": "talk/78/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（もしかしてひとりで\n闇の神殿に……？）",
-  "en": ""
+  "en": "(Could he have gone to the Temple of Darkness all by himself...?)"
  },
  {
   "id": "talk/79/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ぺろりん君ってば\n本当に怪我を治す気が\nあるのかしら……",
-  "en": ""
+  "en": "Honestly, that Perorin... Does he even want to get better...?"
  },
  {
   "id": "talk/79/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なんか怒ってんの？",
-  "en": ""
+  "en": "You mad about something?"
  },
  {
   "id": "talk/79/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あたりまえよ！",
-  "en": ""
+  "en": "Of course I am!"
  },
  {
   "id": "talk/79/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ちょっと調子がよくなると\nぺろりん君てばいーっつも\nベッドを抜け出すんだから！",
-  "en": ""
+  "en": "The minute he feels a little better, that Perorin ALWAYS sneaks out of bed!"
  },
  {
   "id": "talk/79/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まあまあ……",
-  "en": ""
+  "en": "Now, now..."
  },
  {
   "id": "talk/79/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "僕たちこれから\nぺろりんのために治療薬を\n取ってきますから。",
-  "en": ""
+  "en": "We're just about to go and get some medicine for Perorin."
  },
  {
   "id": "talk/79/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あらそうなの……\nそれじゃ\nよろしく頼むわ。",
-  "en": ""
+  "en": "Oh, are you...? In that case, I'm counting on you two."
  },
  {
   "id": "talk/79/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ぺろりんくんは任せてね。\nもう絶対に脱走なんか\nさせないんだから。",
-  "en": ""
+  "en": "Leave Perorin to me. He is NOT getting away again."
  },
  {
   "id": "talk/79/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "がんばって。",
-  "en": ""
+  "en": "Good luck with that."
  },
  {
   "id": "talk/79/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（ぺろりん、うらやましい……）",
-  "en": ""
+  "en": "(Perorin's a lucky man...)"
  },
  {
   "id": "talk/80/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まったくもう……\nぺろりん君には\nあきれて物も言えないわ。",
-  "en": ""
+  "en": "Honestly... That Perorin leaves me speechless."
  },
  {
   "id": "talk/80/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "戦うなんて無茶しちゃて……",
-  "en": ""
+  "en": "Going off to fight in his condition..."
  },
  {
   "id": "talk/80/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "で、ぺろりんの様子は？",
-  "en": ""
+  "en": "So, how's Perorin doing?"
  },
  {
   "id": "talk/80/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "元に戻った感じね。",
-  "en": ""
+  "en": "He seems to be back to his old self."
  },
  {
   "id": "talk/80/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ぺろりんって\nけっこうバカだよね。",
-  "en": ""
+  "en": "Perorin's kind of an idiot, huh."
  },
  {
   "id": "talk/80/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それ、多分{n29}に\n最も言われたくない\n言葉だと思うけど……",
-  "en": ""
+  "en": "Um, {n29}, I think you're the last person he'd want to hear that from..."
  },
  {
   "id": "talk/80/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なによー！！",
-  "en": ""
+  "en": "What's that supposed to mean?!"
  },
  {
   "id": "talk/80/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "失礼しちゃう！！",
-  "en": ""
+  "en": "How RUDE!!"
  },
  {
   "id": "talk/80/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ぺろりん君は今\nむこうのベッドに\n横になってるわ。",
-  "en": ""
+  "en": "Perorin is lying down in the bed over there."
  },
  {
   "id": "talk/81/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ぺろりん君は\n奥の部屋にいるわよ。",
-  "en": ""
+  "en": "Perorin is in the back room."
  },
  {
   "id": "talk/81/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "シルバ君は\n森に行って\n飛行機いじってるわ。",
-  "en": ""
+  "en": "Silva is out in the woods, tinkering with the plane."
  },
  {
   "id": "talk/81/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "飛行機、直らない\nみたいだけど……",
-  "en": ""
+  "en": "It doesn't look like it can be fixed, though..."
  },
  {
   "id": "talk/82/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お帰りなさい。\n大変だったでしょう？",
-  "en": ""
+  "en": "Welcome back. Was it hard going?"
  },
  {
   "id": "talk/82/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "大変だった\nふつう\n簡単だった",
-  "en": ""
+  "en": "It was hard\nSo-so\nIt was easy"
  },
  {
   "id": "talk/82/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "無事に帰って来れて\n良かったわね。",
-  "en": ""
+  "en": "I'm so glad you made it home safely."
  },
  {
   "id": "talk/82/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ダンジョンって\n甘く見ちゃ\n危ないって言うものね。",
-  "en": ""
+  "en": "They do say dungeons are dangerous if you take them lightly."
  },
  {
   "id": "talk/82/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あら、余裕あるわね。\nスゴイじゃない。",
-  "en": ""
+  "en": "My, you've got energy to spare. That's amazing."
  },
  {
   "id": "talk/82/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "またまた……\nミエ張ってるんじゃないの？？",
-  "en": ""
+  "en": "Oh, come on... You're just showing off, aren't you??"
  },
  {
   "id": "talk/82/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それにしても\nさすがピーチャムさん。",
-  "en": ""
+  "en": "But I have to say, you're amazing, Peacham."
  },
  {
   "id": "talk/82/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ぺろりんさんの傷\nあっという間に\n良くなりましたね。",
-  "en": ""
+  "en": "Perorin's wounds healed up in no time at all."
  },
  {
   "id": "talk/82/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうね。\n普通に生活する程度には。",
-  "en": ""
+  "en": "That's right. Well enough for everyday life, at least."
  },
  {
   "id": "talk/82/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも普通……\nあんなに早く\n回復するはずないんだけど。",
-  "en": ""
+  "en": "But normally... nobody could recover that quickly."
  },
  {
   "id": "talk/82/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ただものじゃないね\nぺろりんは……",
-  "en": ""
+  "en": "That Perorin's no ordinary guy..."
  },
  {
   "id": "talk/82/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちこそ怪我はないの？",
-  "en": ""
+  "en": "What about you two? No injuries?"
  },
  {
   "id": "talk/82/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "若いからね。\n生命力もずぶといのよ。",
-  "en": ""
+  "en": "We're young. You can't kill us if you try."
  },
  {
   "id": "talk/82/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あら、どういう意味～？\n私だって\nまだまだ若いわよ～。",
-  "en": ""
+  "en": "Oh? And what is THAT supposed to mean~? I'm still plenty young myself~"
  },
  {
   "id": "talk/83/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "カヤパの森には\n薬草があるのよ。",
-  "en": ""
+  "en": "There are medicinal herbs in Caiaphas Woods."
  },
  {
   "id": "talk/83/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも魔物が居るから\nあたしはあんまり\n行ってないわ。",
-  "en": ""
+  "en": "But with the monsters around, I don't go there much."
  },
  {
   "id": "talk/83/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "魔物なんかいなくなれば\nいいのになぁ……",
-  "en": ""
+  "en": "If only the monsters would just go away..."
  },
  {
   "id": "talk/84/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "教会はどこにあるか\n知ってるわよね？",
-  "en": ""
+  "en": "You know where the church is, don't you?"
  },
  {
   "id": "talk/84/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "知らない\n知ってる",
-  "en": ""
+  "en": "No\nYes"
  },
  {
   "id": "talk/84/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここの右隣りの\nよろず屋さんの前を通って\n一番奥にあるのが教会でしょ？",
-  "en": ""
+  "en": "Go right, past the general store next door, and it's all the way at the end. Remember?"
  },
  {
   "id": "talk/84/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "忘れちゃったの？",
-  "en": ""
+  "en": "Did you forget?"
  },
  {
   "id": "talk/84/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうよね。\n冗談よ、聞いてみただけ。",
-  "en": ""
+  "en": "Of course you do. I'm only teasing. Just thought I'd ask."
  },
  {
   "id": "talk/84/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ともかく……\n今回のことをシスターに\n伝えておいてくれる？",
-  "en": ""
+  "en": "Anyway... would you let the Sister know about what happened?"
  },
  {
   "id": "talk/84/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "シスターはあなたたちの\n育ての親なんだから\nこれからのことを報告しなさいね。",
-  "en": ""
+  "en": "The Sister raised you two, so go and tell her what you're planning to do."
  },
  {
   "id": "talk/84/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "りょーかい。",
-  "en": ""
+  "en": "Gotcha."
  },
  {
   "id": "talk/84/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わかりましたー。",
-  "en": ""
+  "en": "We will!"
  },
  {
   "id": "talk/85/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今回のことをシスターに\n伝えておいてくれる？",
-  "en": ""
+  "en": "Would you let the Sister know about what happened?"
  },
  {
   "id": "talk/85/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "シスターはあなたたちの\n育ての親なんだから\nこれからのことを報告しなさいね。",
-  "en": ""
+  "en": "The Sister raised you two, so go and tell her what you're planning to do."
  },
  {
   "id": "talk/87/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "かなり久しぶり。\n若旦那です。\nお嫁さん募集中。",
-  "en": ""
+  "en": "It's been quite a while. I'm the young master. Now accepting applications for a bride."
  },
  {
   "id": "talk/88/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。久しぶり。\n若旦那です。\nお嫁さん募集中。",
-  "en": ""
+  "en": "Oh. Long time no see. I'm the young master. Now accepting applications for a bride."
  },
  {
   "id": "talk/89/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やあいらっしゃい。",
-  "en": ""
+  "en": "Hello there, welcome."
  },
  {
   "id": "talk/89/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もーかってる？",
-  "en": ""
+  "en": "Raking it in?"
  },
  {
   "id": "talk/89/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まあ、ボチボチだね。\n最近は魔物が\n多いからねぇ。",
-  "en": ""
+  "en": "Well, so-so. There are an awful lot of monsters around these days."
  },
  {
   "id": "talk/89/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "一体どうしたんでしょうね？",
-  "en": ""
+  "en": "What do you think is going on?"
  },
  {
   "id": "talk/89/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "急に増えた感じが\nするよね。\n何事もなければいいけど。",
-  "en": ""
+  "en": "It does feel like their numbers shot up all of a sudden. I just hope it's nothing serious."
  },
  {
   "id": "talk/90/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "何か調査の前に\n知りたいことが\nありそうだな……",
-  "en": ""
+  "en": "You look like there is something you want to know before you go investigating..."
  },
  {
   "id": "talk/90/1",
   "head": "{L35}{n00}\n{L33}",
   "jp": "んーと……",
-  "en": ""
+  "en": "Ummm..."
  },
  {
   "id": "talk/90/2",
   "head": "{L34}{n00}\n{L33}",
   "jp": "えーと……",
-  "en": ""
+  "en": "Well, um..."
  },
  {
   "id": "talk/90/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "グランヴァレンって？\nぺろりんは隊長なの？\n何で墜落したの？\n姫はどうしてさらわれたの？\nプロフィール教えて！\nなんでもないよ。",
-  "en": ""
+  "en": "What's Granvallen?\nAre you a captain, Perorin?\nWhy did you crash?\nWhy was the princess kidnapped?\nTell us about yourself!\nNever mind."
  },
  {
   "id": "talk/90/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "この世界にはいくつもの\n浮遊大陸が存在している。",
-  "en": ""
+  "en": "There are many floating continents in this world."
  },
  {
   "id": "talk/90/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いくつもあるその中で\n１番大きな大陸が\nグランヴァレンなんだ。",
-  "en": ""
+  "en": "And the largest of them all is Granvallen."
  },
  {
   "id": "talk/90/6",
   "head": "{L35}{n00}\n{L33}",
   "jp": "アルジェスは何番目くらい？",
-  "en": ""
+  "en": "Where does Arges rank?"
  },
  {
   "id": "talk/90/7",
   "head": "{L34}{n00}\n{L33}",
   "jp": "アルジェスは\nだいたい何番目くらいの\n大きさなんですか？",
-  "en": ""
+  "en": "About where does Arges rank in size?"
  },
  {
   "id": "talk/90/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おそらく『下』から\n２番目から\n３番目くらいか……",
-  "en": ""
+  "en": "Probably second or third... from the BOTTOM..."
  },
  {
   "id": "talk/90/9",
   "head": "{L35}{n00}\n{L33}",
   "jp": "えっ、そんなに小さいの！",
-  "en": ""
+  "en": "What, it's THAT small?!"
  },
  {
   "id": "talk/90/10",
   "head": "{L34}{n00}\n{L33}",
   "jp": "そうなんですか……\nけっこう\n小さいほうなんですね……",
-  "en": ""
+  "en": "I see... So we're actually on the small side..."
  },
  {
   "id": "talk/90/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "グランヴァレンは\nアルジェスのおよそ\n１０倍くらいだな。",
-  "en": ""
+  "en": "Granvallen is about ten times the size of Arges."
  },
  {
   "id": "talk/90/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そこには浮遊大陸郡\n全てを統轄している\n『王国』と言うものがある。",
-  "en": ""
+  "en": "It is home to what we call the 'Kingdom', which governs all of the floating continents."
  },
  {
   "id": "talk/90/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "現在の国王陛下の\n第一皇女。\nそれがさらわれた姫君だ。",
-  "en": ""
+  "en": "The first daughter of the reigning king... That is the princess who was kidnapped."
  },
  {
   "id": "talk/90/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "姫の身辺警護をする\n親衛隊というものがある。",
-  "en": ""
+  "en": "There is a Royal Guard, whose duty is to protect the princess."
  },
  {
   "id": "talk/90/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "俺はその親衛隊の\n隊長を勤めているんだ。",
-  "en": ""
+  "en": "I serve as captain of that guard."
  },
  {
   "id": "talk/90/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なのに姫を\n守れなかったとは……\nくそっ……！",
-  "en": ""
+  "en": "And yet I failed to protect her... Damn it...!"
  },
  {
   "id": "talk/90/17",
   "head": "{L35}{n00}\n{L33}",
   "jp": "そんじゃあ……\nシルバさんも\nしんえたいなの？",
-  "en": ""
+  "en": "So... is Silva in the Royal Guard too?"
  },
  {
   "id": "talk/90/18",
   "head": "{L34}{n00}\n{L33}",
   "jp": "シルバさんも\nあなたと同じ\n親衛隊員なんですか？",
-  "en": ""
+  "en": "Is Silva a member of the Royal Guard, like you?"
  },
  {
   "id": "talk/90/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いや。\nシルバは王国空軍の\nパイロットなんだ。",
-  "en": ""
+  "en": "No. Silva is a pilot in the Royal Air Force."
  },
  {
   "id": "talk/90/20",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だから実のところ\n俺とシルバの\n仕事的な接点はあまりない。",
-  "en": ""
+  "en": "So to be honest, Silva and I don't have much to do with each other on the job."
  },
  {
   "id": "talk/90/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ただ……俺とシルバは\n王宮に仕え始めた時期が\nほとんど一緒なんだ。",
-  "en": ""
+  "en": "It's just that... we entered service at the palace at almost the same time."
  },
  {
   "id": "talk/90/22",
   "head": "{L03}{n20}\n{L02}",
   "jp": "同期ってやつだな。",
-  "en": ""
+  "en": "We started out together, you could say."
  },
  {
   "id": "talk/90/23",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だから個人的に\n知った仲ではある。",
-  "en": ""
+  "en": "So we do know each other personally."
  },
  {
   "id": "talk/90/24",
   "head": "{L03}{n20}\n{L02}",
   "jp": "姫がさらわれた夜は\nものすごい嵐だったんだ。",
-  "en": ""
+  "en": "The night the princess was kidnapped, there was a terrible storm."
  },
  {
   "id": "talk/90/25",
   "head": "{L03}{n20}\n{L02}",
   "jp": "安定した操縦は困難だった。",
-  "en": ""
+  "en": "It was hard just to keep the plane steady."
  },
  {
   "id": "talk/90/26",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そこへ魔物が\n容赦なく攻撃してきて\nドカン……てとこさ。",
-  "en": ""
+  "en": "Then the monsters attacked without mercy, and... boom. That was that."
  },
  {
   "id": "talk/90/27",
   "head": "{L35}{n00}\n{L33}",
   "jp": "でもまあ……\n生きててよかったよね。",
-  "en": ""
+  "en": "Well, hey... at least you're alive."
  },
  {
   "id": "talk/90/28",
   "head": "{L34}{n00}\n{L33}",
   "jp": "でも、命があって\n何よりですよ。",
-  "en": ""
+  "en": "But the main thing is that you survived."
  },
  {
   "id": "talk/90/29",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ……\n助けてもらったことには\n本当に感謝している。",
-  "en": ""
+  "en": "Yes... I'm truly grateful to you for saving us."
  },
  {
   "id": "talk/90/30",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ありがとう……",
-  "en": ""
+  "en": "Thank you..."
  },
  {
   "id": "talk/90/31",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それが……わからないんだ。",
-  "en": ""
+  "en": "That's just it... I don't know."
  },
  {
   "id": "talk/90/32",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そもそも王族は\n不思議な力をもつと\n聞き及んでいる。",
-  "en": ""
+  "en": "I have heard that the royal family possesses some kind of mysterious power."
  },
  {
   "id": "talk/90/33",
   "head": "{L03}{n20}\n{L02}",
   "jp": "我々のような兵士は\nそれ以上の詳しいことは\nよく知らないんだ。",
-  "en": ""
+  "en": "But soldiers like us aren't told anything more than that."
  },
  {
   "id": "talk/90/34",
   "head": "{L35}{n00}\n{L33}",
   "jp": "でも、さらったってことは\nなんかのために\n必要だったってことよね。",
-  "en": ""
+  "en": "But if they took her, they must've needed her for something."
  },
  {
   "id": "talk/90/35",
   "head": "{L34}{n00}\n{L33}",
   "jp": "わざわざさらったなら\n姫自体に用があるってこと\nなんですよね……",
-  "en": ""
+  "en": "If they went to the trouble of kidnapping her, they must want the princess herself..."
  },
  {
   "id": "talk/90/36",
   "head": "{L03}{n20}\n{L02}",
   "jp": "国王陛下なら何か\nわかったかもしれないが……",
-  "en": ""
+  "en": "His Majesty the King might have known something..."
  },
  {
   "id": "talk/90/37",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ、今ごろは\n恐ろしい思いを\nしておられるだろう。",
-  "en": ""
+  "en": "Ahh, she must be so frightened right now."
  },
  {
   "id": "talk/90/38",
   "head": "{L03}{n20}\n{L02}",
   "jp": "俺が至らぬばかりに……\n姫……！\nどうかご無事で……",
-  "en": ""
+  "en": "If only I had been stronger... Princess...! Please be safe..."
  },
  {
   "id": "talk/90/39",
   "head": "{L03}{n20}\n{L02}",
   "jp": "１１月２７日生まれ。\nいて座のＢ型。\n年齢は１９才。",
-  "en": ""
+  "en": "Born November 27. Sagittarius, blood type B. Age 19."
  },
  {
   "id": "talk/90/40",
   "head": "{L03}{n20}\n{L02}",
   "jp": "足のサイズは\n２８ｃｍ。\nとりあえず全部仮だが。",
-  "en": ""
+  "en": "Foot size, 28 cm. All of this is placeholder for now, though."
  },
  {
   "id": "talk/90/41",
   "head": "{L35}{n00}\n{L33}",
   "jp": "好きな子のタイプは？",
-  "en": ""
+  "en": "What kind of girls do you like?"
  },
  {
   "id": "talk/90/42",
   "head": "{L34}{n00}\n{L33}",
   "jp": "好きな子のタイプは？",
-  "en": ""
+  "en": "What kind of girls do you like?"
  },
  {
   "id": "talk/90/43",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……そ、そんなことは\n何の関係もないだろう！",
-  "en": ""
+  "en": "...Th-that has nothing to do with anything!"
  },
  {
   "id": "talk/90/44",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まだ何かあるか？",
-  "en": ""
+  "en": "Is there anything else?"
  },
  {
   "id": "talk/90/45",
   "head": "{L35}{n29}\n{L33}",
   "jp": "グランヴァレンって？\nぺろりんは隊長なの？\n何で墜落したの？\n姫ってなんでさらわれたの？\nプロフィール教えて！\nもういいや。",
-  "en": ""
+  "en": "What's Granvallen?\nAre you a captain, Perorin?\nWhy did you crash?\nWhy'd they kidnap the princess?\nTell us about yourself!\nThat's enough."
  },
  {
   "id": "talk/90/46",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうか……",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "talk/90/47",
   "head": "{L03}{n20}\n{L02}",
   "jp": "すまないが姫のことは\nよろしく頼む……",
-  "en": ""
+  "en": "I'm sorry to ask this of you, but please look after the princess for me..."
  },
  {
   "id": "talk/91/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やほー、おじさん！",
-  "en": ""
+  "en": "Yoo-hoo, mister!"
  },
  {
   "id": "talk/91/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おお、こんにちは。",
-  "en": ""
+  "en": "Oh, hello there."
  },
  {
   "id": "talk/91/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "おじさんは遺跡に行って\nいろんな品物を\n仕入れてるんですよね。",
-  "en": ""
+  "en": "You go out to the ruins and bring back all sorts of goods, don't you, sir?"
  },
  {
   "id": "talk/91/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "僕は遺跡だけじゃなくて\n色んなところへ行って\n何でも拾ってきちゃうんだ。",
-  "en": ""
+  "en": "Not just the ruins. I go all over the place, and I pick up everything I find."
  },
  {
   "id": "talk/91/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "だから、何か落としたら\n僕のところへおいで。",
-  "en": ""
+  "en": "So if you ever lose something, come and see me."
  },
  {
   "id": "talk/91/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "君たちの大事な落とし物を\n僕が拾ってるかも\nしれないよ。",
-  "en": ""
+  "en": "I just might have picked up that precious something you dropped."
  },
  {
   "id": "talk/92/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちす。",
-  "en": ""
+  "en": "Yo."
  },
  {
   "id": "talk/92/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんにちは。",
-  "en": ""
+  "en": "Hello there,"
  },
  {
   "id": "talk/92/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こんにちは……",
-  "en": ""
+  "en": "Hello..."
  },
  {
   "id": "talk/92/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "入っていい？",
-  "en": ""
+  "en": "Can we come in?"
  },
  {
   "id": "talk/92/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……だれも通すなって\n言われてるの。\nだからダメだわ……",
-  "en": ""
+  "en": "...I've been told to let no one through. So no..."
  },
  {
   "id": "talk/92/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうですか……\nそれじゃあ\nしょうがないですね。",
-  "en": ""
+  "en": "I see... Then I guess it can't be helped."
  },
  {
   "id": "talk/92/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "失礼します。",
-  "en": ""
+  "en": "Please excuse us."
  },
  {
   "id": "talk/92/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "……ちぇ。",
-  "en": ""
+  "en": "...Tch."
  },
  {
   "id": "talk/93/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "はじめまして。",
-  "en": ""
+  "en": "Nice to meet you."
  },
  {
   "id": "talk/93/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "プシュケです",
-  "en": ""
+  "en": "I'm Psyche."
  },
  {
   "id": "talk/95/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ごぶさただったわね！\n同じ村にいるのに\nぜんぜん会わないんだもん。",
-  "en": ""
+  "en": "It's been ages! We live in the same village, and I never see you two!"
  },
  {
   "id": "talk/95/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ご、ごめんなさい\nクライティさん。",
-  "en": ""
+  "en": "I-I'm sorry, Clytie."
  },
  {
   "id": "talk/95/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まあ、いいけど。\nチラッと聞いたけど\nなんか大変なんだって？",
-  "en": ""
+  "en": "Oh, it's all right. I caught wind of it, though. You've got your hands full, haven't you?"
  },
  {
   "id": "talk/95/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "金儲けのためなら\nがんばっちゃうもん！",
-  "en": ""
+  "en": "I'll work my butt off if there's money in it!"
  },
  {
   "id": "talk/95/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "金儲け……\nあたしもまぜて♪",
-  "en": ""
+  "en": "Money, you say... Count me in♪"
  },
  {
   "id": "talk/95/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やなこった。",
-  "en": ""
+  "en": "Not a chance."
  },
  {
   "id": "talk/96/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あらなによ、久しぶり。\n最近忙しそうね。",
-  "en": ""
+  "en": "Well, look who it is. Long time no see. You seem busy these days."
  },
  {
   "id": "talk/96/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まーね。",
-  "en": ""
+  "en": "You could say that."
  },
  {
   "id": "talk/96/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "お店も繁盛してますか？",
-  "en": ""
+  "en": "Is business good here, too?"
  },
  {
   "id": "talk/96/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まあそこそこ。\nあんたたちが利用してくれたら\nもっともうかるわよ。",
-  "en": ""
+  "en": "Oh, fair to middling. It'd be even better if you two spent some money here."
  },
  {
   "id": "talk/96/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "じゃあ、お酒を一杯。",
-  "en": ""
+  "en": "Then I'll have a drink, please."
  },
  {
   "id": "talk/96/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "未成年には売りません。\n食事と宿泊で\n利用してね。",
-  "en": ""
+  "en": "I don't sell to minors. Stick to our meals and rooms."
  },
  {
   "id": "talk/96/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "残念……",
-  "en": ""
+  "en": "Too bad..."
  },
  {
   "id": "talk/97/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "クライティさん\nこんにちは。",
-  "en": ""
+  "en": "Hello, Clytie."
  },
  {
   "id": "talk/97/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あら……いらっしゃい。\nこんなとこくるなんて\nめずらしいじゃない。",
-  "en": ""
+  "en": "Oh my... Welcome. It's not often I see you two in a place like this."
  },
  {
   "id": "talk/97/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お酒の匂いきらい……",
-  "en": ""
+  "en": "I hate the smell of booze..."
  },
  {
   "id": "talk/97/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まだまだ子供ね……",
-  "en": ""
+  "en": "Still a child, I see..."
  },
  {
   "id": "talk/97/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "僕は好きですが。",
-  "en": ""
+  "en": "I rather like it, myself."
  },
  {
   "id": "talk/97/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "未成年でしょ。\nお酒は売らないわよ。",
-  "en": ""
+  "en": "You're a minor. No drinks for you."
  },
  {
   "id": "talk/97/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "残念……",
-  "en": ""
+  "en": "Too bad..."
  },
  {
   "id": "talk/98/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自分の家があるのに\n何で泊まるの？",
-  "en": ""
+  "en": "You have a house of your own. Why stay here?"
  },
  {
   "id": "talk/98/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まぁ、情報なら教えてあげるわよ。",
-  "en": ""
+  "en": "Well, if it's information you want, I'll help you out."
  },
  {
   "id": "talk/99/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "このまえ\n泊まらなかったでしょ。",
-  "en": ""
+  "en": "You didn't stay the night last time, did you?"
  },
  {
   "id": "talk/99/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "宿泊料は一応\n返しておくわね。",
-  "en": ""
+  "en": "I'll give you your room money back, just to be fair."
  },
  {
   "id": "talk/99/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今度はちゃんと泊まってね。",
-  "en": ""
+  "en": "Next time, make sure you actually stay."
  },
  {
   "id": "talk/101/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここで初会話は\nありえないと思うの！！\n普通にすすめてきた？",
-  "en": ""
+  "en": "You can't possibly be meeting me for the first time here!! Have you been playing normally?"
  },
  {
   "id": "talk/101/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もしそうならバグなので\n報告してね㈱",
-  "en": ""
+  "en": "If you have, it's a bug, so please report it.㈱"
  },
  {
   "id": "talk/102/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やっほー元気！！\nアタシは元気だよ！！",
-  "en": ""
+  "en": "Hiya! How are you?! I'm just great!!"
  },
  {
   "id": "talk/102/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あいかわらずね\nチェリパさん。",
-  "en": ""
+  "en": "You never change, Cheripa."
  },
  {
   "id": "talk/102/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "元気がとりえだからね！！\n最近忙しそうね！\n体こわさないでね！",
-  "en": ""
+  "en": "Pep is my best feature, you know!! You look so busy lately! Don't wear yourselves out!"
  },
  {
   "id": "talk/102/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ありがとうございます。",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "talk/102/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いいものあげる。\nなんかの足しにしてよ。",
-  "en": ""
+  "en": "Here, I've got something good for you. I'm sure you can use it for something."
  },
  {
   "id": "talk/102/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "アリガト！",
-  "en": ""
+  "en": "Thank you!"
  },
  {
   "id": "talk/102/6",
   "head": "{L03}仮\n{L02}",
   "jp": "アイテムげっつー。",
-  "en": ""
+  "en": "Item get!"
  },
  {
   "id": "talk/103/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いらっしゃい！\nなんにしますか！",
-  "en": ""
+  "en": "Welcome! What'll it be?!"
  },
  {
   "id": "talk/103/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "こんにちは、チェリパさん。",
-  "en": ""
+  "en": "Hi, Cheripa."
  },
  {
   "id": "talk/103/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こんにちは！\n今日も元気に\n仕事がんばるわよ！！",
-  "en": ""
+  "en": "Hello! I'm going to work hard and stay cheerful today too!!"
  },
  {
   "id": "talk/103/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ところでさー\n今、診療所に\n誰かいるでしょ！",
-  "en": ""
+  "en": "Oh, guess what! There's somebody at the clinic right now, isn't there?!"
  },
  {
   "id": "talk/103/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ああ……",
-  "en": ""
+  "en": "Oh, him..."
  },
  {
   "id": "talk/103/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "さっきのぞきに\n行ったんだけど\nけっこういい男ね！",
-  "en": ""
+  "en": "I went to sneak a peek just now, and he's pretty cute, you know!"
  },
  {
   "id": "talk/103/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "アタックしちゃおうかな……",
-  "en": ""
+  "en": "Maybe I'll make a move on him..."
  },
  {
   "id": "talk/103/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "でも、名前へんだよ。\nぺろりんだよ。",
-  "en": ""
+  "en": "He's got a weird name, though. It's Perorin."
  },
  {
   "id": "talk/103/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あらそうなの。\nじゃあやめた。",
-  "en": ""
+  "en": "Oh, is it? Never mind, then."
  },
  {
   "id": "talk/103/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（なんだかな……）",
-  "en": ""
+  "en": "(I don't know what to say to that...)"
  },
  {
   "id": "talk/105/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "火山には行かれました？\nわたし、火山に行きたいです。",
-  "en": ""
+  "en": "Have you been to the volcano? I want to go to the volcano."
  },
  {
   "id": "talk/105/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なんでって？",
-  "en": ""
+  "en": "Why, you ask?"
  },
  {
   "id": "talk/105/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "えへへっ……\nまあ、いろいろあるです……",
-  "en": ""
+  "en": "Ehehe... Oh, I have my reasons..."
  },
  {
   "id": "talk/105/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（火山をサウナ代わりに\nダイエット……\nなんて言えないです……）",
-  "en": ""
+  "en": "(I can't tell them I want to use it as a sauna to lose weight...)"
  },
  {
   "id": "talk/106/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あれぇ、こんにちは。\nずいぶん久しぶりですぅ！",
-  "en": ""
+  "en": "Oh, hello! It's been such a long, long time!"
  },
  {
   "id": "talk/106/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんにちは。",
-  "en": ""
+  "en": "Hello there,"
  },
  {
   "id": "talk/106/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちょっと忙しかったの。",
-  "en": ""
+  "en": "We've been kinda busy."
  },
  {
   "id": "talk/106/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "忙しいのはいいことです。\nはたらくってたのしいです！",
-  "en": ""
+  "en": "Being busy is a good thing. Working is so much fun!"
  },
  {
   "id": "talk/107/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ。お久しぶりです！",
-  "en": ""
+  "en": "Oh! It's been ages!"
  },
  {
   "id": "talk/107/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "アプパさんだ。\nやっほー。",
-  "en": ""
+  "en": "It's Appa. Yoo-hoo!"
  },
  {
   "id": "talk/107/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんにちは。",
-  "en": ""
+  "en": "Hello there,"
  },
  {
   "id": "talk/107/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "最近はなんだか\n忙しそうに\nしてたみたいですけど……",
-  "en": ""
+  "en": "It seems like you've been awfully busy lately..."
  },
  {
   "id": "talk/107/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私のこと忘れないで\nくださいね。\nあえないと寂しいですぅ。",
-  "en": ""
+  "en": "Please don't forget about me. I get lonely when I can't see you..."
  },
  {
   "id": "talk/108/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あっ、２人とも\nこんにちはです！",
-  "en": ""
+  "en": "Oh, hello, you two!"
  },
  {
   "id": "talk/108/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "アプパさん、こんにちは。",
-  "en": ""
+  "en": "Hello, Appa."
  },
  {
   "id": "talk/108/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今日も天気が良くて\n困っちゃうです。\n居眠りしないようにしなきゃ！",
-  "en": ""
+  "en": "It's lovely out again today. Oh, what will I do? I mustn't doze off!"
  },
  {
   "id": "talk/108/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ガマンしなくていいよ。\n昼寝は何をさしおいても\n一番大事なんだから！",
-  "en": ""
+  "en": "Don't fight it. Nothing in the world matters more than a good nap!"
  },
  {
   "id": "talk/108/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そ、そうですか？？",
-  "en": ""
+  "en": "O-oh, is that so??"
  },
  {
   "id": "talk/108/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それは{n29}だけ！",
-  "en": ""
+  "en": "That only goes for {n29}!"
  },
  {
   "id": "talk/109/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "キノコを買うか？",
-  "en": ""
+  "en": "You buying mushrooms?"
  },
  {
   "id": "talk/109/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "プック茸（￥３５００）\n松茸（￥８０００）\n要らない",
-  "en": ""
+  "en": "Puck Mushroom (3,500 penne)\nMatsutake (8,000 penne)\nNo thanks"
  },
  {
   "id": "talk/109/2",
   "jp": "プック茸を手に入れた！",
-  "en": ""
+  "en": "Got the Puck Mushroom!"
  },
  {
   "id": "talk/109/3",
   "jp": "松茸を手に入れた！",
-  "en": ""
+  "en": "Got the Matsutake!"
  },
  {
   "id": "talk/109/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "金が足りん。\n出直してこい。",
-  "en": ""
+  "en": "You don't have enough. Come back when you do."
  },
  {
   "id": "talk/109/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "じゃあな。",
-  "en": ""
+  "en": "See you."
  },
  {
   "id": "talk/110/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "よう、あんた\nこの大陸の住人か？",
-  "en": ""
+  "en": "Hey, you. You live on this continent?"
  },
  {
   "id": "talk/110/1",
   "head": "{L35}{n00}\n{L33}",
   "jp": "あんただれよ。",
-  "en": ""
+  "en": "Who're you?"
  },
  {
   "id": "talk/110/2",
   "head": "{L34}{n00}\n{L33}",
   "jp": "そうですけど\nあなたは一体……？",
-  "en": ""
+  "en": "Yes, we do, but... who are you?"
  },
  {
   "id": "talk/110/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "オイラはトム。\n流れ者の冒険家さ。\n外の大陸から来たんだ。",
-  "en": ""
+  "en": "Name's Tom. I'm a wanderin' adventurer. Came here from another continent."
  },
  {
   "id": "talk/110/4",
   "head": "{L35}{n00}\n{L33}",
   "jp": "へー！\n外から来たんだ！",
-  "en": ""
+  "en": "Whoa! You're from outside!"
  },
  {
   "id": "talk/110/5",
   "head": "{L34}{n00}\n{L33}",
   "jp": "外から……というと\nどうやって来たんですか？",
-  "en": ""
+  "en": "From outside...? But how did you get here?"
  },
  {
   "id": "talk/110/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "オイラは\n人の飛行機に乗せてもらって\nやってきたんだ。",
-  "en": ""
+  "en": "I hitched a ride on somebody's plane."
  },
  {
   "id": "talk/110/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "でもシスターは\n他の大陸から来るのって\nすごく難しいって言ってたよ。",
-  "en": ""
+  "en": "But the Sister says it's super hard to get here from the other continents."
  },
  {
   "id": "talk/110/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "でもよく無事に\nたどり着けましたね。",
-  "en": ""
+  "en": "I'm amazed you made it here in one piece."
  },
  {
   "id": "talk/110/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "アルジェスのまわりは\n乱気流があって\n飛行機は飛ばしづらいからな。",
-  "en": ""
+  "en": "The air's real rough around Arges, so it's a tough place to fly a plane."
  },
  {
   "id": "talk/110/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "オイラはどうしても\nここに来たかったから\n高い金を払ってな。",
-  "en": ""
+  "en": "But I had to get here no matter what, so I shelled out a pile of money."
  },
  {
   "id": "talk/110/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "一流のパイロットに頼んで\n無理に連れてきて\nもらったってわけさ。",
-  "en": ""
+  "en": "Hired me a first-rate pilot and made him haul me out here."
  },
  {
   "id": "talk/110/12",
   "head": "{L35}{n00}\n{L33}",
   "jp": "そうなんだ……",
-  "en": ""
+  "en": "Huh..."
  },
  {
   "id": "talk/110/13",
   "head": "{L34}{n00}\n{L33}",
   "jp": "そうなんですか……",
-  "en": ""
+  "en": "Is that so..."
  },
  {
   "id": "talk/111/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こんにちは。\n外来人の\nナターリャだ。",
-  "en": ""
+  "en": "Hello. I'm Natalya. I'm an outlander."
  },
  {
   "id": "talk/111/1",
   "head": "{L35}{n00}\n{L33}",
   "jp": "がいらいじん？",
-  "en": ""
+  "en": "Out-lander?"
  },
  {
   "id": "talk/111/2",
   "head": "{L34}{n00}\n{L33}",
   "jp": "外来人？",
-  "en": ""
+  "en": "An outlander?"
  },
  {
   "id": "talk/111/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "他の大陸から来た者を\nそのように呼ぶんだ。",
-  "en": ""
+  "en": "That's what they call folks who come from other continents."
  },
  {
   "id": "talk/111/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "アルジェスは\n豊かな自然があって\n本当にすばらしい！",
-  "en": ""
+  "en": "All this nature on Arges... It's just marvelous!"
  },
  {
   "id": "talk/111/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "来てよかった……",
-  "en": ""
+  "en": "I'm glad I came..."
  },
  {
   "id": "talk/112/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "売ってあげようか？",
-  "en": ""
+  "en": "Want me to sell you some?"
  },
  {
   "id": "talk/113/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "どうしたの？",
-  "en": ""
+  "en": "What's up?"
  },
  {
   "id": "talk/113/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "よその大陸から来たんだよね。",
-  "en": ""
+  "en": "You're from another continent, right?"
  },
  {
   "id": "talk/113/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "強力な爆弾って知りませんか？",
-  "en": ""
+  "en": "Do you know where we could find a powerful bomb?"
  },
  {
   "id": "talk/113/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "護身用にもってるよ……\n売ってあげようか？",
-  "en": ""
+  "en": "I carry some for self-defense... Want me to sell you one?"
  },
  {
   "id": "talk/114/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "こんな砂漠で\nなにやってるの？\n石油探し？",
-  "en": ""
+  "en": "What are you doing way out in the desert? Drilling for oil?"
  },
  {
   "id": "talk/114/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "おじさん\nこんな砂漠で\nどうしたんですか？",
-  "en": ""
+  "en": "Excuse me, sir, what are you doing out in the desert?"
  },
  {
   "id": "talk/114/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おっ、なんだい君は？",
-  "en": ""
+  "en": "Oh? And who might you be?"
  },
  {
   "id": "talk/114/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自己紹介させてもらうよ。\n私の名はレジネフ。",
-  "en": ""
+  "en": "Allow me to introduce myself. The name is Rezhnev."
  },
  {
   "id": "talk/114/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "優秀な冒険者に\nご褒美をあげるのが趣味なんだよ。",
-  "en": ""
+  "en": "It's a hobby of mine to reward outstanding adventurers."
  },
  {
   "id": "talk/114/5",
   "head": "{L35}{n00}\n{L33}",
   "jp": "へぇ～。そうなんだ。",
-  "en": ""
+  "en": "Huuuh. You don't say."
  },
  {
   "id": "talk/114/6",
   "head": "{L34}{n00}\n{L33}",
   "jp": "へぇ～。",
-  "en": ""
+  "en": "Oh, really?"
  },
  {
   "id": "talk/115/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やあ、こんにちは。",
-  "en": ""
+  "en": "Hey there."
  },
  {
   "id": "talk/115/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "これから遺跡へいくのかい？\nちゃんと準備をしてないと\n無事に戻れないぞ。",
-  "en": ""
+  "en": "Headed for the ruins? If you don't prepare properly, you won't make it back in one piece."
  },
  {
   "id": "talk/115/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "あんただれ。",
-  "en": ""
+  "en": "Who're you?"
  },
  {
   "id": "talk/115/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "あなたは……？",
-  "en": ""
+  "en": "And you are...?"
  },
  {
   "id": "talk/115/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "僕はサイラス。\nヒポリタの丘で\nテント暮らしをしてる。",
-  "en": ""
+  "en": "I'm Cyrus. I live in a tent up on Hippolyta Hill."
  },
  {
   "id": "talk/115/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "また会えたら声かけてよ。\nそれじゃ……\n冒険に行くなら気をつけて。",
-  "en": ""
+  "en": "Say hello if we meet again. So long... And if you're off adventuring, be careful."
  },
  {
   "id": "talk/115/6",
   "jp": "{n00}\n{L33}ヒポリタの丘か……",
-  "en": ""
+  "en": "{n00}\n{L33}Hippolyta Hill, huh..."
  },
  {
   "id": "talk/116/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あれ、こんなとこに\nなにしにきたの？",
-  "en": ""
+  "en": "Huh? What are you doing in a place like this?"
  },
  {
   "id": "talk/116/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここに人がくるなんて\nめちゃくちゃ\nひさしぶりってかんじー！",
-  "en": ""
+  "en": "Wow, it's been, like, FOREVER since anybody came out here!"
  },
  {
   "id": "talk/116/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんただれ。",
-  "en": ""
+  "en": "Who're you?"
  },
  {
   "id": "talk/116/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はレーニ。\n湖の女神よ。",
-  "en": ""
+  "en": "I am Reni, goddess of the lake."
  },
  {
   "id": "talk/116/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "女神にしてはずいぶんと\n所帯じみたかっこうね。",
-  "en": ""
+  "en": "For a goddess, you're dressed an awful lot like a housewife."
  },
  {
   "id": "talk/116/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "さすがにエプロン姿で\n女神と言うのは\nつらいものがあるかしら？",
-  "en": ""
+  "en": "I suppose it's hard to pass for a goddess in an apron?"
  },
  {
   "id": "talk/116/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はレーニ。\nいつもここで\n湖を見つめているの。",
-  "en": ""
+  "en": "I am Reni. I am always here, gazing out over the lake."
  },
  {
   "id": "talk/116/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "いつもこんなとこにいて\nなにが楽しいの……",
-  "en": ""
+  "en": "What's so fun about hanging around here all the time...?"
  },
  {
   "id": "talk/116/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "美しい水をみていると\n身も心も洗われるようで\n気持ちがいいものなのよ。",
-  "en": ""
+  "en": "Gazing at beautiful water cleanses you, body and soul. It feels wonderful."
  },
  {
   "id": "talk/116/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "特にわたしみたいな\n美しい人が見ていると\n特に絵になるじゃない？",
-  "en": ""
+  "en": "And when the one gazing is as beautiful as me, it makes quite the picture, don't you think?"
  },
  {
   "id": "talk/116/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（に、苦手なタイプ……）",
-  "en": ""
+  "en": "(Sh-she's not my type at all...)"
  },
  {
   "id": "talk/117/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "なにやってんの。",
-  "en": ""
+  "en": "What're you doing?"
  },
  {
   "id": "talk/117/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "ここであなたは\n何をしてるんですか？",
-  "en": ""
+  "en": "What are you doing here, sir?"
  },
  {
   "id": "talk/117/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "俺はこの迷宮の\n管理人、フィリップだ。",
-  "en": ""
+  "en": "I'm Philip, the keeper of this labyrinth."
  },
  {
   "id": "talk/117/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここで、迷宮に挑む\n冒険野郎を待っているのだ。",
-  "en": ""
+  "en": "I'm waiting here for daredevils to come and take on the labyrinth."
  },
  {
   "id": "talk/117/4",
   "head": "{L35}{n00}\n{L33}",
   "jp": "へー。\n迷宮でなにすんの？",
-  "en": ""
+  "en": "Huh. So what do you do in the labyrinth?"
  },
  {
   "id": "talk/117/5",
   "head": "{L34}{n00}\n{L33}",
   "jp": "迷宮？",
-  "en": ""
+  "en": "A labyrinth?"
  },
  {
   "id": "talk/117/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "宝が残されている\nこの古代迷宮を\n探索するのさ。",
-  "en": ""
+  "en": "You explore this ancient labyrinth and look for the treasures left inside."
  },
  {
   "id": "talk/117/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "時間をくぎって……\nまあ、ゲームのようなものだ。",
-  "en": ""
+  "en": "There's a time limit... Think of it as a kind of game."
  },
  {
   "id": "talk/117/8",
   "head": "{L35}{n00}\n{L33}",
   "jp": "おもしろいの？",
-  "en": ""
+  "en": "Is it fun?"
  },
  {
   "id": "talk/117/9",
   "head": "{L34}{n00}\n{L33}",
   "jp": "そうなんですか。",
-  "en": ""
+  "en": "I see."
  },
  {
   "id": "talk/117/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "１度チャレンジするといい。",
-  "en": ""
+  "en": "You should give it a try."
  },
  {
   "id": "talk/117/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "時間ごとに値段も違う。",
-  "en": ""
+  "en": "The price depends on how much time you get."
  },
  {
   "id": "talk/117/12",
   "head": "{L35}{n00}\n{L33}",
   "jp": "値段って……\nお金取る気！？",
-  "en": ""
+  "en": "Price...? You're gonna charge us?!"
  },
  {
   "id": "talk/117/13",
   "head": "{L34}{n00}\n{L33}",
   "jp": "入場料取られるんですか？",
-  "en": ""
+  "en": "There's an admission fee?"
  },
  {
   "id": "talk/117/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それが俺の商売なのさ。",
-  "en": ""
+  "en": "That's how I make my living."
  },
  {
   "id": "talk/117/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふっ。",
-  "en": ""
+  "en": "Heh."
  },
  {
   "id": "talk/118/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "階段を降りてからが勝負だよ。",
-  "en": ""
+  "en": "The real test starts at the bottom of the stairs."
  },
  {
   "id": "talk/119/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "シルバさん。\nぺろりん無事だよ。",
-  "en": ""
+  "en": "Hey, Silva. Perorin's okay."
  },
  {
   "id": "talk/119/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふーん。\n（仮です）",
-  "en": ""
+  "en": "Oh, really. (placeholder)"
  },
  {
   "id": "talk/120/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちには\n感謝しても\nし足りないほどです。",
-  "en": ""
+  "en": "I could thank you both forever, and it still wouldn't be enough."
  },
  {
   "id": "talk/120/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "どうもありがとう。\nそして……\n親衛隊長をよろしくお願いします。",
-  "en": ""
+  "en": "Thank you so much. And... please take care of the captain."
  },
  {
   "id": "talk/120/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私はここで\nお２人の無事を\n祈っています。",
-  "en": ""
+  "en": "I will be here, praying that you both return safely."
  },
  {
   "id": "talk/121/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなたたちには\n感謝しても\nし足りないほどです。",
-  "en": ""
+  "en": "I could thank you both forever, and it still wouldn't be enough."
  },
  {
   "id": "talk/121/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "どうもありがとう。\nそして……\n親衛隊長をよろしくお願いします。",
-  "en": ""
+  "en": "Thank you so much. And... please take care of the captain."
  },
  {
   "id": "talk/122/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "グランヴァレンの\n古代遺跡で大きな壁画を\n見たことがあります。",
-  "en": ""
+  "en": "I once saw a huge mural in some ancient ruins on Granvallen."
  },
  {
   "id": "talk/122/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その絵はここの雰囲気と\nよく似たものでした。",
-  "en": ""
+  "en": "The place in that picture had a feel very much like this one."
  },
  {
   "id": "talk/122/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "この土地は\n古代の大地をそのまま残す\n数少ない場所だと思います。",
-  "en": ""
+  "en": "I think this is one of the few places where the ancient land still survives just as it was."
  },
  {
   "id": "talk/123/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "魔法の石、６つ集まりました？\nマイルズ",
-  "en": ""
+  "en": "Have you gathered all six magic stones?\nMiles"
  },
  {
   "id": "talk/123/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": ""
+  "en": "Yes, sir."
  },
  {
   "id": "talk/123/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "御苦労様でした。\nこれでセルペンティナへ\n行く事ができます。",
-  "en": ""
+  "en": "Well done. Now we can go to Serpentina."
  },
  {
   "id": "talk/124/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "魔法の石、６つ集まりました？\nマイルズ",
-  "en": ""
+  "en": "Have you gathered all six magic stones?\nMiles"
  },
  {
   "id": "talk/124/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まだ、たんない。",
-  "en": ""
+  "en": "Not yet. We're short."
  },
  {
   "id": "talk/124/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "石は６つ必要なんです。\n残りを探してきて\nもらえませんか？",
-  "en": ""
+  "en": "We need all six stones. Would you please go and find the rest?"
  },
  {
   "id": "talk/124/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "よろしくお願いします。",
-  "en": ""
+  "en": "I am counting on you."
  },
  {
   "id": "talk/124/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まかしといて！",
-  "en": ""
+  "en": "Leave it to me!"
  },
  {
   "id": "talk/125/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "光ボス倒したんですね。\nシルバです。",
-  "en": ""
+  "en": "You beat the Light boss, I see. It's me, Silva."
  },
  {
   "id": "talk/126/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私たちが乗ってきた機体は\n修復はむりだと\n判断しました。",
-  "en": ""
+  "en": "I've concluded that the aircraft we came in is beyond repair."
  },
  {
   "id": "talk/126/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……どうしよう。",
-  "en": ""
+  "en": "...What am I going to do?"
  },
  {
   "id": "talk/127/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "すみませんが\nよろしくお願いします。",
-  "en": ""
+  "en": "I'm sorry to ask this of you, but I'm counting on you."
  },
  {
   "id": "talk/127/1",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ところで……",
-  "en": ""
+  "en": "By the way..."
  },
  {
   "id": "talk/127/2",
   "head": "{L34}{n00}\n{L33}",
   "jp": "ところで……",
-  "en": ""
+  "en": "By the way..."
  },
  {
   "id": "talk/127/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんたは何してる？\n人任せでサボる気？\nまかしといて",
-  "en": ""
+  "en": "What are YOU gonna do?\nDumping it on us to slack off?\nLeave it to us"
  },
  {
   "id": "talk/127/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あなたは何をするんですか？\n人任せでサボる気？\nがんばります",
-  "en": ""
+  "en": "What are you going to do?\nAre you leaving it to us to slack off?\nWe'll do our best"
  },
  {
   "id": "talk/127/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "報告もせずに城を出てきたので\n王国ではこっちの状況が\nわからないと思うんです。",
-  "en": ""
+  "en": "I left the castle without reporting in, so I doubt the kingdom knows what's going on here."
  },
  {
   "id": "talk/127/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ち、ちがいますよぉ！",
-  "en": ""
+  "en": "N-no, that's not it at all!"
  },
  {
   "id": "talk/127/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ありがとうございます。\n心強いです。",
-  "en": ""
+  "en": "Thank you. That's very reassuring."
  },
  {
   "id": "talk/127/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私は飛行機を直して\nグランバレンに報告のために\n戻ろうと思っています。",
-  "en": ""
+  "en": "I'm planning to repair the plane and go back to Granvallen to make my report."
  },
  {
   "id": "talk/127/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "えー……むりじゃない。\nぶっこわれてたじゃない。",
-  "en": ""
+  "en": "What? No way. That thing was totally wrecked."
  },
  {
   "id": "talk/127/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも、やらなきゃいけないんです。",
-  "en": ""
+  "en": "Even so, I have to do it."
  },
  {
   "id": "talk/127/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私には私の使命があるので\nお手伝いできませんが\nよろしくおねがいします。",
-  "en": ""
+  "en": "I have my own mission, so I can't come and help you. I'm counting on you both."
  },
  {
   "id": "talk/127/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい、がんばります。",
-  "en": ""
+  "en": "Yes, we'll do our best."
  },
  {
   "id": "talk/128/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私は飛行機を直して\nグランバレンに報告のために\n戻ろうと思うんです。",
-  "en": ""
+  "en": "I think I'll repair the plane and go back to Granvallen to make my report."
  },
  {
   "id": "talk/128/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私には私の使命があるので\nお手伝いできませんが\nよろしくおねがいします。",
-  "en": ""
+  "en": "I have my own mission, so I can't come and help you. I'm counting on you both."
  },
  {
   "id": "talk/129/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "はじめまして。",
-  "en": ""
+  "en": "Nice to meet you."
  },
  {
   "id": "talk/129/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "シルバです",
-  "en": ""
+  "en": "I'm Silva."
  },
  {
   "id": "talk/130/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あの『小さい順に』の\nトラップわかります？",
-  "en": ""
+  "en": "Have you figured out the 'smallest to largest' trap?"
  },
  {
   "id": "talk/130/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わかるよ\nわかんない\nもう終わったよ\nなんのこと？",
-  "en": ""
+  "en": "Yeah\nNope\nAlready solved it\nWhat trap?"
  },
  {
   "id": "talk/130/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それはすごい♪\nがんばってくださいね。",
-  "en": ""
+  "en": "My, that's wonderful♪ Best of luck to you."
  },
  {
   "id": "talk/130/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ヒント教えましょうか……？",
-  "en": ""
+  "en": "Shall I give you a hint...?"
  },
  {
   "id": "talk/130/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おしえて！\n自分で考える\n実は知ってる",
-  "en": ""
+  "en": "Yes, please!\nI'll work it out myself\nActually, I know it"
  },
  {
   "id": "talk/130/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それはごくろうさまでしたなぁ。",
-  "en": ""
+  "en": "Well now, all that hard work paid off."
  },
  {
   "id": "talk/130/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あら、しりませんの？\nほんなら忘れてください。",
-  "en": ""
+  "en": "Oh, you don't know about it? Then just you forget I said a thing."
  },
  {
   "id": "talk/130/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "talk/130/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "はぁ……？",
-  "en": ""
+  "en": "Um, what...?"
  },
  {
   "id": "talk/130/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうですねぇ……\nまあこれもヒントであって\n答えでは有りませんが。",
-  "en": ""
+  "en": "Let me think... Mind you, this is only a hint, not the answer."
  },
  {
   "id": "talk/130/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あのトラップのあるフロアで\nマップを開くと\n１、２、３、４、５、６……",
-  "en": ""
+  "en": "If you open the map on the floor with that trap... 1, 2, 3, 4, 5, 6..."
  },
  {
   "id": "talk/130/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ここまでいってしまうと\nいいすぎって感じかも\nしれませんなぁ。",
-  "en": ""
+  "en": "Oh, if I go that far, I may be saying a bit too much."
  },
  {
   "id": "talk/130/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "がんばってください。",
-  "en": ""
+  "en": "Best of luck to you."
  },
  {
   "id": "talk/130/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おおっ……！",
-  "en": ""
+  "en": "Ooh...!"
  },
  {
   "id": "talk/130/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "えらいですね！\nそれでこそ",
-  "en": ""
+  "en": "Good for you! Now that's what I call\n"
  },
  {
   "id": "talk/130/15",
   "jp": "女の中の女",
-  "en": ""
+  "en": "a woman among women"
  },
  {
   "id": "talk/130/16",
   "jp": "男の中の男",
-  "en": ""
+  "en": "a man among men"
  },
  {
   "id": "talk/130/17",
   "jp": "！",
-  "en": ""
+  "en": "!"
  },
  {
   "id": "talk/130/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "がんばってください。",
-  "en": ""
+  "en": "Best of luck to you."
  },
  {
   "id": "talk/130/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "がーん！！",
-  "en": ""
+  "en": "Gah!!"
  },
  {
   "id": "talk/130/20",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うそをつきましたね。\nひどい……",
-  "en": ""
+  "en": "You lied to me. How cruel..."
  },
  {
   "id": "talk/130/21",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ごめん♪",
-  "en": ""
+  "en": "Sorry♪"
  },
  {
   "id": "talk/130/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "す、すみません……",
-  "en": ""
+  "en": "I-I'm sorry..."
  },
  {
   "id": "talk/130/23",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お帰りはお気をつけて。",
-  "en": ""
+  "en": "Do take care on your way home."
  },
  {
   "id": "talk/131/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "『ありがとう』\nドロップ会話。",
-  "en": ""
+  "en": "'Thank you' drop conversation."
  },
  {
   "id": "talk/132/0",
   "jp": "洞窟って暗いんだね。",
-  "en": ""
+  "en": "Caves sure are dark, aren't they?"
  },
  {
   "id": "talk/132/1",
   "jp": "薄暗いとねむくなる……",
-  "en": ""
+  "en": "Dim places make me sleepy..."
  },
  {
   "id": "talk/132/2",
   "jp": "僕、ちょっぴり\nこわいかも……",
-  "en": ""
+  "en": "I'm, um, maybe a little scared..."
  },
  {
   "id": "talk/132/3",
   "jp": "ぐぅ……",
-  "en": ""
+  "en": "Zzz..."
  },
  {
   "id": "talk/132/4",
   "head": "{L35}{n00}\n{L33}",
   "jp": "弱虫めー。",
-  "en": ""
+  "en": "What a wimp."
  },
  {
   "id": "talk/132/5",
   "head": "{L34}{n00}\n{L33}",
   "jp": "寝ちゃ駄目だって。",
-  "en": ""
+  "en": "Hey, don't fall asleep."
  },
  {
   "id": "talk/133/0",
   "jp": "ジョードじいさん\nこんなとこに\nよく来るよね。",
-  "en": ""
+  "en": "I'm amazed old Joad comes all the way out here so often."
  },
  {
   "id": "talk/133/1",
   "jp": "眠い……",
-  "en": ""
+  "en": "So sleepy..."
  },
  {
   "id": "talk/134/0",
   "jp": "実は僕\nしいたけって嫌いなんだよね。",
-  "en": ""
+  "en": "To tell you the truth, I don't like shiitake mushrooms."
  },
  {
   "id": "talk/134/1",
   "jp": "しめじは\nバター焼きが１番ね♪",
-  "en": ""
+  "en": "Shimeji are best fried in butter♪"
  },
  {
   "id": "talk/135/0",
   "jp": "世の中には\nいろんな人が居ます。",
-  "en": ""
+  "en": "It takes all kinds to make a world."
  },
  {
   "id": "talk/135/1",
   "jp": "洞窟は酸欠が怖いよ。",
-  "en": ""
+  "en": "The scary thing about caves is running out of air."
  },
  {
   "id": "talk/136/0",
   "jp": "ここって湿気があるから\n空気が冷たくて気持ちいいや。",
-  "en": ""
+  "en": "It's damp in here, so the air is nice and cool."
  },
  {
   "id": "talk/136/1",
   "jp": "ここのモンスターって\nきっと主食はキノコね。",
-  "en": ""
+  "en": "I bet the monsters here live on mushrooms."
  },
  {
   "id": "talk/137/0",
   "jp": "キノコ取りに来たの？",
-  "en": ""
+  "en": "Did you come to pick mushrooms?"
  },
  {
   "id": "talk/137/1",
   "jp": "どうしたの？\nアイテム探しに来たの？",
-  "en": ""
+  "en": "What's up? Come to hunt for items?"
  },
  {
   "id": "talk/138/0",
   "jp": "汗が出てくるぅ……",
-  "en": ""
+  "en": "I'm starting to sweat..."
  },
  {
   "id": "talk/138/1",
   "jp": "あーつーいーよー……",
-  "en": ""
+  "en": "It's hooot..."
  },
  {
   "id": "talk/139/0",
   "jp": "火とか見てると\nあたまがぐるぐるするぅ……",
-  "en": ""
+  "en": "Staring at the flames makes my head spin..."
  },
  {
   "id": "talk/139/1",
   "jp": "ここって危険そうだけど\nけっこう出入り激しいよね。",
-  "en": ""
+  "en": "This place looks dangerous, but it sure gets a lot of visitors."
  },
  {
   "id": "talk/140/0",
   "jp": "{n29}、そんなに着込んで\n暑くないの……？",
-  "en": ""
+  "en": "{n29}, aren't you hot with all those layers on...?"
  },
  {
   "id": "talk/140/1",
   "jp": "汗を掻くと\nメイクが崩れちゃう。",
-  "en": ""
+  "en": "If I sweat, my makeup's gonna run."
  },
  {
   "id": "talk/141/0",
   "jp": "ううー……暑いね。",
-  "en": ""
+  "en": "Ugh... It's hot, isn't it?"
  },
  {
   "id": "talk/141/1",
   "jp": "昔{n30}\nこの辺で迷子になってたよね。",
-  "en": ""
+  "en": "Didn't you get lost around here once, {n30}?"
  },
  {
   "id": "talk/141/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "まったくだわ。",
-  "en": ""
+  "en": "You can say that again."
  },
  {
   "id": "talk/141/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "そうだっけ。",
-  "en": ""
+  "en": "Did I?"
  },
  {
   "id": "talk/142/0",
   "jp": "汗だくだよー……",
-  "en": ""
+  "en": "I'm dripping with sweat..."
  },
  {
   "id": "talk/142/1",
   "jp": "喉がかわく……",
-  "en": ""
+  "en": "I'm thirsty..."
  },
  {
   "id": "talk/143/0",
   "jp": "暑いの？",
-  "en": ""
+  "en": "Are you hot?"
  },
  {
   "id": "talk/143/1",
   "jp": "暑くてもーろーとする……",
-  "en": ""
+  "en": "It's so hot, I'm getting delirious..."
  },
  {
   "id": "talk/143/2",
   "jp": "僕はそろそろ暑さに\n慣れてきたかなー。",
-  "en": ""
+  "en": "I think I'm starting to get used to the heat."
  },
  {
   "id": "talk/143/3",
   "jp": "……もーろーって……\nなんだろ……",
-  "en": ""
+  "en": "...What does \"delirious\" even mean, anyway...?"
  },
  {
   "id": "talk/144/0",
   "jp": "ここ、涼しいなぁ……",
-  "en": ""
+  "en": "It's nice and cool here..."
  },
  {
   "id": "talk/144/1",
   "jp": "パーヴェル庭園って\n水しかないね。",
-  "en": ""
+  "en": "Pavel Gardens is nothing but water."
  },
  {
   "id": "talk/145/0",
   "jp": "神殿………",
-  "en": ""
+  "en": "This temple..."
  },
  {
   "id": "talk/145/1",
   "jp": "この神殿ってさ……",
-  "en": ""
+  "en": "You know, this temple..."
  },
  {
   "id": "talk/145/2",
   "jp": "神殿で\n死んでんだ……",
-  "en": ""
+  "en": "It's giving me a headache... right in the TEMPLE."
  },
  {
   "id": "talk/145/3",
   "jp": "たまに酒くさい気がしない？",
-  "en": ""
+  "en": "Doesn't it kinda smell like booze sometimes?"
  },
  {
   "id": "talk/145/4",
   "head": "{L35}{n00}\n{L33}",
   "jp": "死にたいの？",
-  "en": ""
+  "en": "Do you have a death wish?"
  },
  {
   "id": "talk/145/5",
   "head": "{L34}{n00}\n{L33}",
   "jp": "？どうだろ？",
-  "en": ""
+  "en": "Hm? Does it?"
  },
  {
   "id": "talk/145/6",
   "jp": "いえ、違います。",
-  "en": ""
+  "en": "No. No, I do not."
  },
  {
   "id": "talk/145/7",
   "jp": "気のせいかな。",
-  "en": ""
+  "en": "Maybe I'm imagining it."
  },
  {
   "id": "talk/146/0",
   "jp": "水を見ると\n洗濯しなきゃって\n思っちゃって……",
-  "en": ""
+  "en": "Whenever I see water, I think, \"I should be doing the laundry\"..."
  },
  {
   "id": "talk/146/1",
   "jp": "涼しいから\n気を抜くと風邪ひきそう。",
-  "en": ""
+  "en": "It's so cool in here, you could catch a cold if you're not careful."
  },
  {
   "id": "talk/146/2",
   "jp": "そんな自分が\nさみしくなるよーな。",
-  "en": ""
+  "en": "It makes me a little sad for myself."
  },
  {
   "id": "talk/146/3",
   "jp": "{n30}は大丈夫？",
-  "en": ""
+  "en": "You okay, {n30}?"
  },
  {
   "id": "talk/147/0",
   "jp": "ここに生えてる木って……",
-  "en": ""
+  "en": "The trees growing here..."
  },
  {
   "id": "talk/147/1",
   "jp": "そういえば……",
-  "en": ""
+  "en": "Come to think of it..."
  },
  {
   "id": "talk/147/2",
   "jp": "何の木なんだろ？",
-  "en": ""
+  "en": "What kind of trees are they, I wonder?"
  },
  {
   "id": "talk/147/3",
   "jp": "ここって\n何の神殿なんだろ。",
-  "en": ""
+  "en": "What's this place a temple to, anyway?"
  },
  {
   "id": "talk/148/0",
   "jp": "ここにある水\nどこから来てるんだろ。",
-  "en": ""
+  "en": "I wonder where all this water comes from."
  },
  {
   "id": "talk/148/1",
   "jp": "この神殿、奥まで行くと\nけっこう寒いよね。",
-  "en": ""
+  "en": "It gets pretty cold deep inside this temple."
  },
  {
   "id": "talk/149/0",
   "jp": "生水は、飲んだら\nあぶないからね。",
-  "en": ""
+  "en": "Don't drink untreated water. It isn't safe."
  },
  {
   "id": "talk/149/1",
   "jp": "水は大切に。",
-  "en": ""
+  "en": "Don't waste water."
  },
  {
   "id": "talk/150/0",
   "jp": "森林浴は体によいのです。",
-  "en": ""
+  "en": "A walk in the woods is good for your health."
  },
  {
   "id": "talk/150/1",
   "jp": "木を見てると\nよじ登りたくなる。",
-  "en": ""
+  "en": "When I see a tree, I wanna climb it."
  },
  {
   "id": "talk/151/0",
   "jp": "ななかまどって\n知ってる？",
-  "en": ""
+  "en": "Do you know what a rowan is?"
  },
  {
   "id": "talk/151/1",
   "jp": "焚き火がしたい。",
-  "en": ""
+  "en": "I wanna build a bonfire."
  },
  {
   "id": "talk/151/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "知らない。",
-  "en": ""
+  "en": "Nope."
  },
  {
   "id": "talk/151/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "どうするの？",
-  "en": ""
+  "en": "What for?"
  },
  {
   "id": "talk/151/4",
   "jp": "秋にたくさん\n赤い実をつける木。",
-  "en": ""
+  "en": "It's a tree that gets lots of red berries in autumn."
  },
  {
   "id": "talk/151/5",
   "jp": "イモ焼くの。",
-  "en": ""
+  "en": "To roast sweet potatoes."
  },
  {
   "id": "talk/151/6",
   "jp": "僕、好きなんだ。",
-  "en": ""
+  "en": "I really like them."
  },
  {
   "id": "talk/151/7",
   "jp": "そんで\n焼きイモ食べるの。",
-  "en": ""
+  "en": "And then eat the roasted sweet potatoes."
  },
  {
   "id": "talk/152/0",
   "jp": "森って迷いやすいよね。",
-  "en": ""
+  "en": "It's easy to lose your way in the woods, isn't it?"
  },
  {
   "id": "talk/152/1",
   "jp": "迷子にならないようにしよう。",
-  "en": ""
+  "en": "Let's make sure we don't get lost."
  },
  {
   "id": "talk/152/2",
   "jp": "僕だけかな？",
-  "en": ""
+  "en": "Or is it just me?"
  },
  {
   "id": "talk/152/3",
   "jp": "冒険の翼は必需品。",
-  "en": ""
+  "en": "An Adventurer's Wing is a must."
  },
  {
   "id": "talk/153/0",
   "jp": "木とひとくちに言っても\nさまざまなものがあります。",
-  "en": ""
+  "en": "We just call them \"trees\", but there are all sorts of them."
  },
  {
   "id": "talk/153/1",
   "jp": "木陰ってきもちいい。",
-  "en": ""
+  "en": "It's nice in the shade."
  },
  {
   "id": "talk/154/0",
   "jp": "木の側って\n温度が低くて涼しいよね。",
-  "en": ""
+  "en": "It's always cooler next to a tree, isn't it?"
  },
  {
   "id": "talk/154/1",
   "jp": "シルフって\n基本的に傲慢な感じ。",
-  "en": ""
+  "en": "Sylphs are pretty stuck-up, as a rule."
  },
  {
   "id": "talk/155/0",
   "jp": "限りある資源を\n大切にしよう。",
-  "en": ""
+  "en": "Let's take good care of our limited resources."
  },
  {
   "id": "talk/155/1",
   "jp": "この森って\n見た目より広いよね。",
-  "en": ""
+  "en": "These woods are bigger than they look, huh."
  },
  {
   "id": "talk/156/0",
   "jp": "まぶしいとこだなー。ここが\nアプリエス神殿なんだね……",
-  "en": ""
+  "en": "It's so bright in here. So this is Aplieste Shrine..."
  },
  {
   "id": "talk/156/1",
   "jp": "まぶしいとこだなー。",
-  "en": ""
+  "en": "It's so bright in here."
  },
  {
   "id": "talk/157/0",
   "jp": "この神殿は、月と太陽が\nモチーフになってるんだね。",
-  "en": ""
+  "en": "The sun and the moon are the motifs of this shrine, I see."
  },
  {
   "id": "talk/157/1",
   "jp": "ぺろりん\nテーマソングいいなぁ。",
-  "en": ""
+  "en": "Perorin's so lucky. He's got his own theme song."
  },
  {
   "id": "talk/157/2",
   "jp": "気付いてた？",
-  "en": ""
+  "en": "Did you notice?"
  },
  {
   "id": "talk/157/3",
   "jp": "マネして\n作っちゃおうかな……",
-  "en": ""
+  "en": "Maybe I'll copy him and make one for me..."
  },
  {
   "id": "talk/158/0",
   "jp": "この神殿、所々崩れてる。",
-  "en": ""
+  "en": "This shrine is crumbling in places."
  },
  {
   "id": "talk/158/1",
   "jp": "ここにいると\nなんかボヤーってなる。",
-  "en": ""
+  "en": "I start feeling kinda spacey when I'm in here."
  },
  {
   "id": "talk/158/2",
   "jp": "風化してきちゃったのかな。",
-  "en": ""
+  "en": "I wonder if it's been worn away over the years."
  },
  {
   "id": "talk/158/3",
   "jp": "気のせい？",
-  "en": ""
+  "en": "Is it just me?"
  },
  {
   "id": "talk/159/0",
   "jp": "よーし、悪を倒すぞー。",
-  "en": ""
+  "en": "All right, let's go and defeat evil!"
  },
  {
   "id": "talk/159/1",
   "jp": "悪なんて\nちょー余裕よ！！",
-  "en": ""
+  "en": "Evil? Piece of cake!!"
  },
  {
   "id": "talk/160/0",
   "jp": "僕、暗いのって\n得意じゃないんだよね。",
-  "en": ""
+  "en": "I'm not very good with the dark."
  },
  {
   "id": "talk/160/1",
   "jp": "ここって陰気くさい。",
-  "en": ""
+  "en": "This place is so gloomy."
  },
  {
   "id": "talk/161/0",
   "jp": "ここ、ぶきみだよね。",
-  "en": ""
+  "en": "It's creepy in here, isn't it?"
  },
  {
   "id": "talk/161/1",
   "jp": "この神殿\n歩きづらいよ……",
-  "en": ""
+  "en": "This temple's a pain to walk in..."
  },
  {
   "id": "talk/162/0",
   "jp": "僕…………",
-  "en": ""
+  "en": "I think..."
  },
  {
   "id": "talk/162/1",
   "jp": "この神殿ボロだよ。",
-  "en": ""
+  "en": "This temple's a dump."
  },
  {
   "id": "talk/162/2",
   "jp": "暗所恐怖症\nなのかもしれない……",
-  "en": ""
+  "en": "I might be afraid of the dark..."
  },
  {
   "id": "talk/162/3",
   "jp": "けっこくずれてる。",
-  "en": ""
+  "en": "It's pretty much falling apart."
  },
  {
   "id": "talk/163/0",
   "jp": "セルペンティナへ\n行かなくちゃね。",
-  "en": ""
+  "en": "We have to get to Serpentina."
  },
  {
   "id": "talk/163/1",
   "jp": "早く封印城いこー。",
-  "en": ""
+  "en": "C'mon, let's go to the sealed castle already."
  }
 ]

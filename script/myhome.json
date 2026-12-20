@@ -3,222 +3,222 @@
   "id": "myhome/0/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…これで準備は終わり。",
-  "en": ""
+  "en": "...There, all packed."
  },
  {
   "id": "myhome/0/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "いよいよ、冒険の始まりだね。",
-  "en": ""
+  "en": "Our adventure is finally about to begin."
  },
  {
   "id": "myhome/0/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ねえねえ、{n30}。\nまずはどこに行ってみる？",
-  "en": ""
+  "en": "Hey, hey, {n30}. Where should we go first?"
  },
  {
   "id": "myhome/0/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだね…\nどこから行ってもいいと思うけど…",
-  "en": ""
+  "en": "Let's see... I think we can start anywhere we like..."
  },
  {
   "id": "myhome/0/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "だったら{L96}パーヴェル庭園{L33}がいいな。\nあそこキレイだし、涼しいもん。",
-  "en": ""
+  "en": "Then I vote {L96}Pavel Gardens{L33}. It's pretty, and it's nice and cool."
  },
  {
   "id": "myhome/0/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そう…",
-  "en": ""
+  "en": "O-oh, okay..."
  },
  {
   "id": "myhome/0/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも一応、行けるところは\n全部回ってみた方がいいと思う。",
-  "en": ""
+  "en": "But I think we should try to visit every place we can."
  },
  {
   "id": "myhome/0/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それと、村のみんなから\n色々と話を聞いてみようよ。",
-  "en": ""
+  "en": "And let's talk to everyone in the village, too."
  },
  {
   "id": "myhome/0/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "盗まれた神像について\n手がかりがあるかもしれない。",
-  "en": ""
+  "en": "Someone might have a clue about the stolen idols."
  },
  {
   "id": "myhome/0/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あと、カイトさんは\n元トレジャーハンターだから\nいいアドバイスをしてくれると思うよ。",
-  "en": ""
+  "en": "Oh, and Kite used to be a treasure hunter. I'm sure he'll have some good advice for us."
  },
  {
   "id": "myhome/0/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ん、わかった。",
-  "en": ""
+  "en": "'Kay, got it."
  },
  {
   "id": "myhome/0/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それじゃ、レッツ・ゴー！",
-  "en": ""
+  "en": "All right, let's go!"
  },
  {
   "id": "myhome/1/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "んー…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "myhome/1/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "たしか、このへんにあったはず…",
-  "en": ""
+  "en": "I'm sure it was around here somewhere..."
  },
  {
   "id": "myhome/1/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何探してんのよ。",
-  "en": ""
+  "en": "What are you looking for?"
  },
  {
   "id": "myhome/1/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あったあった！",
-  "en": ""
+  "en": "Ah, here it is!"
  },
  {
   "id": "myhome/1/4",
   "jp": "{L96}絵本{L33}を手に入れた！",
-  "en": ""
+  "en": "Got the {L96}Picture Book{L33}!"
  },
  {
   "id": "myhome/1/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "へー、懐かしいじゃん。\nパパが買ってくれたヤツね。",
-  "en": ""
+  "en": "Wow, that takes me back. Dad bought you that."
  },
  {
   "id": "myhome/1/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}って、その本ばっか\n読んでたよね。",
-  "en": ""
+  "en": "You never read anything else, {n30}."
  },
  {
   "id": "myhome/1/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "でも、そんなん今さら、\nどうすんの？",
-  "en": ""
+  "en": "So what do you want with it now?"
  },
  {
   "id": "myhome/1/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "サラマンダーの子供たちに\n本見せながら話してあげようと\n思ってさ。",
-  "en": ""
+  "en": "I thought I'd show it to the Salamander children while I tell them the story."
  },
  {
   "id": "myhome/1/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふーん。\nさっすが優等生クン。",
-  "en": ""
+  "en": "Huh. Spoken like a true honor student."
  },
  {
   "id": "myhome/1/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "喜んでくれるといいな。",
-  "en": ""
+  "en": "I hope they like it."
  },
  {
   "id": "myhome/1/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "神像探しも忘れないでよね～。\n私の報奨金がかかってるんだから。",
-  "en": ""
+  "en": "Just don't forget about the idols. My reward's riding on this."
  },
  {
   "id": "myhome/1/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そろそろ行くわよ。",
-  "en": ""
+  "en": "Come on, time to go."
  },
  {
   "id": "myhome/1/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいはい。",
-  "en": ""
+  "en": "Yes, yes."
  },
  {
   "id": "myhome/2/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そういえば{n30}が\n本がどうとか言ってなかったっけ？",
-  "en": ""
+  "en": "Come to think of it, wasn't {n30} going on about some book?"
  },
  {
   "id": "myhome/2/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…わたしじゃ、わからん。",
-  "en": ""
+  "en": "...Beats me which one."
  },
  {
   "id": "myhome/3/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ちょっと…{n29}…",
-  "en": ""
+  "en": "Um... {n29}..."
  },
  {
   "id": "myhome/3/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "いくら軽いからって\n杖で叩くのはやめてよ…",
-  "en": ""
+  "en": "I know it's a light one, but please don't hit me with your staff..."
  },
  {
   "id": "myhome/3/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ぐーすか寝ている方が悪い。",
-  "en": ""
+  "en": "Your fault for sleeping like a log."
  },
  {
   "id": "myhome/3/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "起こしてやったんだから\nすこしは感謝しなさいよね。",
-  "en": ""
+  "en": "I went and woke you up. You could be a little grateful."
  },
  {
   "id": "myhome/3/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、うん。\nそれはありがたいけど…",
-  "en": ""
+  "en": "Oh, right. I do appreciate that, but..."
  },
  {
   "id": "myhome/3/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "夢の中で、すっごいギャグを\n考え付いた気がするんだ…",
-  "en": ""
+  "en": "I think I came up with an amazing joke in my dream..."
  },
  {
   "id": "myhome/3/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "思い出して、{n29}にも\n聞かせてあげたいんだけど…",
-  "en": ""
+  "en": "I wish I could remember it, so I could tell you too, {n29}..."
  },
  {
   "id": "myhome/3/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "き、気持ちだけで結構。",
-  "en": ""
+  "en": "Th-the thought is plenty, thanks."
  },
  {
   "id": "myhome/3/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それより起きてよね。\n朝ゴハン作ったんだから。",
-  "en": ""
+  "en": "Never mind that, get up. I made breakfast."
  },
  {
   "id": "myhome/3/9",
@@ -230,313 +230,313 @@
   "id": "myhome/3/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えっ。",
-  "en": ""
+  "en": "What?"
  },
  {
   "id": "myhome/3/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ベーコンエッグに\nサラダに、クロワッサン。",
-  "en": ""
+  "en": "Bacon and eggs, salad and croissants."
  },
  {
   "id": "myhome/3/12",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さっさと来ないと\nぜんぶ食べちゃうわよ。",
-  "en": ""
+  "en": "Hurry up, or I'll eat it all myself."
  },
  {
   "id": "myhome/3/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どういう\n風の吹き回しだろ…",
-  "en": ""
+  "en": "What's gotten into her...?"
  },
  {
   "id": "myhome/3/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "雨でも降ったりして。",
-  "en": ""
+  "en": "I hope it doesn't rain."
  },
  {
   "id": "myhome/4/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ごちそうさま。\n美味しかったよ♪",
-  "en": ""
+  "en": "Thank you, that was delicious♪"
  },
  {
   "id": "myhome/4/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "不器用とか言って\nなかなかやるじゃない？",
-  "en": ""
+  "en": "You're always saying you're all thumbs, but you're pretty good at this!"
  },
  {
   "id": "myhome/4/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、本気を出せば\nざっとこんなもんよ☆",
-  "en": ""
+  "en": "Well, that's what happens when I get serious☆"
  },
  {
   "id": "myhome/4/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "といっても、ママに教わった\n数少ないレパートリーだけどね。",
-  "en": ""
+  "en": "Then again, it's one of the few things Mom taught me to make."
  },
  {
   "id": "myhome/4/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうなんだ…",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "myhome/4/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、今日に限って\nどういう風の吹き回し？",
-  "en": ""
+  "en": "But what's the occasion? Why today?"
  },
  {
   "id": "myhome/4/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "べつにー、何となくよ。",
-  "en": ""
+  "en": "No reason~ Just felt like it."
  },
  {
   "id": "myhome/4/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}の方こそ\n寝坊なんて珍しいじゃん。",
-  "en": ""
+  "en": "What about you, {n30}? You never sleep in."
  },
  {
   "id": "myhome/4/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん。\n少し疲れてたみたいだ。",
-  "en": ""
+  "en": "Hmm. I guess I was a little tired."
  },
  {
   "id": "myhome/4/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あれから１週間…\n色んな事があったからね。",
-  "en": ""
+  "en": "It's been a week since then... and so much has happened."
  },
  {
   "id": "myhome/4/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、それもそうか。",
-  "en": ""
+  "en": "Yeah, true enough."
  },
  {
   "id": "myhome/4/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そういえば今日は\n最後の後始末だったっけ？",
-  "en": ""
+  "en": "Hey, isn't today when they tie up the last loose ends?"
  },
  {
   "id": "myhome/4/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…セルプ廃㈹でね。",
-  "en": ""
+  "en": "Yeah... Over at Serp Mine."
  },
  {
   "id": "myhome/4/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "手伝いはいらないって\n言ってたけど、どうする？",
-  "en": ""
+  "en": "They said they don't need any help, but what do you want to do?"
  },
  {
   "id": "myhome/4/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そうねー。\n特にやることもないし。",
-  "en": ""
+  "en": "Hmm. It's not like we've got anything else on."
  },
  {
   "id": "myhome/4/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "見物に行ってみましょ。",
-  "en": ""
+  "en": "Let's go and watch."
  },
  {
   "id": "myhome/5/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ごちそうさまでした。",
-  "en": ""
+  "en": "Thank you for the meal."
  },
  {
   "id": "myhome/5/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とっても美味しかったです☆",
-  "en": ""
+  "en": "It was truly delicious☆"
  },
  {
   "id": "myhome/5/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あはは…\nあり合わせのものですけど。",
-  "en": ""
+  "en": "Ahaha... I only used what we had lying around."
  },
  {
   "id": "myhome/5/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "そんなことはない。\nなかなか大した腕前だ。",
-  "en": ""
+  "en": "You are too modest. You have quite a talent."
  },
  {
   "id": "myhome/5/4",
   "head": "{L03}{n21}\n{L02}",
   "jp": "料理人にもなれそうだな。",
-  "en": ""
+  "en": "You could make your living as a chef."
  },
  {
   "id": "myhome/5/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あ、それはダメね。",
-  "en": ""
+  "en": "Nope, not happening."
  },
  {
   "id": "myhome/5/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}は\nわたし専用の料理人って\n決まっているから。",
-  "en": ""
+  "en": "{n30}'s already taken. He's my personal chef."
  },
  {
   "id": "myhome/5/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ちょっと、{n29}～。",
-  "en": ""
+  "en": "Hey, {n29}..."
  },
  {
   "id": "myhome/5/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うふふ…",
-  "en": ""
+  "en": "Hee hee..."
  },
  {
   "id": "myhome/5/9",
   "head": "{L03}{n21}\n{L02}",
   "jp": "久しぶりだな…\nこんなにくつろいだのは。",
-  "en": ""
+  "en": "It has been a long time... since I last felt so at ease."
  },
  {
   "id": "myhome/5/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そうそう！\n聞こうと思ってたのよ。",
-  "en": ""
+  "en": "Oh, yeah! I've been meaning to ask."
  },
  {
   "id": "myhome/5/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんたたちって\nこれからどうすんの？",
-  "en": ""
+  "en": "What are you two gonna do now?"
  },
  {
   "id": "myhome/5/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、そういえば。",
-  "en": ""
+  "en": "Oh, that's right."
  },
  {
   "id": "myhome/5/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの、まさか…\n故郷に帰っちゃうんですか？",
-  "en": ""
+  "en": "Um, you're not... going back to your homeland, are you?"
  },
  {
   "id": "myhome/5/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いえ…",
-  "en": ""
+  "en": "No..."
  },
  {
   "id": "myhome/5/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わたくしたちの故郷である\n神聖王国も、今はありません。",
-  "en": ""
+  "en": "Our homeland, the Holy Kingdom, is no more."
  },
  {
   "id": "myhome/5/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "アルジェスが新しい故郷です。",
-  "en": ""
+  "en": "Arges is our home now."
  },
  {
   "id": "myhome/5/17",
   "head": "{L03}{n21}\n{L02}",
   "jp": "村の片隅に、小さな家を\n建てようと思っている。",
-  "en": ""
+  "en": "We wish to build a small house at the edge of the village."
  },
  {
   "id": "myhome/5/18",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ピョートル村長に\nお許しをいただくつもりだ。",
-  "en": ""
+  "en": "I intend to ask Mayor Pyotr for his permission."
  },
  {
   "id": "myhome/5/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それじゃ…\nプック村に住むんですね！？",
-  "en": ""
+  "en": "Then... you're going to live in Puck Village?!"
  },
  {
   "id": "myhome/5/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あはは、やったぁ！",
-  "en": ""
+  "en": "Ahaha, hooray!"
  },
  {
   "id": "myhome/5/21",
   "head": "{L35}{n29}\n{L33}",
   "jp": "新たな住民の誕生ね。",
-  "en": ""
+  "en": "Two new villagers, huh?"
  },
  {
   "id": "myhome/5/22",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それで、結婚式はいつ？",
-  "en": ""
+  "en": "So, when's the wedding?"
  },
  {
   "id": "myhome/5/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの、{n29}…\nどーしてそうなるのさ？",
-  "en": ""
+  "en": "Um, {n29}... How did you get from there to that?"
  },
  {
   "id": "myhome/5/24",
   "head": "{L35}{n29}\n{L33}",
   "jp": "結婚もしていない\n男女が一緒に住んでたら\n世間はうるさいわよ～。",
-  "en": ""
+  "en": "A man and a woman living together without being married? People will talk, you know."
  },
  {
   "id": "myhome/5/25",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ケジメは付けといた方が\nいいんじゃないの？",
-  "en": ""
+  "en": "You'd better make it official, don't you think?"
  },
  {
   "id": "myhome/5/26",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そ、そうかも…\n…しれませんわね…",
-  "en": ""
+  "en": "P-perhaps... Perhaps that is so..."
  },
  {
   "id": "myhome/5/27",
   "head": "{L03}{n21}\n{L02}",
   "jp": "し、しかし…ティアラ。",
-  "en": ""
+  "en": "B-but... Tiara."
  },
  {
   "id": "myhome/5/28",
   "head": "{L03}{n21}\n{L02}",
   "jp": "私とあなたでは身分が…",
-  "en": ""
+  "en": "You and I are of different rank..."
  },
  {
   "id": "myhome/5/29",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あ、今の時代って\n王様とか貴族は居ないから。",
-  "en": ""
+  "en": "Oh, there aren't any kings or nobles these days."
  },
  {
   "id": "myhome/5/30",
   "head": "{L35}{n29}\n{L33}",
   "jp": "身分違いってのはナシね㈱",
-  "en": ""
+  "en": "So no \"difference in rank\" excuses, okay?㈱"
  },
  {
   "id": "myhome/5/31",
@@ -554,276 +554,276 @@
   "id": "myhome/5/33",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まあ、そういうのも\n考えた方がいいってコト。",
-  "en": ""
+  "en": "Anyway, you might want to give it some thought."
  },
  {
   "id": "myhome/5/34",
   "head": "{L35}{n29}\n{L33}",
   "jp": "とりあえず、\nこれからもよろしくね☆",
-  "en": ""
+  "en": "Well, here's to being neighbors☆"
  },
  {
   "id": "myhome/5/35",
   "head": "{L03}{n20}\n{L02}",
   "jp": "は、はい。",
-  "en": ""
+  "en": "Y-yes."
  },
  {
   "id": "myhome/5/36",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こちらこそ\nよろしくお願いします。",
-  "en": ""
+  "en": "The pleasure is ours. We are in your care."
  },
  {
   "id": "myhome/5/37",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どしたの、{n30}？",
-  "en": ""
+  "en": "What's up, {n30}?"
  },
  {
   "id": "myhome/5/38",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "myhome/5/39",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なんだか、夢を見ている\nみたいだなって思ってさ…",
-  "en": ""
+  "en": "It just feels like I'm dreaming, that's all..."
  },
  {
   "id": "myhome/5/40",
   "head": "{L34}{n30}\n{L33}",
   "jp": "おとぎ話の２人と出会って…\n一緒に魔王復活を食いとめて…",
-  "en": ""
+  "en": "We met two people out of a fairy tale... and stopped the Demon Lord's return together..."
  },
  {
   "id": "myhome/5/41",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんな大冒険になるなんて\n思ってもみなかったよ。",
-  "en": ""
+  "en": "I never imagined it would turn into such a big adventure."
  },
  {
   "id": "myhome/5/42",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さすがにお腹一杯？",
-  "en": ""
+  "en": "Had your fill now?"
  },
  {
   "id": "myhome/5/43",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん、それがさ。",
-  "en": ""
+  "en": "Well, the thing is..."
  },
  {
   "id": "myhome/5/44",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まだ、ワクワクした感じが\n抜け切れてないっていうか…",
-  "en": ""
+  "en": "I still can't seem to shake that excited feeling..."
  },
  {
   "id": "myhome/5/45",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}の冒険好きも\n極まれりって感じよね。",
-  "en": ""
+  "en": "Wow, {n30}. You've got adventure on the brain."
  },
  {
   "id": "myhome/5/46",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まあ、わたしも…\n似たような気分だけど。",
-  "en": ""
+  "en": "Well, I guess I... kinda feel the same."
  },
  {
   "id": "myhome/5/47",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えっ、{n29}も？",
-  "en": ""
+  "en": "What? You too, {n29}?"
  },
  {
   "id": "myhome/5/48",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うふふ…\n頼もしい方たちですね。",
-  "en": ""
+  "en": "Hee hee... What dependable friends we have."
  },
  {
   "id": "myhome/5/49",
   "head": "{L03}{n21}\n{L02}",
   "jp": "私たちの使命は\nこれで終わりを告げたが…",
-  "en": ""
+  "en": "Our mission has come to its end..."
  },
  {
   "id": "myhome/5/50",
   "head": "{L03}{n21}\n{L02}",
   "jp": "君たちの冒険は、まだまだ\n始まったばかりかもしれないな。",
-  "en": ""
+  "en": "But your adventure may have only just begun."
  },
  {
   "id": "myhome/6/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "今日からここが君の家だよ。",
-  "en": ""
+  "en": "This is your home from today."
  },
  {
   "id": "myhome/6/1",
   "head": "{L03}子犬\n{L02}",
   "jp": "あおん！",
-  "en": ""
+  "en": "Awoo!"
  },
  {
   "id": "myhome/6/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えーと…\n名前はどうしようか？",
-  "en": ""
+  "en": "Um... What should we name you?"
  },
  {
   "id": "myhome/6/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "う～ん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "myhome/6/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n28}なんてどう？",
-  "en": ""
+  "en": "How about {n28}?"
  },
  {
   "id": "myhome/6/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、いいかも！\nじゃあ、{n28}で決まりっ。",
-  "en": ""
+  "en": "Yeah, I like it! {n28} it is, then!"
  },
  {
   "id": "myhome/6/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "よかったね、{n28}。\nこれからヨロシクね。",
-  "en": ""
+  "en": "Good for you, {n28}. Nice to have you with us."
  },
  {
   "id": "myhome/6/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "わん！",
-  "en": ""
+  "en": "Arf!"
  },
  {
   "id": "myhome/6/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（{n29}もやっぱり女の子だなぁ。\n何かいい感じ。）",
-  "en": ""
+  "en": "({n29} really does have a sweet side. This is nice.)"
  },
  {
   "id": "myhome/6/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "きちんと役立つ子に育って\n楽させておくれ。",
-  "en": ""
+  "en": "Now grow up big and useful, so I can take it easy."
  },
  {
   "id": "myhome/6/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "とほほ…",
-  "en": ""
+  "en": "Oh, brother..."
  },
  {
   "id": "myhome/7/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "今日からここが君の家だよ。",
-  "en": ""
+  "en": "This is your home from today."
  },
  {
   "id": "myhome/7/1",
   "head": "{L03}子猫\n{L02}",
   "jp": "にゃ～。",
-  "en": ""
+  "en": "Meow~"
  },
  {
   "id": "myhome/7/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えーと…\n名前はどうしようか？",
-  "en": ""
+  "en": "Um... What should we name you?"
  },
  {
   "id": "myhome/7/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "う～ん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "myhome/7/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n28}なんてどう？",
-  "en": ""
+  "en": "How about {n28}?"
  },
  {
   "id": "myhome/7/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、いいかも！\nじゃあ、{n28}で決まりっ。",
-  "en": ""
+  "en": "Yeah, I like it! {n28} it is, then!"
  },
  {
   "id": "myhome/7/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "よかったね、{n28}。\nこれからヨロシクね。",
-  "en": ""
+  "en": "Good for you, {n28}. Nice to have you with us."
  },
  {
   "id": "myhome/7/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "にゃん。",
-  "en": ""
+  "en": "Mew."
  },
  {
   "id": "myhome/7/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（{n29}もやっぱり女の子だなぁ。\n何かいい感じ。）",
-  "en": ""
+  "en": "({n29} really does have a sweet side. This is nice.)"
  },
  {
   "id": "myhome/7/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "きちんと役立つ子に育って\n楽させておくれ。",
-  "en": ""
+  "en": "Now grow up big and useful, so I can take it easy."
  },
  {
   "id": "myhome/7/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "とほほ…",
-  "en": ""
+  "en": "Oh, brother..."
  },
  {
   "id": "myhome/8/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "序盤\n中盤\n終盤\n奥義\n他",
-  "en": ""
+  "en": "Early game\nMid game\nLate game\nSecret arts\nOther"
  },
  {
   "id": "myhome/8/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "神像を１つ手に入れた\n神像を２つ手に入れた\n神像を３つ手に入れた\n神像を４つ手に入れた",
-  "en": ""
+  "en": "Got 1 idol\nGot 2 idols\nGot 3 idols\nGot 4 idols"
  },
  {
   "id": "myhome/8/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "アプリエス神殿開く\n謎の扉ひらく\n姫を助ける\nセルペンティナへの道\n＊＊＊＊＊",
-  "en": ""
+  "en": "Aplieste Shrine opens\nMystery door opens\nRescue the princess\nRoad to Serpentina\n*****"
  },
  {
   "id": "myhome/8/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ハンド倒した\nラスボス倒した\nエピローグ\nエピローグ２",
-  "en": ""
+  "en": "Beat the hands\nBeat the last boss\nEpilogue\nEpilogue 2"
  },
  {
   "id": "myhome/8/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "奥義１\n奥義２\n奥義３\n奥義４",
-  "en": ""
+  "en": "Secret art 1\nSecret art 2\nSecret art 3\nSecret art 4"
  },
  {
   "id": "myhome/8/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "日記全部\nアイテム一杯\n＊＊＊＊＊\n＊＊＊＊＊",
-  "en": ""
+  "en": "Full diary\nLots of items\n*****\n*****"
  }
 ]

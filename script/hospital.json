@@ -3,120 +3,120 @@
   "id": "hospital/0/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "コレでよし、と。",
-  "en": ""
+  "en": "There, all done."
  },
  {
   "id": "hospital/0/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "マイルズさん、\n大丈夫なんですか？",
-  "en": ""
+  "en": "Is Miles going to be all right?"
  },
  {
   "id": "hospital/0/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うん、命に別状はないわ。\n大丈夫よ。",
-  "en": ""
+  "en": "Yes, his life isn't in danger. Don't worry."
  },
  {
   "id": "hospital/0/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そっか…よかった…",
-  "en": ""
+  "en": "Oh... Thank goodness..."
  },
  {
   "id": "hospital/0/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも、さすがに簡単に治るような\n怪我じゃないわね。",
-  "en": ""
+  "en": "But these aren't the kind of injuries that heal overnight."
  },
  {
   "id": "hospital/0/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "しばらく、\n入院してもらうことにするわ。",
-  "en": ""
+  "en": "I'm going to keep him here at the clinic for a while."
  },
  {
   "id": "hospital/0/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "１度、おじいちゃんにも\n診てもらいたいし。",
-  "en": ""
+  "en": "I'd like Grandpa to take a look at him, too."
  },
  {
   "id": "hospital/0/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それにしても定期便が\n襲われるなんて…",
-  "en": ""
+  "en": "Still, to think something would attack the mail plane..."
  },
  {
   "id": "hospital/0/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "今までそんなこと\nなかったのに。",
-  "en": ""
+  "en": "Nothing like that has ever happened before."
  },
  {
   "id": "hospital/0/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そういえば\nおじいちゃんが言ってたわ…",
-  "en": ""
+  "en": "Come to think of it, Grandpa was saying..."
  },
  {
   "id": "hospital/0/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "モンスターの動きが\n活発になっている気がするって…",
-  "en": ""
+  "en": "...that the monsters seem to be getting more active lately."
  },
  {
   "id": "hospital/0/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "２人とも村の外に出る時は\n十分注意するのよ。",
-  "en": ""
+  "en": "You two be very careful whenever you leave the village."
  },
  {
   "id": "hospital/0/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、はい㈱",
-  "en": ""
+  "en": "Oh, yes, ma'am㈱"
  },
  {
   "id": "hospital/0/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "待ち焦がれた雑誌をよくも…\nモンスター許すまじ！",
-  "en": ""
+  "en": "I waited forever for that magazine, and they... Those monsters shall pay!"
  },
  {
   "id": "hospital/0/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "このわたしが\nいざ制裁を下してくれん！",
-  "en": ""
+  "en": "I shall bring judgment down upon them myself!"
  },
  {
   "id": "hospital/0/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まあまあ…雑誌はまた\n届けてもらえばいいじゃない。",
-  "en": ""
+  "en": "Now, now... You can just have the magazine delivered again."
  },
  {
   "id": "hospital/0/16",
   "head": "{L35}{n29}\n{L33}",
   "jp": "だって～。\n『グランヴァレン最新モード特集』\n楽しみだったのに～。",
-  "en": ""
+  "en": "But I was really looking forward to the 'Latest Fashions of Granvallen' special!"
  },
  {
   "id": "hospital/0/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいはい。",
-  "en": ""
+  "en": "Yes, yes."
  },
  {
   "id": "hospital/0/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それじゃ、ピーチャムさん\nどうもありがとうございました。",
-  "en": ""
+  "en": "Well then, Peacham, thank you very much for everything."
  },
  {
   "id": "hospital/0/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うふ、{n30}君たちもお疲れさま。\nそれじゃあね。",
-  "en": ""
+  "en": "Hee hee. Good work, {n30}, both of you. See you later."
  }
 ]

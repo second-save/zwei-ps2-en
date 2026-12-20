@@ -3,58 +3,58 @@
   "id": "b_meikyu/0/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "中に入るかい？",
-  "en": ""
+  "en": "You going in?"
  },
  {
   "id": "b_meikyu/0/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "入場コースは３つだ。",
-  "en": ""
+  "en": "There are 3 courses."
  },
  {
   "id": "b_meikyu/0/2",
   "jp": "{L04}{n00}\nイージー{s114}￥５０００\nハード{s114}￥１５０００\nスペシャル{s114}￥５０００００",
-  "en": ""
+  "en": "{L04}{n00}\nEasy{s114}5,000 penne\nHard{s114}15,000 penne\nSpecial{s114}500,000 penne"
  },
  {
   "id": "b_meikyu/0/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "左の階段を降りたらスタートだ。",
-  "en": ""
+  "en": "Take the stairs on the left. You start at the bottom."
  },
  {
   "id": "b_meikyu/0/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "右の階段を降りたらスタートだ。",
-  "en": ""
+  "en": "Take the stairs on the right. You start at the bottom."
  },
  {
   "id": "b_meikyu/0/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "スペシャルを選んだのか！！",
-  "en": ""
+  "en": "You picked Special!?"
  },
  {
   "id": "b_meikyu/0/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "正面の階段を降りたらスタートだ。",
-  "en": ""
+  "en": "Take the stairs straight ahead. You start at the bottom."
  },
  {
   "id": "b_meikyu/0/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "金が足りないぜ。",
-  "en": ""
+  "en": "You're short on cash, pal."
  },
  {
   "id": "b_meikyu/1/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "時間だよ",
-  "en": ""
+  "en": "Time's up."
  },
  {
   "id": "b_meikyu/1/1",
   "jp": "{n00}\n{L33}いい所だったのに・・・",
-  "en": ""
+  "en": "{n00}\n{L33}And it was just getting good..."
  }
 ]

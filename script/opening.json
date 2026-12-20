@@ -3,13 +3,13 @@
   "id": "opening/0/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "おはよう、{n29}。",
-  "en": ""
+  "en": "Good morning, {n29}."
  },
  {
   "id": "opening/0/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あれ…{n30}…",
-  "en": ""
+  "en": "Huh...? {n30}..."
  },
  {
   "id": "opening/0/2",
@@ -21,175 +21,175 @@
   "id": "opening/0/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしのシュークリームは？",
-  "en": ""
+  "en": "Where's my cream puff?"
  },
  {
   "id": "opening/0/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あはは。\nまだ寝ぼけてるみたいだね。",
-  "en": ""
+  "en": "Ahaha. Looks like you're still half asleep."
  },
  {
   "id": "opening/0/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "さっさと顔でも洗ってきたら？",
-  "en": ""
+  "en": "Why don't you go and wash your face?"
  },
  {
   "id": "opening/0/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…そんな…そんな……",
-  "en": ""
+  "en": "...No... It can't be..."
  },
  {
   "id": "opening/0/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そんなことって…ううっ…",
-  "en": ""
+  "en": "It just can't be... Waaah..."
  },
  {
   "id": "opening/0/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ど、どうしたの？\nひょっとして、具合でも悪い？",
-  "en": ""
+  "en": "Wh-what's wrong? Are you feeling sick?"
  },
  {
   "id": "opening/0/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "めちゃめちゃ悪いっ！",
-  "en": ""
+  "en": "I feel TERRIBLE!"
  },
  {
   "id": "opening/0/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あと３分待ってくれたら\nぜんぶ平らげてやったのにっ！",
-  "en": ""
+  "en": "Three more minutes and I'd have eaten them all!"
  },
  {
   "id": "opening/0/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしのシュークリーム返せっ！",
-  "en": ""
+  "en": "Give me back my cream puffs!"
  },
  {
   "id": "opening/0/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "な、なんだかよく判らないけど…\n昼ゴハン作ったから、\nカンベンしてよ～。",
-  "en": ""
+  "en": "I-I'm not sure what I did, but... I made lunch, so please forgive me..."
  },
  {
   "id": "opening/0/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ゴハンじゃなくて\nシュークリームの話をしてんのっ！",
-  "en": ""
+  "en": "I'm not talking about lunch, I'm talking about cream puffs!"
  },
  {
   "id": "opening/0/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…って、昼ゴハン？",
-  "en": ""
+  "en": "...Wait, lunch?"
  },
  {
   "id": "opening/0/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、もうすぐ正午の鐘が鳴るよ。",
-  "en": ""
+  "en": "Yeah, the noon bell's about to ring."
  },
  {
   "id": "opening/0/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}の好きな\n紅茶マフィンを焼いたから\n支度をして、早くおいでよ。",
-  "en": ""
+  "en": "I baked those tea muffins you like, {n29}. Get ready and come on down."
  },
  {
   "id": "opening/0/17",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あ…\nホント、いい匂い。",
-  "en": ""
+  "en": "Oh... Mmm, that does smell good."
  },
  {
   "id": "opening/0/18",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…着替えよっと。",
-  "en": ""
+  "en": "...Guess I'll get dressed."
  },
  {
   "id": "opening/1/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ごちそうさまー㈱",
-  "en": ""
+  "en": "Thanks for the food!㈱"
  },
  {
   "id": "opening/1/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "マンゾク、マンゾク。\nまた腕を上げたんじゃない？",
-  "en": ""
+  "en": "Ahh, that hit the spot. You're getting even better at this, aren't you?"
  },
  {
   "id": "opening/1/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どういたしまして。",
-  "en": ""
+  "en": "You're welcome."
  },
  {
   "id": "opening/1/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、たまには\n{n29}も料理を作ってよ。",
-  "en": ""
+  "en": "But you could cook once in a while too, {n29}."
  },
  {
   "id": "opening/1/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "いつもボクが\n作ってると思うんだけど。",
-  "en": ""
+  "en": "I feel like I'm always the one doing it."
  },
  {
   "id": "opening/1/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "気のせいよ、気のせい。",
-  "en": ""
+  "en": "You're imagining things."
  },
  {
   "id": "opening/1/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それに自慢じゃないけど\nわたし、手先が不器用だし。",
-  "en": ""
+  "en": "Besides, not to brag or anything, but I'm all thumbs."
  },
  {
   "id": "opening/1/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お肉や、お野菜だって\n美味しく料理してもらった方が\n喜んでくれると思うのよねー。",
-  "en": ""
+  "en": "Think of the meat and veggies, too. I bet they'd rather be cooked by somebody who's good at it."
  },
  {
   "id": "opening/1/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そうかなぁ…",
-  "en": ""
+  "en": "Y-you think so...?"
  },
  {
   "id": "opening/1/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "料理を食べて、わたしも幸せ。\n美味しく作ってもらって、材料も幸せ。",
-  "en": ""
+  "en": "I eat, so I'm happy. The food gets cooked right, so it's happy."
  },
  {
   "id": "opening/1/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "これぞ、一石二鳥ってやつね㈱",
-  "en": ""
+  "en": "Two birds, one stone. Perfect!㈱"
  },
  {
   "id": "opening/1/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "【…あれ？】\n【まあ、いいか】",
-  "en": ""
+  "en": "[...Wait, what?]\n[Oh, well.]"
  },
  {
   "id": "opening/1/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "一石二鳥はいいんだけど…\nその場合、ボクの幸せは？",
-  "en": ""
+  "en": "Two birds is great and all... but where's my happiness in that?"
  },
  {
   "id": "opening/1/13",
@@ -201,96 +201,96 @@
   "id": "opening/1/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さーて、\nそろそろ出かけよっか？",
-  "en": ""
+  "en": "All righty, shall we get going?"
  },
  {
   "id": "opening/1/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "シスターを待たせたら\n怖いもんね。",
-  "en": ""
+  "en": "The Sister's scary when you keep her waiting."
  },
  {
   "id": "opening/1/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ちょ、ちょっと～。",
-  "en": ""
+  "en": "H-hey, wait..."
  },
  {
   "id": "opening/1/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なんか…\nうまくダマされてるような…",
-  "en": ""
+  "en": "Somehow... I feel like I've just been had..."
  },
  {
   "id": "opening/1/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まあいいや、\n早く教会に行こう。",
-  "en": ""
+  "en": "Oh, well. Let's hurry to the church."
  },
  {
   "id": "opening/1/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "シスターが待ってるよ。",
-  "en": ""
+  "en": "The Sister's waiting for us."
  },
  {
   "id": "opening/1/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "週に一度のおつとめかぁ…\nこれさえなければ\n人生バラ色なのになぁ。",
-  "en": ""
+  "en": "Our weekly chore... If it weren't for that, life would be a bed of roses."
  },
  {
   "id": "opening/1/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そーだね。\n（これ以上ラクしてどうするんだろ…）",
-  "en": ""
+  "en": "Y-yeah, I guess. (How could her life possibly get any easier...?)"
  },
  {
   "id": "opening/2/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "う～ん、いい天気だね。",
-  "en": ""
+  "en": "Mmm, what lovely weather."
  },
  {
   "id": "opening/2/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そよ風も吹いているし…\nなんだか、とっても気持ちいいな。",
-  "en": ""
+  "en": "And there's a gentle breeze... It feels so nice out here."
  },
  {
   "id": "opening/2/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ホント、こんな日に勉強だなんて。",
-  "en": ""
+  "en": "Tell me about it. Who studies on a day like this?"
  },
  {
   "id": "opening/2/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "……サボるか。（ぼそっ）",
-  "en": ""
+  "en": "...Let's skip it. (mutter)"
  },
  {
   "id": "opening/2/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}～、頼むよ～。",
-  "en": ""
+  "en": "C'mon, {n29}... Give me a break."
  },
  {
   "id": "opening/2/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちっ、優等生め…",
-  "en": ""
+  "en": "Tch. Teacher's pet..."
  },
  {
   "id": "opening/2/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それじゃ、{L96}教会{L33}に行きましょ。",
-  "en": ""
+  "en": "Fine, off to the {L96}church{L33} we go."
  },
  {
   "id": "opening/2/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん、レッツ・ゴー！",
-  "en": ""
+  "en": "Yeah, let's go!"
  }
 ]

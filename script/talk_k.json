@@ -3,1277 +3,1277 @@
   "id": "talk_k/0/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こんな所に落ちたのか。",
-  "en": ""
+  "en": "So this is where she came down."
  },
  {
   "id": "talk_k/0/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "修理どころか\nまともな部品も\nなさそうだね。",
-  "en": ""
+  "en": "Forget repairs. I don't think there's one decent part left."
  },
  {
   "id": "talk_k/0/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "う～ん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "talk_k/0/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "むむ…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "talk_k/1/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "グランバレンに帰る\n別の方法を\n考えなきゃね。",
-  "en": ""
+  "en": "I'll have to think of another way to get home to Granvallen."
  },
  {
   "id": "talk_k/2/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "マイルズさんなら\n墜落現場に行ったわよ。",
-  "en": ""
+  "en": "If you're looking for Miles, he went to the crash site."
  },
  {
   "id": "talk_k/2/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "墜落現場に行ったって\nちゃんと伝えたわよ。",
-  "en": ""
+  "en": "I told you already, he went to the crash site."
  },
  {
   "id": "talk_k/2/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "じゃ\nそゆことで。",
-  "en": ""
+  "en": "Well, that's that. Bye."
  },
  {
   "id": "talk_k/3/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "おおう\nでっかい木。",
-  "en": ""
+  "en": "Whoa, that's one big tree."
  },
  {
   "id": "talk_k/3/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "ぐおお～\nかなり燃える木だね。",
-  "en": ""
+  "en": "Raaah! A tree like that really gets me fired up."
  },
  {
   "id": "talk_k/3/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "（実際は木の方に\nカメラをパーン）",
-  "en": ""
+  "en": "(The camera will really pan over to the tree here)"
  },
  {
   "id": "talk_k/3/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "（実際は木の方に\nカメラをパーン）",
-  "en": ""
+  "en": "(The camera will really pan over to the tree here)"
  },
  {
   "id": "talk_k/4/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ん？\nこの紙飛行機\nなんか書いてあるよ。",
-  "en": ""
+  "en": "Huh? There's something written on this paper airplane."
  },
  {
   "id": "talk_k/4/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "ん？\nこの紙飛行機\nなんか書いてあるよ。",
-  "en": ""
+  "en": "Huh? There's something written on this paper airplane."
  },
  {
   "id": "talk_k/4/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "「家宝の古文書解読に成功。\nパーヴェルにアレがあるらしい。\n行かねば！」サイラス",
-  "en": ""
+  "en": "\"Deciphered the old family manuscript at last. Seems IT is in Pavel Gardens. I must go!\" -- Cyrus"
  },
  {
   "id": "talk_k/4/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "「家宝の古文書解読に成功。\nパーヴェルにアレがあるらしい。\n行かねば！」サイラス",
-  "en": ""
+  "en": "\"Deciphered the old family manuscript at last. Seems IT is in Pavel Gardens. I must go!\" -- Cyrus"
  },
  {
   "id": "talk_k/5/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "「家宝の古文書解読に成功。\nパーヴェルにアレがあるらしい。\n行かねば！」サイラス",
-  "en": ""
+  "en": "\"Deciphered the old family manuscript at last. Seems IT is in Pavel Gardens. I must go!\" -- Cyrus"
  },
  {
   "id": "talk_k/5/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "「家宝の古文書解読に成功。\nパーヴェルにアレがあるらしい。\n行かねば！」サイラス",
-  "en": ""
+  "en": "\"Deciphered the old family manuscript at last. Seems IT is in Pavel Gardens. I must go!\" -- Cyrus"
  },
  {
   "id": "talk_k/6/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "あんた誰？",
-  "en": ""
+  "en": "Who are you?"
  },
  {
   "id": "talk_k/6/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "あなたは誰？",
-  "en": ""
+  "en": "Excuse me, who are you?"
  },
  {
   "id": "talk_k/6/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おお助かった。\n僕の名はサイラス。",
-  "en": ""
+  "en": "Phew, you saved me. My name is Cyrus."
  },
  {
   "id": "talk_k/6/3",
   "head": "{L35}{n00}\n{L33}",
   "jp": "私{n29}。こいつ{n30}。",
-  "en": ""
+  "en": "I'm {n29}. This one's {n30}."
  },
  {
   "id": "talk_k/6/4",
   "head": "{L34}{n00}\n{L33}",
   "jp": "僕は{n30}。ピンクいのが{n29}。",
-  "en": ""
+  "en": "I'm {n30}. The pink one is {n29}."
  },
  {
   "id": "talk_k/6/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝の情報をゲットして\n試しにここに来てみたんだけど…",
-  "en": ""
+  "en": "I got a tip about some treasure, so I thought I'd come here and try my luck..."
  },
  {
   "id": "talk_k/6/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝を取った瞬間\n氷のワナが発動して\n出られなくなっちゃったんだ。",
-  "en": ""
+  "en": "But the second I grabbed the treasure, an ice trap went off and I couldn't get out."
  },
  {
   "id": "talk_k/6/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "へえ。",
-  "en": ""
+  "en": "Huh."
  },
  {
   "id": "talk_k/6/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "なるほど。",
-  "en": ""
+  "en": "Makes sense."
  },
  {
   "id": "talk_k/6/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とりあえず礼を言うよ。",
-  "en": ""
+  "en": "Well, anyway, thank you."
  },
  {
   "id": "talk_k/6/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "僕は基本的に一本杉にいるから\nたまには遊びにおいで。\nじゃ！！",
-  "en": ""
+  "en": "You can usually find me at the lone cedar, so come by and visit sometime. See you!!"
  },
  {
   "id": "talk_k/6/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "「ここでお金かアイテムを渡し\nぴゅ～と逃げてくサイラス（俺）」",
-  "en": ""
+  "en": "\"Here Cyrus (me) hands over money or an item and zooms away\""
  },
  {
   "id": "talk_k/6/12",
   "head": "{L35}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/6/13",
   "head": "{L34}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/7/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "あんた誰？",
-  "en": ""
+  "en": "Who are you?"
  },
  {
   "id": "talk_k/7/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "あなたは誰？",
-  "en": ""
+  "en": "Excuse me, who are you?"
  },
  {
   "id": "talk_k/7/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おお助かった。\n僕の名はサイラス。",
-  "en": ""
+  "en": "Phew, you saved me. My name is Cyrus."
  },
  {
   "id": "talk_k/7/3",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ああ。\nテントのメモに\n名前が書いてあった人ね。",
-  "en": ""
+  "en": "Oh, right. You're the one whose name was on that note in the tent."
  },
  {
   "id": "talk_k/7/4",
   "head": "{L34}{n00}\n{L33}",
   "jp": "もしかして\nテントにメモを\n書き残していった人ですね。",
-  "en": ""
+  "en": "Are you the person who left that note in the tent, by any chance?"
  },
  {
   "id": "talk_k/7/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "勝手に人のテント\nあさるな～。",
-  "en": ""
+  "en": "Hey, no snooping around in people's tents!"
  },
  {
   "id": "talk_k/7/6",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ある意味ゴメン。",
-  "en": ""
+  "en": "Sorry, sort of."
  },
  {
   "id": "talk_k/7/7",
   "head": "{L34}{n00}\n{L33}",
   "jp": "こりゃ失礼。",
-  "en": ""
+  "en": "Oops, pardon us."
  },
  {
   "id": "talk_k/7/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まあそれはいいや。\nで僕の話。",
-  "en": ""
+  "en": "Well, never mind that. Back to my story."
  },
  {
   "id": "talk_k/7/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝の情報をゲットして\n試しにここに来てみたんだけど…",
-  "en": ""
+  "en": "I got a tip about some treasure, so I thought I'd come here and try my luck..."
  },
  {
   "id": "talk_k/7/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝を取った瞬間\n氷のワナが発動して\n出られなくなっちゃったんだ。",
-  "en": ""
+  "en": "But the second I grabbed the treasure, an ice trap went off and I couldn't get out."
  },
  {
   "id": "talk_k/7/11",
   "head": "{L35}{n00}\n{L33}",
   "jp": "へえ。",
-  "en": ""
+  "en": "Huh."
  },
  {
   "id": "talk_k/7/12",
   "head": "{L34}{n00}\n{L33}",
   "jp": "なるほど。",
-  "en": ""
+  "en": "Makes sense."
  },
  {
   "id": "talk_k/7/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とりあえず礼を言うよ。",
-  "en": ""
+  "en": "Well, anyway, thank you."
  },
  {
   "id": "talk_k/7/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "僕は基本的に一本杉にいるから\nたまには遊びにおいで。\nじゃ！！",
-  "en": ""
+  "en": "You can usually find me at the lone cedar, so come by and visit sometime. See you!!"
  },
  {
   "id": "talk_k/7/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "「ここでお金かアイテムを渡し\nぴゅ～と逃げてくサイラス（俺）」",
-  "en": ""
+  "en": "\"Here Cyrus (me) hands over money or an item and zooms away\""
  },
  {
   "id": "talk_k/7/16",
   "head": "{L35}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/7/17",
   "head": "{L34}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/8/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "あんた誰？",
-  "en": ""
+  "en": "Who are you?"
  },
  {
   "id": "talk_k/8/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "あなたは誰？",
-  "en": ""
+  "en": "Excuse me, who are you?"
  },
  {
   "id": "talk_k/8/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おお助かった。\n僕の名はサイラス。",
-  "en": ""
+  "en": "Phew, you saved me. My name is Cyrus."
  },
  {
   "id": "talk_k/8/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝の情報をゲットして\n試しにここに来てみたんだけど…",
-  "en": ""
+  "en": "I got a tip about some treasure, so I thought I'd come here and try my luck..."
  },
  {
   "id": "talk_k/8/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝を取った瞬間\n氷のワナが発動して\n出られなくなっちゃったんだ。",
-  "en": ""
+  "en": "But the second I grabbed the treasure, an ice trap went off and I couldn't get out."
  },
  {
   "id": "talk_k/8/5",
   "head": "{L35}{n00}\n{L33}",
   "jp": "へえ。",
-  "en": ""
+  "en": "Huh."
  },
  {
   "id": "talk_k/8/6",
   "head": "{L34}{n00}\n{L33}",
   "jp": "なるほど。",
-  "en": ""
+  "en": "Makes sense."
  },
  {
   "id": "talk_k/8/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とりあえず礼を言うよ。",
-  "en": ""
+  "en": "Well, anyway, thank you."
  },
  {
   "id": "talk_k/8/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "僕は基本的に一本杉にいるから\nたまには遊びにおいで。",
-  "en": ""
+  "en": "You can usually find me at the lone cedar, so come by and visit sometime."
  },
  {
   "id": "talk_k/8/9",
   "head": "{L35}{n00}\n{L33}",
   "jp": "一本杉ってドコ？",
-  "en": ""
+  "en": "Where's the lone cedar?"
  },
  {
   "id": "talk_k/8/10",
   "head": "{L34}{n00}\n{L33}",
   "jp": "一本杉ってドコ？",
-  "en": ""
+  "en": "Where's the lone cedar?"
  },
  {
   "id": "talk_k/8/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なんだ～？\nあの一本杉を知らないのか？\nヒポリタにあるミラクルツリーさ。",
-  "en": ""
+  "en": "Whaaat? You don't know the lone cedar? It's the Miracle Tree, up on Hippolyta Hill."
  },
  {
   "id": "talk_k/8/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それじゃあ\nそういう事で。",
-  "en": ""
+  "en": "Well, that's how it is. So long."
  },
  {
   "id": "talk_k/8/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "「ここでお金かアイテムを渡し\nぴゅ～と逃げてくサイラス（俺）」",
-  "en": ""
+  "en": "\"Here Cyrus (me) hands over money or an item and zooms away\""
  },
  {
   "id": "talk_k/8/14",
   "head": "{L35}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/8/15",
   "head": "{L34}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/9/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やあ。\nさっそく来たね。",
-  "en": ""
+  "en": "Hey there. You didn't waste any time."
  },
  {
   "id": "talk_k/9/1",
   "head": "{L35}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったの？",
-  "en": ""
+  "en": "What was that treasure you found, Cyrus?"
  },
  {
   "id": "talk_k/9/2",
   "head": "{L34}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんですか？",
-  "en": ""
+  "en": "Could you tell us what that treasure you found was, Cyrus?"
  },
  {
   "id": "talk_k/9/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ。あれのことね。\n飛行機の設計図だよ。",
-  "en": ""
+  "en": "Oh, that. It's the plans for an airplane."
  },
  {
   "id": "talk_k/9/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "昔の人が考えた\n飛行機の作り方が\n描いてあるものさ。",
-  "en": ""
+  "en": "Somebody long ago worked out how to build one, and it's all drawn out here."
  },
  {
   "id": "talk_k/9/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自分の力で作った飛行機で\n空を飛ぶのが僕の夢なんだ。",
-  "en": ""
+  "en": "It's my dream to fly through the sky in an airplane I built myself."
  },
  {
   "id": "talk_k/9/6",
   "head": "{L35}{n00}\n{L33}",
   "jp": "（そういえばマイルズさんも\n壊れた飛行機を直そうとしてたっけ。）",
-  "en": ""
+  "en": "(Come to think of it, Miles was trying to fix his broken plane, too.)"
  },
  {
   "id": "talk_k/9/7",
   "head": "{L34}{n00}\n{L33}",
   "jp": "（そういえばマイルズさんも\n壊れた飛行機を直そうとしてたよね。）",
-  "en": ""
+  "en": "(Come to think of it, wasn't Miles trying to fix his broken plane, too?)"
  },
  {
   "id": "talk_k/10/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自分の力で作った飛行機で\n空を飛ぶのが僕の夢なんだ。",
-  "en": ""
+  "en": "It's my dream to fly through the sky in an airplane I built myself."
  },
  {
   "id": "talk_k/10/1",
   "head": "{L35}{n00}\n{L33}",
   "jp": "（そういえばマイルズさんも\n壊れた飛行機を直そうとしてたっけ。）",
-  "en": ""
+  "en": "(Come to think of it, Miles was trying to fix his broken plane, too.)"
  },
  {
   "id": "talk_k/10/2",
   "head": "{L34}{n00}\n{L33}",
   "jp": "（そういえばマイルズさんも\n壊れた飛行機を直そうとしてたよね。）",
-  "en": ""
+  "en": "(Come to think of it, wasn't Miles trying to fix his broken plane, too?)"
  },
  {
   "id": "talk_k/11/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "マイルズさん。\nいい情報見つけて来たよ。",
-  "en": ""
+  "en": "Miles, we've got some good news for you."
  },
  {
   "id": "talk_k/11/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "マイルズさん。\n特ダネです！",
-  "en": ""
+  "en": "Miles, we have a scoop!"
  },
  {
   "id": "talk_k/11/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ほんとかい？\nこのトホホな気持ちを\nうるおしてくれる事かい？",
-  "en": ""
+  "en": "Really? Will it water the parched desert that is my heart?"
  },
  {
   "id": "talk_k/11/3",
   "head": "{L35}{n00}\n{L33}",
   "jp": "一本杉にいる「サイラスさん」が\n飛行機作ろうとしてるみたいだよ。",
-  "en": ""
+  "en": "There's a man called \"Cyrus\" at the lone cedar, and it looks like he's trying to build an airplane."
  },
  {
   "id": "talk_k/11/4",
   "head": "{L34}{n00}\n{L33}",
   "jp": "一本杉にいる「サイラスさん」が\n飛行機作ろうとしてるみたいだよ。",
-  "en": ""
+  "en": "There's a man called \"Cyrus\" at the lone cedar, and it looks like he's trying to build an airplane."
  },
  {
   "id": "talk_k/11/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なに～！\nそれはオドロキ！\nさっそく行ってみよう！！",
-  "en": ""
+  "en": "Whaaat?! Now that's a surprise! I'm going over there right now!!"
  },
  {
   "id": "talk_k/11/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（本当ならここでピュ～と\nいなくなる\n僕なのさ）",
-  "en": ""
+  "en": "(In the real scene, this is where I zoom off and vanish)"
  },
  {
   "id": "talk_k/11/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "マイルズさん。行っちゃったよ。\nちゃんと場所わかってるのかな？",
-  "en": ""
+  "en": "There he goes. Does Miles even know where it is?"
  },
  {
   "id": "talk_k/11/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "マイルズさん。行っちゃった…\nあの速さ見習わなければ！",
-  "en": ""
+  "en": "There he goes... I ought to learn to be that quick!"
  },
  {
   "id": "talk_k/12/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "マイルズさん。\nいい情報見つけて来たよ。",
-  "en": ""
+  "en": "Miles, we've got some good news for you."
  },
  {
   "id": "talk_k/12/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "マイルズさん。\n特ダネです！",
-  "en": ""
+  "en": "Miles, we have a scoop!"
  },
  {
   "id": "talk_k/12/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ほんとかい？\nこのトホホな気持ちを\nうるおしてくれる事かい？",
-  "en": ""
+  "en": "Really? Will it water the parched desert that is my heart?"
  },
  {
   "id": "talk_k/12/3",
   "head": "{L35}{n00}\n{L33}",
   "jp": "一本杉にいる「サイラスさん」が\n飛行機作ろうとしてるみたいだよ。",
-  "en": ""
+  "en": "There's a man called \"Cyrus\" at the lone cedar, and it looks like he's trying to build an airplane."
  },
  {
   "id": "talk_k/12/4",
   "head": "{L34}{n00}\n{L33}",
   "jp": "一本杉にいる「サイラスさん」が\n飛行機作ろうとしてるみたいだよ。",
-  "en": ""
+  "en": "There's a man called \"Cyrus\" at the lone cedar, and it looks like he's trying to build an airplane."
  },
  {
   "id": "talk_k/12/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なに～！\nそれはオドロキ！\nさっそく行ってみよう！！",
-  "en": ""
+  "en": "Whaaat?! Now that's a surprise! I'm going over there right now!!"
  },
  {
   "id": "talk_k/12/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（本当ならここでピュ～と\nいなくなる\n僕なのさ）",
-  "en": ""
+  "en": "(In the real scene, this is where I zoom off and vanish)"
  },
  {
   "id": "talk_k/12/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "マイルズさん。行っちゃったよ。\nちゃんと場所わかってるのかな？",
-  "en": ""
+  "en": "There he goes. Does Miles even know where it is?"
  },
  {
   "id": "talk_k/12/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "マイルズさん。行っちゃった…\nあの速さ見習わなければ！",
-  "en": ""
+  "en": "There he goes... I ought to learn to be that quick!"
  },
  {
   "id": "talk_k/13/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "マイルズさん\n大あわてで出てったけど\nどうしたの？",
-  "en": ""
+  "en": "Miles just ran out of here in a big hurry. What's going on?"
  },
  {
   "id": "talk_k/13/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "トイレ？",
-  "en": ""
+  "en": "Toilet?"
  },
  {
   "id": "talk_k/14/0",
   "jp": "{L02}マイルズさん。\nいい情報見つけて来たよ。",
-  "en": ""
+  "en": "{L02}Miles, we've got some good news for you."
  },
  {
   "id": "talk_k/14/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "マイルズさん。\n特ダネです！",
-  "en": ""
+  "en": "Miles, we have a scoop!"
  },
  {
   "id": "talk_k/14/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ほんとかい？\nこのトホホな気持ちを\nうるおしてくれる事かい？",
-  "en": ""
+  "en": "Really? Will it water the parched desert that is my heart?"
  },
  {
   "id": "talk_k/14/3",
   "head": "{L35}{n00}\n{L33}",
   "jp": "一本杉にいる「サイラスさん」が\n飛行機作ろうとしてるみたいだよ。",
-  "en": ""
+  "en": "There's a man called \"Cyrus\" at the lone cedar, and it looks like he's trying to build an airplane."
  },
  {
   "id": "talk_k/14/4",
   "head": "{L34}{n00}\n{L33}",
   "jp": "一本杉にいる「サイラスさん」が\n飛行機作ろうとしてるみたいだよ。",
-  "en": ""
+  "en": "There's a man called \"Cyrus\" at the lone cedar, and it looks like he's trying to build an airplane."
  },
  {
   "id": "talk_k/14/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なに～！\nそれはオドロキ！\nさっそく行ってみよう！！",
-  "en": ""
+  "en": "Whaaat?! Now that's a surprise! I'm going over there right now!!"
  },
  {
   "id": "talk_k/14/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（本当ならここでピュ～と\nいなくなる\n僕なのさ）",
-  "en": ""
+  "en": "(In the real scene, this is where I zoom off and vanish)"
  },
  {
   "id": "talk_k/14/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "マイルズさん。行っちゃったよ。\nちゃんと場所わかってるのかな？",
-  "en": ""
+  "en": "There he goes. Does Miles even know where it is?"
  },
  {
   "id": "talk_k/14/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "マイルズさん。行っちゃった…\nあの速さ見習わなければ！",
-  "en": ""
+  "en": "There he goes... I ought to learn to be that quick!"
  },
  {
   "id": "talk_k/15/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "マイルズさん。\nいい情報見つけて来たよ。",
-  "en": ""
+  "en": "Miles, we've got some good news for you."
  },
  {
   "id": "talk_k/15/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "マイルズさん。\n特ダネです！",
-  "en": ""
+  "en": "Miles, we have a scoop!"
  },
  {
   "id": "talk_k/15/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ほんとかい？\nこのトホホな気持ちを\nうるおしてくれる事かい？",
-  "en": ""
+  "en": "Really? Will it water the parched desert that is my heart?"
  },
  {
   "id": "talk_k/15/3",
   "head": "{L35}{n00}\n{L33}",
   "jp": "一本杉にいる「サイラスさん」が\n飛行機作ろうとしてるみたいだよ。",
-  "en": ""
+  "en": "There's a man called \"Cyrus\" at the lone cedar, and it looks like he's trying to build an airplane."
  },
  {
   "id": "talk_k/15/4",
   "head": "{L34}{n00}\n{L33}",
   "jp": "一本杉にいる「サイラスさん」が\n飛行機作ろうとしてるみたいだよ。",
-  "en": ""
+  "en": "There's a man called \"Cyrus\" at the lone cedar, and it looks like he's trying to build an airplane."
  },
  {
   "id": "talk_k/15/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なに～！\nそれはオドロキ！\nさっそく行ってみよう！！",
-  "en": ""
+  "en": "Whaaat?! Now that's a surprise! I'm going over there right now!!"
  },
  {
   "id": "talk_k/15/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（本当ならここでピュ～と\nいなくなる\n僕なのさ）",
-  "en": ""
+  "en": "(In the real scene, this is where I zoom off and vanish)"
  },
  {
   "id": "talk_k/15/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "マイルズさん。行っちゃったよ。\nちゃんと場所わかってるのかな？",
-  "en": ""
+  "en": "There he goes. Does Miles even know where it is?"
  },
  {
   "id": "talk_k/15/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "マイルズさん。行っちゃった…\nあの速さ見習わなければ！",
-  "en": ""
+  "en": "There he goes... I ought to learn to be that quick!"
  },
  {
   "id": "talk_k/16/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こんな所に落ちたのか。",
-  "en": ""
+  "en": "So this is where she came down."
  },
  {
   "id": "talk_k/16/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "修理どころか\nまともな部品も\nなさそうだね。",
-  "en": ""
+  "en": "Forget repairs. I don't think there's one decent part left."
  },
  {
   "id": "talk_k/16/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "う～ん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "talk_k/16/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "むむ…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "talk_k/17/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "グランバレンに帰る\n別の方法を\n考えなきゃね。",
-  "en": ""
+  "en": "I'll have to think of another way to get home to Granvallen."
  },
  {
   "id": "talk_k/18/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "マイルズさんなら\n墜落現場に行ったわよ。",
-  "en": ""
+  "en": "If you're looking for Miles, he went to the crash site."
  },
  {
   "id": "talk_k/18/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "墜落現場に行ったって\nちゃんと伝えたわよ。",
-  "en": ""
+  "en": "I told you already, he went to the crash site."
  },
  {
   "id": "talk_k/18/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "じゃ\nそゆことで。",
-  "en": ""
+  "en": "Well, that's that. Bye."
  },
  {
   "id": "talk_k/19/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "マイルズさん\n大あわてで出てったけど\nどうしたの？",
-  "en": ""
+  "en": "Miles just ran out of here in a big hurry. What's going on?"
  },
  {
   "id": "talk_k/19/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "トイレ？",
-  "en": ""
+  "en": "Toilet?"
  },
  {
   "id": "talk_k/20/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "あんた誰？",
-  "en": ""
+  "en": "Who are you?"
  },
  {
   "id": "talk_k/20/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "あなたは誰？",
-  "en": ""
+  "en": "Excuse me, who are you?"
  },
  {
   "id": "talk_k/20/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おお助かった。\n僕の名はサイラス。",
-  "en": ""
+  "en": "Phew, you saved me. My name is Cyrus."
  },
  {
   "id": "talk_k/20/3",
   "head": "{L35}{n00}\n{L33}",
   "jp": "私{n29}。こいつ{n30}。",
-  "en": ""
+  "en": "I'm {n29}. This one's {n30}."
  },
  {
   "id": "talk_k/20/4",
   "head": "{L34}{n00}\n{L33}",
   "jp": "僕は{n30}。ピンクいのが{n29}。",
-  "en": ""
+  "en": "I'm {n30}. The pink one is {n29}."
  },
  {
   "id": "talk_k/20/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝の情報をゲットして\n試しにここに来てみたんだけど…",
-  "en": ""
+  "en": "I got a tip about some treasure, so I thought I'd come here and try my luck..."
  },
  {
   "id": "talk_k/20/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝を取った瞬間\n氷のワナが発動して\n出られなくなっちゃったんだ。",
-  "en": ""
+  "en": "But the second I grabbed the treasure, an ice trap went off and I couldn't get out."
  },
  {
   "id": "talk_k/20/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "へえ。",
-  "en": ""
+  "en": "Huh."
  },
  {
   "id": "talk_k/20/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "なるほど。",
-  "en": ""
+  "en": "Makes sense."
  },
  {
   "id": "talk_k/20/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とりあえず礼を言うよ。",
-  "en": ""
+  "en": "Well, anyway, thank you."
  },
  {
   "id": "talk_k/20/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "僕は基本的に一本杉にいるから\nたまには遊びにおいで。\nじゃ！！",
-  "en": ""
+  "en": "You can usually find me at the lone cedar, so come by and visit sometime. See you!!"
  },
  {
   "id": "talk_k/20/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "「ここでお金かアイテムを渡し\nぴゅ～と逃げてくサイラス（俺）」",
-  "en": ""
+  "en": "\"Here Cyrus (me) hands over money or an item and zooms away\""
  },
  {
   "id": "talk_k/20/12",
   "head": "{L35}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/20/13",
   "head": "{L34}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/21/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "あんた誰？",
-  "en": ""
+  "en": "Who are you?"
  },
  {
   "id": "talk_k/21/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "あなたは誰？",
-  "en": ""
+  "en": "Excuse me, who are you?"
  },
  {
   "id": "talk_k/21/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おお助かった。\n僕の名はサイラス。",
-  "en": ""
+  "en": "Phew, you saved me. My name is Cyrus."
  },
  {
   "id": "talk_k/21/3",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ああ。\nテントのメモに\n名前が書いてあった人ね。",
-  "en": ""
+  "en": "Oh, right. You're the one whose name was on that note in the tent."
  },
  {
   "id": "talk_k/21/4",
   "head": "{L34}{n00}\n{L33}",
   "jp": "もしかして\nテントにメモを\n書き残していった人ですね。",
-  "en": ""
+  "en": "Are you the person who left that note in the tent, by any chance?"
  },
  {
   "id": "talk_k/21/5",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ちなみに私{n29}。こいつ{n30}。",
-  "en": ""
+  "en": "I'm {n29}, by the way. This one's {n30}."
  },
  {
   "id": "talk_k/21/6",
   "head": "{L34}{n00}\n{L33}",
   "jp": "ちなみに僕は{n30}。ピンクいのが{n29}。",
-  "en": ""
+  "en": "I'm {n30}, by the way. The pink one is {n29}."
  },
  {
   "id": "talk_k/21/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "勝手に人のテント\nあさるな～。",
-  "en": ""
+  "en": "Hey, no snooping around in people's tents!"
  },
  {
   "id": "talk_k/21/8",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ある意味ゴメン。",
-  "en": ""
+  "en": "Sorry, sort of."
  },
  {
   "id": "talk_k/21/9",
   "head": "{L34}{n00}\n{L33}",
   "jp": "こりゃ失礼。",
-  "en": ""
+  "en": "Oops, pardon us."
  },
  {
   "id": "talk_k/21/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まあそれはいいや。\nで僕の話。",
-  "en": ""
+  "en": "Well, never mind that. Back to my story."
  },
  {
   "id": "talk_k/21/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝の情報をゲットして\n試しにここに来てみたんだけど…",
-  "en": ""
+  "en": "I got a tip about some treasure, so I thought I'd come here and try my luck..."
  },
  {
   "id": "talk_k/21/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝を取った瞬間\n氷のワナが発動して\n出られなくなっちゃったんだ。",
-  "en": ""
+  "en": "But the second I grabbed the treasure, an ice trap went off and I couldn't get out."
  },
  {
   "id": "talk_k/21/13",
   "head": "{L35}{n00}\n{L33}",
   "jp": "へえ。",
-  "en": ""
+  "en": "Huh."
  },
  {
   "id": "talk_k/21/14",
   "head": "{L34}{n00}\n{L33}",
   "jp": "なるほど。",
-  "en": ""
+  "en": "Makes sense."
  },
  {
   "id": "talk_k/21/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とりあえず礼を言うよ。",
-  "en": ""
+  "en": "Well, anyway, thank you."
  },
  {
   "id": "talk_k/21/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "僕は基本的に一本杉にいるから\nたまには遊びにおいで。\nじゃ！！",
-  "en": ""
+  "en": "You can usually find me at the lone cedar, so come by and visit sometime. See you!!"
  },
  {
   "id": "talk_k/21/17",
   "head": "{L03}{n20}\n{L02}",
   "jp": "「ここでお金かアイテムを渡し\nぴゅ～と逃げてくサイラス（俺）」",
-  "en": ""
+  "en": "\"Here Cyrus (me) hands over money or an item and zooms away\""
  },
  {
   "id": "talk_k/21/18",
   "head": "{L35}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/21/19",
   "head": "{L34}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/22/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "あんた誰？",
-  "en": ""
+  "en": "Who are you?"
  },
  {
   "id": "talk_k/22/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "あなたは誰？",
-  "en": ""
+  "en": "Excuse me, who are you?"
  },
  {
   "id": "talk_k/22/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おお助かった。\n僕の名はサイラス。",
-  "en": ""
+  "en": "Phew, you saved me. My name is Cyrus."
  },
  {
   "id": "talk_k/22/3",
   "head": "{L35}{n00}\n{L33}",
   "jp": "私{n29}。こいつ{n30}。",
-  "en": ""
+  "en": "I'm {n29}. This one's {n30}."
  },
  {
   "id": "talk_k/22/4",
   "head": "{L34}{n00}\n{L33}",
   "jp": "僕は{n30}。ピンクいのが{n29}。",
-  "en": ""
+  "en": "I'm {n30}. The pink one is {n29}."
  },
  {
   "id": "talk_k/22/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝の情報をゲットして\n試しにここに来てみたんだけど…",
-  "en": ""
+  "en": "I got a tip about some treasure, so I thought I'd come here and try my luck..."
  },
  {
   "id": "talk_k/22/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お宝を取った瞬間\n氷のワナが発動して\n出られなくなっちゃったんだ。",
-  "en": ""
+  "en": "But the second I grabbed the treasure, an ice trap went off and I couldn't get out."
  },
  {
   "id": "talk_k/22/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "へえ。",
-  "en": ""
+  "en": "Huh."
  },
  {
   "id": "talk_k/22/8",
   "head": "{L34}{n00}\n{L33}",
   "jp": "なるほど。",
-  "en": ""
+  "en": "Makes sense."
  },
  {
   "id": "talk_k/22/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とりあえず礼を言うよ。",
-  "en": ""
+  "en": "Well, anyway, thank you."
  },
  {
   "id": "talk_k/22/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "僕は基本的に一本杉にいるから\nたまには遊びにおいで。",
-  "en": ""
+  "en": "You can usually find me at the lone cedar, so come by and visit sometime."
  },
  {
   "id": "talk_k/22/11",
   "head": "{L35}{n00}\n{L33}",
   "jp": "一本杉ってドコ？",
-  "en": ""
+  "en": "Where's the lone cedar?"
  },
  {
   "id": "talk_k/22/12",
   "head": "{L34}{n00}\n{L33}",
   "jp": "一本杉ってドコ？",
-  "en": ""
+  "en": "Where's the lone cedar?"
  },
  {
   "id": "talk_k/22/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "なんだ～？\nあの一本杉を知らないのか？\nヒポリタにあるミラクルツリーさ。",
-  "en": ""
+  "en": "Whaaat? You don't know the lone cedar? It's the Miracle Tree, up on Hippolyta Hill."
  },
  {
   "id": "talk_k/22/14",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それじゃあ\nそういう事で。",
-  "en": ""
+  "en": "Well, that's how it is. So long."
  },
  {
   "id": "talk_k/22/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "「ここでお金かアイテムを渡し\nぴゅ～と逃げてくサイラス（俺）」",
-  "en": ""
+  "en": "\"Here Cyrus (me) hands over money or an item and zooms away\""
  },
  {
   "id": "talk_k/22/16",
   "head": "{L35}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/22/17",
   "head": "{L34}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんだろう？",
-  "en": ""
+  "en": "I wonder what that treasure Cyrus found was."
  },
  {
   "id": "talk_k/23/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やあ。\nさっそく来たね。",
-  "en": ""
+  "en": "Hey there. You didn't waste any time."
  },
  {
   "id": "talk_k/23/1",
   "head": "{L35}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったの？",
-  "en": ""
+  "en": "What was that treasure you found, Cyrus?"
  },
  {
   "id": "talk_k/23/2",
   "head": "{L34}{n00}\n{L33}",
   "jp": "サイラスさんの見つけたお宝って\n何だったんですか？",
-  "en": ""
+  "en": "Could you tell us what that treasure you found was, Cyrus?"
  },
  {
   "id": "talk_k/23/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ。あれのことね。\n飛行機の設計図だよ。",
-  "en": ""
+  "en": "Oh, that. It's the plans for an airplane."
  },
  {
   "id": "talk_k/23/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "昔の人が考えた\n飛行機の作り方が\n描いてあるものさ。",
-  "en": ""
+  "en": "Somebody long ago worked out how to build one, and it's all drawn out here."
  },
  {
   "id": "talk_k/23/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自分の力で作った飛行機で\n空を飛ぶのが僕の夢なんだ。",
-  "en": ""
+  "en": "It's my dream to fly through the sky in an airplane I built myself."
  },
  {
   "id": "talk_k/23/6",
   "head": "{L35}{n00}\n{L33}",
   "jp": "（そういえばマイルズさんも\n壊れた飛行機を直そうとしてたっけ。）",
-  "en": ""
+  "en": "(Come to think of it, Miles was trying to fix his broken plane, too.)"
  },
  {
   "id": "talk_k/23/7",
   "head": "{L34}{n00}\n{L33}",
   "jp": "（そういえばマイルズさんも\n壊れた飛行機を直そうとしてたよね。）",
-  "en": ""
+  "en": "(Come to think of it, wasn't Miles trying to fix his broken plane, too?)"
  },
  {
   "id": "talk_k/24/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "自分の力で作った飛行機で\n空を飛ぶのが僕の夢なんだ。",
-  "en": ""
+  "en": "It's my dream to fly through the sky in an airplane I built myself."
  },
  {
   "id": "talk_k/24/1",
   "head": "{L35}{n00}\n{L33}",
   "jp": "（そういえばマイルズさんも\n壊れた飛行機を直そうとしてたっけ。）",
-  "en": ""
+  "en": "(Come to think of it, Miles was trying to fix his broken plane, too.)"
  },
  {
   "id": "talk_k/24/2",
   "head": "{L34}{n00}\n{L33}",
   "jp": "（そういえばマイルズさんも\n壊れた飛行機を直そうとしてたよね。）",
-  "en": ""
+  "en": "(Come to think of it, wasn't Miles trying to fix his broken plane, too?)"
  },
  {
   "id": "talk_k/25/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "おおう\nでっかい木。",
-  "en": ""
+  "en": "Whoa, that's one big tree."
  },
  {
   "id": "talk_k/25/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "ぐおお～\nかなり燃える木だね。",
-  "en": ""
+  "en": "Raaah! A tree like that really gets me fired up."
  },
  {
   "id": "talk_k/25/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "（実際は木の方に\nカメラをパーン）",
-  "en": ""
+  "en": "(The camera will really pan over to the tree here)"
  },
  {
   "id": "talk_k/25/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "（実際は木の方に\nカメラをパーン）",
-  "en": ""
+  "en": "(The camera will really pan over to the tree here)"
  },
  {
   "id": "talk_k/26/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ん？\nこの紙飛行機\nなんか書いてあるよ。",
-  "en": ""
+  "en": "Huh? There's something written on this paper airplane."
  },
  {
   "id": "talk_k/26/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "ん？\nこの紙飛行機\nなんか書いてあるよ。",
-  "en": ""
+  "en": "Huh? There's something written on this paper airplane."
  },
  {
   "id": "talk_k/26/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "「家宝の古文書解読に成功。\nパーヴェルにアレがあるらしい。\n行かねば！」サイラス",
-  "en": ""
+  "en": "\"Deciphered the old family manuscript at last. Seems IT is in Pavel Gardens. I must go!\" -- Cyrus"
  },
  {
   "id": "talk_k/26/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "「家宝の古文書解読に成功。\nパーヴェルにアレがあるらしい。\n行かねば！」サイラス",
-  "en": ""
+  "en": "\"Deciphered the old family manuscript at last. Seems IT is in Pavel Gardens. I must go!\" -- Cyrus"
  },
  {
   "id": "talk_k/27/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "「家宝の古文書解読に成功。\nパーヴェルにアレがあるらしい。\n行かねば！」サイラス",
-  "en": ""
+  "en": "\"Deciphered the old family manuscript at last. Seems IT is in Pavel Gardens. I must go!\" -- Cyrus"
  },
  {
   "id": "talk_k/27/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "「家宝の古文書解読に成功。\nパーヴェルにアレがあるらしい。\n行かねば！」サイラス",
-  "en": ""
+  "en": "\"Deciphered the old family manuscript at last. Seems IT is in Pavel Gardens. I must go!\" -- Cyrus"
  },
  {
   "id": "talk_k/28/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "「本当はキャラがセンターになるよう画面動かすの」",
-  "en": ""
+  "en": "\"The screen should really scroll to put the characters in the center\""
  },
  {
   "id": "talk_k/28/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "「本当はキャラがセンターになるよう画面動かすの」",
-  "en": ""
+  "en": "\"The screen should really scroll to put the characters in the center\""
  },
  {
   "id": "talk_k/28/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "「動かすんだったら～！」",
-  "en": ""
+  "en": "\"I said it scrolls, okay?!\""
  },
  {
   "id": "talk_k/28/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "「動かすんだったら～！」",
-  "en": ""
+  "en": "\"I said it scrolls, okay?!\""
  },
  {
   "id": "talk_k/28/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "……という訳で\nよろしくお願いします。",
-  "en": ""
+  "en": "...So, that's how it is. I look forward to working with you."
  },
  {
   "id": "talk_k/28/5",
   "head": "{L03}{n21}\n{L02}",
   "jp": "こちらこそ心強いです。\nいやまったく。",
-  "en": ""
+  "en": "Same here. It's a real load off my mind. Really it is."
  },
  {
   "id": "talk_k/28/6",
   "head": "{L35}{n00}\n{L33}",
   "jp": "ん？\n何か決まった？",
-  "en": ""
+  "en": "Huh? Did you two decide something?"
  },
  {
   "id": "talk_k/28/7",
   "head": "{L34}{n00}\n{L33}",
   "jp": "どんな塩梅ですか？",
-  "en": ""
+  "en": "How is it going?"
  },
  {
   "id": "talk_k/28/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やあ！{n29}と{n30}かい。\nサイラスさんと僕が協力して\n飛行機を作ることにしたよ。",
-  "en": ""
+  "en": "Hey, {n29} and {n30}! Cyrus and I are going to team up and build an airplane."
  },
  {
   "id": "talk_k/28/9",
   "head": "{L03}{n21}\n{L02}",
   "jp": "マイルズさんから聞いたよ。\nいや～すごい！！",
-  "en": ""
+  "en": "Miles told me all about it. Man, it's amazing!!"
  },
  {
   "id": "talk_k/28/10",
   "head": "{L03}{n21}\n{L02}",
   "jp": "アルジェス以外に国\nがあるってことにも\nオドロキだったけど",
-  "en": ""
+  "en": "I was surprised enough to hear there are countries outside of Arges..."
  },
  {
   "id": "talk_k/28/11",
   "head": "{L03}{n21}\n{L02}",
   "jp": "そこでは飛行機が\n当たり前のように飛んでるそうじゃないか。",
-  "en": ""
+  "en": "...but he says airplanes fly around there like it's nothing special."
  },
  {
   "id": "talk_k/28/12",
   "head": "{L03}{n21}\n{L02}",
   "jp": "彼が手伝ってくれれば\n飛行機完成も\n夢じゃないね。",
-  "en": ""
+  "en": "With his help, finishing the airplane is no longer just a dream."
  },
  {
   "id": "talk_k/28/13",
   "head": "{L35}{n00}\n{L33}",
   "jp": "強力タッグの誕生ね！",
-  "en": ""
+  "en": "A mighty tag team is born!"
  },
  {
   "id": "talk_k/28/14",
   "head": "{L34}{n00}\n{L33}",
   "jp": "男の友情タッグって感じですね！",
-  "en": ""
+  "en": "It's a tag team of manly friendship!"
  }
 ]

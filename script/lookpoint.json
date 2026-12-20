@@ -2,226 +2,226 @@
  {
   "id": "lookpoint/0/0",
   "jp": "{n00}\n{L33}{L96}光の神像{L33}を乗せた。",
-  "en": ""
+  "en": "{n00}\n{L33}Placed the {L96}Light Idol{L33}."
  },
  {
   "id": "lookpoint/1/0",
   "jp": "{n00}\n{L33}{L96}闇の神像{L33}を乗せた。",
-  "en": ""
+  "en": "{n00}\n{L33}Placed the {L96}Dark Idol{L33}."
  },
  {
   "id": "lookpoint/2/0",
   "jp": "{n00}\n{L33}{L96}火の神像{L33}を乗せた。",
-  "en": ""
+  "en": "{n00}\n{L33}Placed the {L96}Fire Idol{L33}."
  },
  {
   "id": "lookpoint/3/0",
   "jp": "{n00}\n{L33}{L96}水の神像{L33}を乗せた。",
-  "en": ""
+  "en": "{n00}\n{L33}Placed the {L96}Water Idol{L33}."
  },
  {
   "id": "lookpoint/4/0",
   "jp": "{n00}\n{L33}{L96}地の神像{L33}を乗せた。",
-  "en": ""
+  "en": "{n00}\n{L33}Placed the {L96}Earth Idol{L33}."
  },
  {
   "id": "lookpoint/5/0",
   "jp": "{n00}\n{L33}{L96}風の神像{L33}を乗せた。",
-  "en": ""
+  "en": "{n00}\n{L33}Placed the {L96}Wind Idol{L33}."
  },
  {
   "id": "lookpoint/6/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "【Ｚｗｅｉシューティング操作方法】",
-  "en": ""
+  "en": "[Zwei Shooting: How to Play]"
  },
  {
   "id": "lookpoint/6/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "【マウス・カーソルキー】\n自機を移動します。",
-  "en": ""
+  "en": "[Mouse / Cursor keys]\nMove your plane."
  },
  {
   "id": "lookpoint/6/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "【左クリック・Ｓｈｉｆｔキー】\n通常弾を発射します。\nアイテムを取ればパワーアップ！",
-  "en": ""
+  "en": "[Left click / Shift key]\nFire normal shots.\nGrab items to power up!"
  },
  {
   "id": "lookpoint/6/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "【右クリック・Ｚキー】\nプロペラを射出したり戻します。",
-  "en": ""
+  "en": "[Right click / Z key]\nLaunch the propeller or call it back."
  },
  {
   "id": "lookpoint/6/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "プロペラは武器にもなるし、\nなんと弾を防ぐことも可能だ！\n通常弾と上手く使い分けて戦え！",
-  "en": ""
+  "en": "The propeller is a weapon, and it can even block bullets! Switch between it and your normal shots to win!"
  },
  {
   "id": "lookpoint/6/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "【Ｚｗｅｉシューティング操作方法】",
-  "en": ""
+  "en": "[Zwei Shooting: How to Play]"
  },
  {
   "id": "lookpoint/6/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "【マウス・カーソルキー】\n自機を移動します。",
-  "en": ""
+  "en": "[Mouse / Cursor keys]\nMove your plane."
  },
  {
   "id": "lookpoint/6/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "【左クリック・Ｓｈｉｆｔキー】\n通常弾を発射します。\nアイテムを取ればパワーアップ！",
-  "en": ""
+  "en": "[Left click / Shift key]\nFire normal shots.\nGrab items to power up!"
  },
  {
   "id": "lookpoint/6/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "【右クリック・Ｚキー】\nプロペラを射出したり戻します。",
-  "en": ""
+  "en": "[Right click / Z key]\nLaunch the propeller or call it back."
  },
  {
   "id": "lookpoint/6/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "プロペラは武器にもなるし、\nなんと弾を防ぐことも可能だ！\n通常弾と上手く使い分けて戦え！",
-  "en": ""
+  "en": "The propeller is a weapon, and it can even block bullets! Switch between it and your normal shots to win!"
  },
  {
   "id": "lookpoint/7/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "また、来てね。",
-  "en": ""
+  "en": "Come again, okay?"
  },
  {
   "id": "lookpoint/8/0",
   "jp": "{n00}\n{L33}ついて来たいの？",
-  "en": ""
+  "en": "{n00}\n{L33}Do you want to come along?"
  },
  {
   "id": "lookpoint/8/1",
   "jp": "{n00}\n{L33}【連れていく】\n【連れてかない】",
-  "en": ""
+  "en": "{n00}\n{L33}[Bring along]\n[Leave behind]"
  },
  {
   "id": "lookpoint/9/0",
   "jp": "{n00}\n{L33}置いてく？",
-  "en": ""
+  "en": "{n00}\n{L33}Leave your pet here?"
  },
  {
   "id": "lookpoint/9/1",
   "jp": "{n00}\n{L33}【置いていかない】\n【置いていく】",
-  "en": ""
+  "en": "{n00}\n{L33}[Keep along]\n[Leave here]"
  },
  {
   "id": "lookpoint/10/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いつでもおいで。",
-  "en": ""
+  "en": "Drop by any time."
  },
  {
   "id": "lookpoint/11/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "装備品、いる？",
-  "en": ""
+  "en": "Need any gear?"
  },
  {
   "id": "lookpoint/12/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "装備品、いるか？",
-  "en": ""
+  "en": "You need gear?"
  },
  {
   "id": "lookpoint/13/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ありがと。\nまた来てね♪",
-  "en": ""
+  "en": "Thanks. Come again♪"
  },
  {
   "id": "lookpoint/14/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まいどあり。",
-  "en": ""
+  "en": "Thanks a bunch."
  },
  {
   "id": "lookpoint/15/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いらっしゃい。",
-  "en": ""
+  "en": "Welcome."
  },
  {
   "id": "lookpoint/16/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "また来ておくれよ。",
-  "en": ""
+  "en": "Come back soon, now."
  },
  {
   "id": "lookpoint/17/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いらっしゃいませ～。",
-  "en": ""
+  "en": "Welcome, come on in~"
  },
  {
   "id": "lookpoint/18/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いらっしゃい。",
-  "en": ""
+  "en": "Welcome."
  },
  {
   "id": "lookpoint/19/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ぐーすか寝てる。",
-  "en": ""
+  "en": "Out like a light."
  },
  {
   "id": "lookpoint/19/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "先に、神像を返して\n報奨金をゲットしましょ。",
-  "en": ""
+  "en": "Let's return the idols first and score that reward."
  },
  {
   "id": "lookpoint/19/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "寝ているみたいだ…",
-  "en": ""
+  "en": "She seems to be asleep..."
  },
  {
   "id": "lookpoint/19/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "先に、全部の神像を\n神殿の祭壇に返しちゃおう。",
-  "en": ""
+  "en": "Let's put all the idols back on the shrine altar first."
  },
  {
   "id": "lookpoint/19/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "報奨金も忘れないよーに。",
-  "en": ""
+  "en": "And don't forget the reward."
  },
  {
   "id": "lookpoint/20/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "いい服着てるわね～。",
-  "en": ""
+  "en": "Ooh, nice outfit."
  },
  {
   "id": "lookpoint/20/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "でも、所詮は\n骨董品のドレスだわ。",
-  "en": ""
+  "en": "But face it, that dress is an antique."
  },
  {
   "id": "lookpoint/20/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "時代を先取りした\nファッションセンスじゃ\n負けないんだからっ。",
-  "en": ""
+  "en": "I'm miles ahead of the trends. When it comes to fashion sense, I win!"
  },
  {
   "id": "lookpoint/20/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なに、対抗意識燃やしてんの。",
-  "en": ""
+  "en": "Why are you competing with her?"
  },
  {
   "id": "lookpoint/20/4",
@@ -233,89 +233,89 @@
   "id": "lookpoint/20/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ぐっすりと\n寝ているみたいだね…",
-  "en": ""
+  "en": "She looks sound asleep..."
  },
  {
   "id": "lookpoint/20/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（でも、すごくキレイだ…）",
-  "en": ""
+  "en": "(But she's so beautiful...)"
  },
  {
   "id": "lookpoint/20/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（やっぱり…\n伝説の†女姫なのかな？）",
-  "en": ""
+  "en": "(Could she really be... the legendary Priestess Princess?)"
  },
  {
   "id": "lookpoint/20/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "いやらしい。",
-  "en": ""
+  "en": "Pervert."
  },
  {
   "id": "lookpoint/20/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "女の寝顔をじろじろ見るな。",
-  "en": ""
+  "en": "Quit ogling a lady in her sleep."
  },
  {
   "id": "lookpoint/20/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}を起こすので\n慣れてるんですけど…",
-  "en": ""
+  "en": "I wake you up every day, {n29}. I'm used to it by now..."
  },
  {
   "id": "lookpoint/21/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『Ｚｗｅｉシューティング\n………１プレイ・１００ペンネ』\n飛行機を操縦するゲームみたい。",
-  "en": ""
+  "en": "'Zwei Shooting\n......... 100 penne a play'\nLooks like a game where you fly a plane."
  },
  {
   "id": "lookpoint/21/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『Ｚｗｅｉシューティング\n………１プレイ・１００ペンネ』\nなんだか熱そうなゲームだ。",
-  "en": ""
+  "en": "'Zwei Shooting\n......... 100 penne a play'\nThis game looks pretty intense."
  },
  {
   "id": "lookpoint/21/2",
   "jp": "{n00}\n{L33}【遊ぶ（￥１００）】\n【遊ばない】",
-  "en": ""
+  "en": "{n00}\n{L33}[Play (100 penne)]\n[Don't play]"
  },
  {
   "id": "lookpoint/21/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お金が足りない…",
-  "en": ""
+  "en": "Not enough money..."
  },
  {
   "id": "lookpoint/21/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "お金が足りないよ。",
-  "en": ""
+  "en": "We don't have enough money."
  },
  {
   "id": "lookpoint/22/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "っと……",
-  "en": ""
+  "en": "Oh, wait..."
  },
  {
   "id": "lookpoint/22/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今は何も品物が\n無いんだったよ。",
-  "en": ""
+  "en": "I've got nothing in stock right now."
  },
  {
   "id": "lookpoint/23/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "また、来い。",
-  "en": ""
+  "en": "Come again."
  },
  {
   "id": "lookpoint/24/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ありがとう。",
-  "en": ""
+  "en": "Thank you."
  }
 ]

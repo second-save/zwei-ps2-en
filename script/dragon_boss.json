@@ -3,85 +3,85 @@
   "id": "dragon_boss/1/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "礼ヲ言ウゾ。\n小サキ者タチヨ…",
-  "en": ""
+  "en": "You have my thanks, little ones..."
  },
  {
   "id": "dragon_boss/1/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わっ…\n倒したはずなのに！",
-  "en": ""
+  "en": "Whoa... But we beat it!"
  },
  {
   "id": "dragon_boss/1/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "な～によ。\nまだやる気なの？",
-  "en": ""
+  "en": "What, you still want some?"
  },
  {
   "id": "dragon_boss/1/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "争ウツモリハナイ…",
-  "en": ""
+  "en": "I have no wish to fight..."
  },
  {
   "id": "dragon_boss/1/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "未ダ、ワガ同胞タチガ\nコノ地ニ眠ッテイル。",
-  "en": ""
+  "en": "My kin still sleep... in this land."
  },
  {
   "id": "dragon_boss/1/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "願ワクバ、彼ラノ呪縛モ\n解放シテヤッテクレ…",
-  "en": ""
+  "en": "If you would... break the spell that binds them, too..."
  },
  {
   "id": "dragon_boss/1/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "サラバダ、小サキ者タチヨ。",
-  "en": ""
+  "en": "Farewell, little ones."
  },
  {
   "id": "dragon_boss/2/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "小サキ者タチヨ…\nヨクゾ私ヲ打チ負カシタ…",
-  "en": ""
+  "en": "Little ones... You fought well to defeat me..."
  },
  {
   "id": "dragon_boss/2/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やっぱ、\nあんたも喋れるんだ。",
-  "en": ""
+  "en": "Figures. You can talk, too."
  },
  {
   "id": "dragon_boss/2/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "竜は知能が高いって\n聞いたことはあるけど…",
-  "en": ""
+  "en": "I've heard that dragons are very intelligent, but..."
  },
  {
   "id": "dragon_boss/2/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "コノ身ヲ操ラレテ\n７００年アマリ…",
-  "en": ""
+  "en": "For some 700 years... my body was not my own..."
  },
  {
   "id": "dragon_boss/2/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "呪縛ヨリ\n解放シテクレテ感謝スル…",
-  "en": ""
+  "en": "I thank you... for freeing me from the spell..."
  },
  {
   "id": "dragon_boss/2/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "操られていた…？",
-  "en": ""
+  "en": "You were being controlled...?"
  },
  {
   "id": "dragon_boss/2/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どういうことよ？",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "dragon_boss/2/7",
@@ -93,67 +93,67 @@
   "id": "dragon_boss/2/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今ハマダ\n話スベキ時デハナイ…",
-  "en": ""
+  "en": "It is not yet time... to speak of that..."
  },
  {
   "id": "dragon_boss/2/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ドウカ、他ノ同胞タチモ\n救ッテヤッテクレ…",
-  "en": ""
+  "en": "Please... save the rest of my kin as well..."
  },
  {
   "id": "dragon_boss/2/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "オ前タチノ持ツ\nソノ妙ナル輝キデ…",
-  "en": ""
+  "en": "With that wondrous radiance... that you carry..."
  },
  {
   "id": "dragon_boss/3/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "コンナ小サキ者タチガ\n私ヲ呪縛カラ解放スルトハ…",
-  "en": ""
+  "en": "To think that such little ones... would free me from the spell..."
  },
  {
   "id": "dragon_boss/3/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "マッタク驚カセテクレル…",
-  "en": ""
+  "en": "You astonish me..."
  },
  {
   "id": "dragon_boss/3/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、これでも\n修羅場はくぐってるから♪",
-  "en": ""
+  "en": "Well, we've been through a scrape or two♪"
  },
  {
   "id": "dragon_boss/3/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どうやら、あんたも\n操られていたみたいね？",
-  "en": ""
+  "en": "So I take it you were being controlled, too?"
  },
  {
   "id": "dragon_boss/3/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ソノ通リダ…",
-  "en": ""
+  "en": "It is so..."
  },
  {
   "id": "dragon_boss/3/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私タチハ、竜族ノ中デモ\nマダマダ若輩者ニ過ギヌ…",
-  "en": ""
+  "en": "Among dragonkind... we are but younglings still..."
  },
  {
   "id": "dragon_boss/3/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ソコヲ、アノ者ニ\nツケ込マレタノダ…",
-  "en": ""
+  "en": "That one... took advantage of our youth..."
  },
  {
   "id": "dragon_boss/3/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの者って…\nまさか、ひょっとして？",
-  "en": ""
+  "en": "That one...? You don't mean...?"
  },
  {
   "id": "dragon_boss/3/8",
@@ -165,259 +165,259 @@
   "id": "dragon_boss/3/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "残ル同胞ハ一頭ノミ。",
-  "en": ""
+  "en": "Only one of my kin remains."
  },
  {
   "id": "dragon_boss/3/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "小サキ者タチヨ、\nドウカ救ッテヤッテクレ。",
-  "en": ""
+  "en": "Little ones... please, save that one as well."
  },
  {
   "id": "dragon_boss/3/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "アノ者ガ復活シタ時、\n再ビ操ラレル事ガ無イヨウニ…",
-  "en": ""
+  "en": "So that when that one returns... none of us shall be controlled again..."
  },
  {
   "id": "dragon_boss/4/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ナントイウ\nスガスガシイ気分ダ…",
-  "en": ""
+  "en": "Ah... How clear I feel..."
  },
  {
   "id": "dragon_boss/4/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "マルデ、頭ノ中ノ\n霧ガ晴レタヨウナ…",
-  "en": ""
+  "en": "As though a fog... had lifted from my mind..."
  },
  {
   "id": "dragon_boss/4/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えーと…",
-  "en": ""
+  "en": "Let's see..."
  },
  {
   "id": "dragon_boss/4/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱりあなたも\n操られていたんですか？",
-  "en": ""
+  "en": "So you were being controlled as well?"
  },
  {
   "id": "dragon_boss/4/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ソノ通リ…",
-  "en": ""
+  "en": "It is so..."
  },
  {
   "id": "dragon_boss/4/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私タチ４頭ノ竜ヲ\n操ッテイタ者コソ、\n六魔王ノ１人、ヴぇすぱー。",
-  "en": ""
+  "en": "The one who controlled us four dragons... was Vesper, one of the Six Demon Lords."
  },
  {
   "id": "dragon_boss/4/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "私タチハ意志ヲ奪ワレタママ\n女神ト人間タチニ仇ヲナシタ…",
-  "en": ""
+  "en": "Robbed of our will... we did harm to the goddess and to humankind..."
  },
  {
   "id": "dragon_boss/4/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ソシテ†女姫ニ協力スル\n戦士ノ一族ニ倒サレテ、\nコノ地デ眠リニツイタノダ。",
-  "en": ""
+  "en": "Then we fell to a clan of warriors who aided the Priestess Princess... and so we came to sleep in this land."
  },
  {
   "id": "dragon_boss/4/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうだったんですか…",
-  "en": ""
+  "en": "I had no idea..."
  },
  {
   "id": "dragon_boss/4/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "魔法大戦の\n知られざる真実ってやつね。",
-  "en": ""
+  "en": "The untold truth of the Great Sorcery War, huh."
  },
  {
   "id": "dragon_boss/4/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "心セヨ、小サキ者タチヨ…",
-  "en": ""
+  "en": "Take heed, little ones..."
  },
  {
   "id": "dragon_boss/4/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "コノ『あるじぇす』ニハ、\n私タチノ他ニモ、数多クノ\n危険ナ存在ガ封印サレテイル。",
-  "en": ""
+  "en": "We are not all that is sealed here on Arges... There are many other dangerous beings."
  },
  {
   "id": "dragon_boss/4/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "モシ魔王ガ復活スレバ\n再ビ、ソウシタ者ドモガ、\n世界ニ解キ放タレルデアロウ。",
-  "en": ""
+  "en": "Should the Demon Lord return... they, too, will be loosed upon the world once more."
  },
  {
   "id": "dragon_boss/4/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "シカシ…\nオ前タチナラバアルイハ…",
-  "en": ""
+  "en": "And yet... perhaps you two might..."
  },
  {
   "id": "dragon_boss/5/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "飛んで行っちゃった…",
-  "en": ""
+  "en": "It flew away..."
  },
  {
   "id": "dragon_boss/5/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どうやら尻尾を巻いて\n逃げ出したみたいね。",
-  "en": ""
+  "en": "Looks like it turned tail and ran."
  },
  {
   "id": "dragon_boss/5/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "伝説の竜って言っても\n大した事ないじゃん。",
-  "en": ""
+  "en": "Legendary dragon, my foot. That was nothing."
  },
  {
   "id": "dragon_boss/5/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まあ、長いこと眠っていて\n弱っていたみたいだし。",
-  "en": ""
+  "en": "Well, it had been asleep for a long time. I think it was weakened."
  },
  {
   "id": "dragon_boss/5/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "倒せたのは、\n運が良かったかもしれない。",
-  "en": ""
+  "en": "Maybe we were just lucky to beat it."
  },
  {
   "id": "dragon_boss/5/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それよりも…\n他の仲間が眠っているって\n言ってなかったっけ？",
-  "en": ""
+  "en": "More importantly... didn't it say that the rest of its kin are asleep?"
  },
  {
   "id": "dragon_boss/5/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どういう事なんだろう？",
-  "en": ""
+  "en": "I wonder what it meant by that."
  },
  {
   "id": "dragon_boss/5/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どーでもいいじゃん。",
-  "en": ""
+  "en": "Who cares?"
  },
  {
   "id": "dragon_boss/5/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それより、ドラゴンと\n言えばお宝が相場よ。",
-  "en": ""
+  "en": "Forget that. Where there's a dragon, there's treasure."
  },
  {
   "id": "dragon_boss/5/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さっそく、\n奥を探してみましょ♪",
-  "en": ""
+  "en": "Let's go have a look in the back♪"
  },
  {
   "id": "dragon_boss/6/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "また、ワケわかんないこと\n喋って逃げて行ったわね…",
-  "en": ""
+  "en": "Another one that babbles a bunch of nonsense and runs away..."
  },
  {
   "id": "dragon_boss/6/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、まだ他にも\n眠っているドラゴンが\nどこかにいるみたいだね。",
-  "en": ""
+  "en": "But it sounds like there are still more dragons asleep somewhere."
  },
  {
   "id": "dragon_boss/6/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どうしよう、{n29}？",
-  "en": ""
+  "en": "What should we do, {n29}?"
  },
  {
   "id": "dragon_boss/6/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "フッ、決まってるわ。",
-  "en": ""
+  "en": "Heh. Isn't it obvious?"
  },
  {
   "id": "dragon_boss/6/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "片っ端からぶっ倒して\nお宝をゲットしましょ♪",
-  "en": ""
+  "en": "We beat up every last one and grab their treasure♪"
  },
  {
   "id": "dragon_boss/6/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "やっぱりそうなるのね…",
-  "en": ""
+  "en": "I knew you'd say that..."
  },
  {
   "id": "dragon_boss/7/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "詳しい事は判らないけど…",
-  "en": ""
+  "en": "I don't know all the details..."
  },
  {
   "id": "dragon_boss/7/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "どうやらこの件にも、\n悪魔が関わっているのは\n間違いなさそうだね。",
-  "en": ""
+  "en": "But it seems pretty certain that a demon is mixed up in this, too."
  },
  {
   "id": "dragon_boss/7/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "たしかに。",
-  "en": ""
+  "en": "No kidding."
  },
  {
   "id": "dragon_boss/7/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…それにしても、\n思わせぶりな連中よね。",
-  "en": ""
+  "en": "...Still, what's with all the dramatic hints?"
  },
  {
   "id": "dragon_boss/7/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "言いたい事があるなら\nはっきり言えってーの。",
-  "en": ""
+  "en": "If you've got something to say, just SAY it."
  },
  {
   "id": "dragon_boss/7/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "まあ、謎かけとか\n好きな種族みたいだし…",
-  "en": ""
+  "en": "Well, dragons are supposed to be fond of riddles..."
  },
  {
   "id": "dragon_boss/8/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…最後の竜も\n無事に解放されたね。",
-  "en": ""
+  "en": "...And now the last dragon is free, too."
  },
  {
   "id": "dragon_boss/8/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "でも、他にも危険な存在が\n封印されているらしいけど…",
-  "en": ""
+  "en": "But it sounds like there are other dangerous beings sealed here..."
  },
  {
   "id": "dragon_boss/8/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まー、そんなこと\n考えても始まらないって☆",
-  "en": ""
+  "en": "Eh, no use worrying about it☆"
  },
  {
   "id": "dragon_boss/8/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さ、奥の部屋にある\nお宝を確かめに行くわよ！",
-  "en": ""
+  "en": "Come on, let's go check out the treasure in the back room!"
  },
  {
   "id": "dragon_boss/11/0",
@@ -429,60 +429,60 @@
   "id": "dragon_boss/11/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…なにコイツ。",
-  "en": ""
+  "en": "...What's with this thing?"
  },
  {
   "id": "dragon_boss/11/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "さ、さあ…\nモンスターなのかな？",
-  "en": ""
+  "en": "I-I'm not sure... Is it a monster?"
  },
  {
   "id": "dragon_boss/11/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まさか～。",
-  "en": ""
+  "en": "No way~"
  },
  {
   "id": "dragon_boss/11/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "こんなマヌケな顔して\nモンスターって言われても\n困っちゃうわよ。",
-  "en": ""
+  "en": "With a goofy face like that? You can't expect me to call THAT a monster."
  },
  {
   "id": "dragon_boss/11/5",
   "head": "{L03}{n19}\n{L02}",
   "jp": "…くけけっ…",
-  "en": ""
+  "en": "...Keh keh keh..."
  },
  {
   "id": "dragon_boss/11/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "へっ…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "dragon_boss/14/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "んきゃ──っ！！",
-  "en": ""
+  "en": "EEEEEK--!!"
  },
  {
   "id": "dragon_boss/14/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "な、なによコイツ！",
-  "en": ""
+  "en": "Wh-what IS this thing!?"
  },
  {
   "id": "dragon_boss/14/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ど、どうやら…\nかなりの強敵みたいだ。",
-  "en": ""
+  "en": "I-I think... we've got a really strong enemy on our hands."
  },
  {
   "id": "dragon_boss/14/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "気を引き締めて行こう！",
-  "en": ""
+  "en": "Let's stay on our toes!"
  }
 ]

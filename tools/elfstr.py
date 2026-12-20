@@ -94,8 +94,10 @@ def classify(texts):
     return kind
 
 
-# name-entry character tables and on-screen rows: written by tools/build.py, not translated
-ASM = {0x57DC40, 0x57DCC0, 0x57DEC0, 0x57DF40} | set(range(0x5C0272, 0x5C0422, 0x12))
+# not translated: name-entry character tables and on-screen rows (written by tools/build.py), the other kana tables
+# around them, the font18 remap table, and three pieces of binary data
+ASM = {0x57DC40, 0x57DCC0, 0x57DEC0, 0x57DF40, 0x57DD40, 0x57DDC0, 0x57DE40, 0x57E0C0,
+       0x580CC0, 0x592F80, 0x593010, 0x5BDC00} | set(range(0x5C0272, 0x5C0422, 0x12))
 
 
 def scan():
@@ -169,11 +171,12 @@ def plain_markup(t):
 
 
 def plain_encode(en):
-    """English plain markup -> bytes: letters ASCII|0x80, {Lnn} and printf formats in plain ASCII."""
+    """English plain markup -> bytes: letters ASCII|0x80, {Lnn}, printf formats and a final iNNN (give item) in plain ASCII."""
     import script
     out = bytearray()
-    for p in re.split(r'(\{L\d\d\}|%[-0-9.]*[sdcxu]|\n)', en):
+    for p in re.split(r'(\{L\d\d\}|%[-0-9.]*[sdcxu]|\n|i\d{3}$)', en):
         if re.fullmatch(r'\{L\d\d\}', p): out += p[1:-1].encode('ascii')
+        elif re.fullmatch(r'i\d{3}', p): out += p.encode('ascii')
         elif p.startswith('%') and len(p) > 1 or p == '\n': out += p.encode('ascii')
         else:
             for ch in p:
@@ -202,9 +205,9 @@ def extract():
                 out.append(e)
         elif r['kind'] == 'plain':
             # w = width limit in pixels, a guess until measured in-game: the longest Japanese line (20 px per
-            # character) among the strings of the same table (same shape, within 0x400 bytes), at least 6 characters
+            # character) among the strings of the same table (same shape, within 0x400 bytes), at least 7 characters
             near = [longest(refs[b]['text']) for b in plain if abs(b - a) < 0x400 and ('\n' in refs[b]['text']) == ('\n' in r['text'])]
-            out.append({'id': f'elf/{a:06X}', 'jp': plain_markup(r['text']), 'w': min(max(near + [6]), 24) * 20})
+            out.append({'id': f'elf/{a:06X}', 'jp': plain_markup(r['text']), 'w': min(max(near + [7]), 24) * 20})
     for e in out:
         o = old.get(e['id'], {})
         e['en'] = o.get('en', '') if o.get('jp') == e['jp'] else ''

@@ -3,511 +3,511 @@
   "id": "p_sinden/2/0",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姐さぁん。\n誰か来ましたぜ？",
-  "en": ""
+  "en": "Bo-oss. Looks like we got company."
  },
  {
   "id": "p_sinden/2/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こんな場所に\n子供がやって来るとは…",
-  "en": ""
+  "en": "Well, now. Kids, in a place like this..."
  },
  {
   "id": "p_sinden/3/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あんたたち\nプック村の子供たちかい？",
-  "en": ""
+  "en": "You two from Puck Village, kids?"
  },
  {
   "id": "p_sinden/3/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "確かにそうですけど…\n子供っての、やめてください。",
-  "en": ""
+  "en": "Well, yes, we are... But please don't call us kids."
  },
  {
   "id": "p_sinden/3/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボクの名前は{n30}です。",
-  "en": ""
+  "en": "My name is {n30}."
  },
  {
   "id": "p_sinden/3/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたし、{n29}。",
-  "en": ""
+  "en": "I'm {n29}."
  },
  {
   "id": "p_sinden/3/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "オバサンたちって\n宿屋に泊まってた人たちよね。",
-  "en": ""
+  "en": "You're the old lady and the guy who were staying at the inn."
  },
  {
   "id": "p_sinden/3/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "外から来たみたいだけど\nこんなところで何してんの？",
-  "en": ""
+  "en": "You look like you're from outside. What are you doing in a place like this?"
  },
  {
   "id": "p_sinden/4/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あんたたち\nプック村の子供たちかい？",
-  "en": ""
+  "en": "You two from Puck Village, kids?"
  },
  {
   "id": "p_sinden/4/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "確かにそうですけど…\n子供っての、やめてください。",
-  "en": ""
+  "en": "Well, yes, we are... But please don't call us kids."
  },
  {
   "id": "p_sinden/4/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボクの名前は{n30}です。",
-  "en": ""
+  "en": "My name is {n30}."
  },
  {
   "id": "p_sinden/4/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "オバサンこそ、見ない顔だけど\nこんなところで何してんの？",
-  "en": ""
+  "en": "I haven't seen YOU around before, old lady. What are you doing in a place like this?"
  },
  {
   "id": "p_sinden/5/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "オ…オバサン…？",
-  "en": ""
+  "en": "O-old... lady...?"
  },
  {
   "id": "p_sinden/5/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}…ちょっと。",
-  "en": ""
+  "en": "{n29}... Hey, now."
  },
  {
   "id": "p_sinden/5/2",
   "head": "{L03}{n21}\n{L02}",
   "jp": "やいやい、このガキ！\n姐さんに失礼なこと言うな！",
-  "en": ""
+  "en": "Hey, brat! Don't you talk to the Boss like that!"
  },
  {
   "id": "p_sinden/5/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "こう見えても、姐さんは\nまだ２５才なんだからなっ！",
-  "en": ""
+  "en": "She may not look it, but the Boss is still only 25, got it?!"
  },
  {
   "id": "p_sinden/5/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こう見えても、は余計だよ。",
-  "en": ""
+  "en": "You could've skipped the \"may not look it\" part."
  },
  {
   "id": "p_sinden/5/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…あたしの名前はナターリャ。\n外から来たトレジャーハンターだ。",
-  "en": ""
+  "en": "...The name's Natalya. I'm a treasure hunter from off the island."
  },
  {
   "id": "p_sinden/5/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こいつはトム。\nあたしの助手ってところかね。",
-  "en": ""
+  "en": "This one's Tom. My assistant, I guess you'd call him."
  },
  {
   "id": "p_sinden/5/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "トレジャーハンター…",
-  "en": ""
+  "en": "A treasure hunter..."
  },
  {
   "id": "p_sinden/5/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "たしかカイトさんが\n昔やってた仕事だっけ？",
-  "en": ""
+  "en": "Isn't that what Kite used to do?"
  },
  {
   "id": "p_sinden/5/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ…カイトは\nあたしの先輩ハンターなんだ。",
-  "en": ""
+  "en": "Yeah... Kite was hunting long before I ever got started."
  },
  {
   "id": "p_sinden/5/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "グランヴァレンにいる\nトレジャーハンターの中でも\n１、２を争うスゴ腕だったけど…",
-  "en": ""
+  "en": "He was one of the very best treasure hunters in all of Granvallen..."
  },
  {
   "id": "p_sinden/5/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "子供が出来たからって\n引退しちまうとはねぇ…",
-  "en": ""
+  "en": "And then he goes and retires, just because he's got kids..."
  },
  {
   "id": "p_sinden/5/12",
   "head": "{L03}{n20}\n{L02}",
   "jp": "残念でならないよ。",
-  "en": ""
+  "en": "Such a crying shame."
  },
  {
   "id": "p_sinden/5/13",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姐さん、あんなヤツのこと\nどうだっていいじゃないですか～。",
-  "en": ""
+  "en": "Aw, Boss, who cares about that guy?"
  },
  {
   "id": "p_sinden/5/14",
   "head": "{L03}{n21}\n{L02}",
   "jp": "オレたちは\n伝説のドラゴンを見つけて\n名前を上げてやるんですから！",
-  "en": ""
+  "en": "We're gonna find the legendary dragons and make a name for ourselves!"
  },
  {
   "id": "p_sinden/5/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ドラゴン…？",
-  "en": ""
+  "en": "Dragons...?"
  },
  {
   "id": "p_sinden/5/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…トム。",
-  "en": ""
+  "en": "...Tom."
  },
  {
   "id": "p_sinden/5/17",
   "head": "{L03}{n21}\n{L02}",
   "jp": "…あ…",
-  "en": ""
+  "en": "...Oh..."
  },
  {
   "id": "p_sinden/5/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…とにかく、このあたりは危険だ。\n子供がうろつくような場所じゃない。",
-  "en": ""
+  "en": "...Anyway, it's dangerous around here. This is no place for kids to be wandering about."
  },
  {
   "id": "p_sinden/5/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それに、この先に行っても\n余計なものが邪魔して通れないよ。",
-  "en": ""
+  "en": "Besides, there's no getting through up ahead. Something's in the way."
  },
  {
   "id": "p_sinden/5/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なによ、余計なモノって？",
-  "en": ""
+  "en": "Oh yeah? Something like what?"
  },
  {
   "id": "p_sinden/5/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "機械仕掛けの移動プレートさ。",
-  "en": ""
+  "en": "A moving plate. It runs on clockwork."
  },
  {
   "id": "p_sinden/5/22",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もっとも今は\nピクリとも動かないけどね。",
-  "en": ""
+  "en": "Not that it's budging an inch right now."
  },
  {
   "id": "p_sinden/5/23",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あんたたちじゃ\nビクともしないだろう。",
-  "en": ""
+  "en": "You two wouldn't budge it an inch."
  },
  {
   "id": "p_sinden/5/24",
   "head": "{L03}{n20}\n{L02}",
   "jp": "早く帰った方が身のためだよ。",
-  "en": ""
+  "en": "Run along home. It's for your own good."
  },
  {
   "id": "p_sinden/5/25",
   "head": "{L35}{n29}\n{L33}",
   "jp": "とか言って、あんたたちも\n動かせなかったんでしょ？",
-  "en": ""
+  "en": "Says you. I bet you couldn't move it either, could you?"
  },
  {
   "id": "p_sinden/5/26",
   "head": "{L35}{n29}\n{L33}",
   "jp": "トレジャーハンターなんて\nただのハッタリなんじゃない？",
-  "en": ""
+  "en": "Maybe this \"treasure hunter\" stuff is all talk."
  },
  {
   "id": "p_sinden/5/27",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…ぐぬぬ…この小娘……",
-  "en": ""
+  "en": "...Grrr... Why, you little..."
  },
  {
   "id": "p_sinden/5/28",
   "head": "{L03}{n21}\n{L02}",
   "jp": "バ、バカにすんじゃねえ！\nとっくに対策は出来てらぁ！",
-  "en": ""
+  "en": "D-don't you laugh at us! We already know how to deal with it!"
  },
  {
   "id": "p_sinden/5/29",
   "head": "{L03}{n21}\n{L02}",
   "jp": "電池みたいな\n動力が見つかりしだい…",
-  "en": ""
+  "en": "Soon as we find somethin' to power it, like a battery..."
  },
  {
   "id": "p_sinden/5/30",
   "head": "{L03}{n20}\n{L02}",
   "jp": "トム！",
-  "en": ""
+  "en": "TOM!"
  },
  {
   "id": "p_sinden/5/31",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まったく、あんたは\n口が軽すぎるんだよッ！",
-  "en": ""
+  "en": "Honestly, that mouth of yours has no lock on it!"
  },
  {
   "id": "p_sinden/5/32",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それでも男かいッ！\nええッ！？",
-  "en": ""
+  "en": "And you call yourself a man?! Well?!"
  },
  {
   "id": "p_sinden/5/33",
   "head": "{L03}{n21}\n{L02}",
   "jp": "す、すいませぇ～ん…\n姐さぁ～ん…",
-  "en": ""
+  "en": "S-sorryyy... Bo-oss..."
  },
  {
   "id": "p_sinden/5/34",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ったく…",
-  "en": ""
+  "en": "Good grief..."
  },
  {
   "id": "p_sinden/5/35",
   "head": "{L03}{n20}\n{L02}",
   "jp": "とにかく…あんたたち。",
-  "en": ""
+  "en": "Anyway... you two."
  },
  {
   "id": "p_sinden/5/36",
   "head": "{L03}{n20}\n{L02}",
   "jp": "遊びは終わらせて\nさっさと村に帰りな。",
-  "en": ""
+  "en": "Playtime's over. Get yourselves back to the village."
  },
  {
   "id": "p_sinden/5/37",
   "head": "{L03}{n20}\n{L02}",
   "jp": "こいつをくれてやるからさ。",
-  "en": ""
+  "en": "Here, I'll even give you this."
  },
  {
   "id": "p_sinden/6/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "これは『冒険の翼』といってね。",
-  "en": ""
+  "en": "It's called an 'Adventurer's Wing'."
  },
  {
   "id": "p_sinden/6/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "行ったことのある場所に\n一瞬で移動できるっていう\nありがた～い魔法のアイテムさ。",
-  "en": ""
+  "en": "It's a priceless little magic item that whisks you off to any place you've already been."
  },
  {
   "id": "p_sinden/6/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "寄り道しないで帰るんだよ。",
-  "en": ""
+  "en": "Straight home now, you hear? No detours."
  },
  {
   "id": "p_sinden/6/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "あ、姐さ～ん！\n待ってくださいよ～う！",
-  "en": ""
+  "en": "Ah, Bo-oss! Wait for meee!"
  },
  {
   "id": "p_sinden/6/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ふう…\nなんかスゴイ２人組だったね。",
-  "en": ""
+  "en": "Whew... Those two were really something, huh?"
  },
  {
   "id": "p_sinden/6/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "たしかにスゴイわね。",
-  "en": ""
+  "en": "They sure were."
  },
  {
   "id": "p_sinden/6/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "いわゆる\n女王様と下僕ってやつかな？",
-  "en": ""
+  "en": "What do you call that? A queen and her lackey?"
  },
  {
   "id": "p_sinden/6/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "よくわからないけど…\nちょっと違うんじゃないかな。",
-  "en": ""
+  "en": "I'm not really sure... but I don't think that's quite it."
  },
  {
   "id": "p_sinden/6/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…でも、思ったほど\n悪い人たちじゃないみたいだ。",
-  "en": ""
+  "en": "...Still, they don't seem as bad as I thought."
  },
  {
   "id": "p_sinden/6/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "便利なアイテムもくれたし。",
-  "en": ""
+  "en": "They even gave us a handy item."
  },
  {
   "id": "p_sinden/6/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふぅ～ん…",
-  "en": ""
+  "en": "Ohhh, really..."
  },
  {
   "id": "p_sinden/6/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "（…あいかわらず\n年上に弱いわね…）",
-  "en": ""
+  "en": "(...Still a sucker for older women, I see...)"
  },
  {
   "id": "p_sinden/6/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え、なんか言った？",
-  "en": ""
+  "en": "Huh? Did you say something?"
  },
  {
   "id": "p_sinden/6/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "べっつにー。",
-  "en": ""
+  "en": "Nooothing~"
  },
  {
   "id": "p_sinden/6/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほら、神像を捜すんだから\nとっとと先に進むわよっ。",
-  "en": ""
+  "en": "Come on, we've got idols to find. Get a move on!"
  },
  {
   "id": "p_sinden/6/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "う、うん。",
-  "en": ""
+  "en": "O-okay."
  },
  {
   "id": "p_sinden/7/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "まったく、呆れたもんだ。\nあたしの忠告を聞かなかったのか？",
-  "en": ""
+  "en": "Well, I never. Didn't you listen to a word I said?"
  },
  {
   "id": "p_sinden/7/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姐さんの言うとおりだ。\nガキは村で遊んでろっての。",
-  "en": ""
+  "en": "The Boss is right. Brats should stay in the village and play."
  },
  {
   "id": "p_sinden/7/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あなたたちは…",
-  "en": ""
+  "en": "Oh, it's you two..."
  },
  {
   "id": "p_sinden/7/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "年増ハンター・ナターリャと\nその下僕のトム君じゃん。",
-  "en": ""
+  "en": "If it isn't Natalya, the over-the-hill hunter, and her lackey Tom."
  },
  {
   "id": "p_sinden/7/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "誰が年増だっ！",
-  "en": ""
+  "en": "Who's over the hill?!"
  },
  {
   "id": "p_sinden/7/5",
   "head": "{L03}{n21}\n{L02}",
   "jp": "誰が下僕だっ！",
-  "en": ""
+  "en": "Who's a lackey?!"
  },
  {
   "id": "p_sinden/8/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "す、すいません。\n{n29}に悪気はないんです。",
-  "en": ""
+  "en": "I-I'm so sorry. {n29} doesn't mean any harm."
  },
  {
   "id": "p_sinden/8/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ただ、すぐに思ったことを\n口に出しちゃうっていうか…",
-  "en": ""
+  "en": "It's just that whatever she thinks, um, comes right out of her mouth..."
  },
  {
   "id": "p_sinden/8/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ある意味、正直者っていうか…",
-  "en": ""
+  "en": "I suppose you could call it honesty..."
  },
  {
   "id": "p_sinden/8/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…ちょっと、坊や。\nフォローになってないよ。",
-  "en": ""
+  "en": "...Listen, kiddo. You're not helping."
  },
  {
   "id": "p_sinden/8/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "す、すいません！",
-  "en": ""
+  "en": "I-I'm sorry!"
  },
  {
   "id": "p_sinden/8/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "この前も、せっかく\n役に立つアイテムをくれたのに…",
-  "en": ""
+  "en": "And after you gave us such a useful item last time, too..."
  },
  {
   "id": "p_sinden/8/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの時は、どうも\nありがとうございました。",
-  "en": ""
+  "en": "Thank you very much for that."
  },
  {
   "id": "p_sinden/8/7",
   "head": "{L03}{n20}\n{L02}",
   "jp": "気にしなくていいよ。",
-  "en": ""
+  "en": "Don't mention it."
  },
  {
   "id": "p_sinden/8/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "トレジャーハンターだったら\n常備しているアイテムだからね。",
-  "en": ""
+  "en": "No treasure hunter leaves home without a few of those."
  },
  {
   "id": "p_sinden/8/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…しかし、あんた\n{n30}といったかい？",
-  "en": ""
+  "en": "...But you, kid. {n30}, was it?"
  },
  {
   "id": "p_sinden/8/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そこの小娘と違って\nずいぶんと殊勝じゃないか。",
-  "en": ""
+  "en": "You've got some manners, unlike the little missy there."
  },
  {
   "id": "p_sinden/8/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うーん…気に入ったよ。",
-  "en": ""
+  "en": "Hmm... I like you."
  },
  {
   "id": "p_sinden/8/12",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ええっ！？",
-  "en": ""
+  "en": "Whaaat?!"
  },
  {
   "id": "p_sinden/8/13",
@@ -519,1446 +519,1446 @@
   "id": "p_sinden/8/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はは、ありがとうございます。",
-  "en": ""
+  "en": "Ha ha, thank you very much."
  },
  {
   "id": "p_sinden/8/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今回のところは\n坊やに免じて許してやろう。",
-  "en": ""
+  "en": "I'll let it slide this time, for the boy's sake."
  },
  {
   "id": "p_sinden/8/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ、そうだ…\nこの先は行き止まりになっている。",
-  "en": ""
+  "en": "Oh, that's right... It's a dead end up ahead."
  },
  {
   "id": "p_sinden/8/17",
   "head": "{L03}{n20}\n{L02}",
   "jp": "動力を失って停止した\n機械仕掛けの移動プレートさ。",
-  "en": ""
+  "en": "There's a mechanical moving plate, but it's lost its power and stopped dead."
  },
  {
   "id": "p_sinden/8/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "動かしたいんだったら\n大きな電池でも持ってくるんだね。",
-  "en": ""
+  "en": "If you want it moving, you'd better bring along a big battery."
  },
  {
   "id": "p_sinden/8/19",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ちょ、ちょっと姐さん！\n秘密じゃなかったんですか！？",
-  "en": ""
+  "en": "H-hey, Boss! Wasn't that supposed to be a secret?!"
  },
  {
   "id": "p_sinden/8/20",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うるさいねぇ。\nケチケチするんじゃないよ。",
-  "en": ""
+  "en": "Oh, hush. Don't be such a tightwad."
  },
  {
   "id": "p_sinden/8/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それじゃあね。\nまたどこかで会えるといいね。",
-  "en": ""
+  "en": "See you around, you two. Hope we run into each other again."
  },
  {
   "id": "p_sinden/8/22",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ちくしょう…\n姐さんをたぶらかしやがって。",
-  "en": ""
+  "en": "Dammit... Sweet-talkin' the Boss like that..."
  },
  {
   "id": "p_sinden/8/23",
   "head": "{L03}{n21}\n{L02}",
   "jp": "いい気になるんじゃねーぞ！",
-  "en": ""
+  "en": "Don't you go gettin' cocky!"
  },
  {
   "id": "p_sinden/8/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なに、怒ってるんだろう…",
-  "en": ""
+  "en": "What's he so angry about...?"
  },
  {
   "id": "p_sinden/8/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ねえ{n29}。\nボク、何か悪いことしたかな？",
-  "en": ""
+  "en": "Hey, {n29}. Did I do something wrong?"
  },
  {
   "id": "p_sinden/8/26",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…知るか。",
-  "en": ""
+  "en": "...Dunno."
  },
  {
   "id": "p_sinden/8/27",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それぐらい、自分で考えろ。",
-  "en": ""
+  "en": "Figure it out yourself."
  },
  {
   "id": "p_sinden/8/28",
   "head": "{L34}{n30}\n{L33}",
   "jp": "{n29}まで…\nどうして怒ってるのさ～…",
-  "en": ""
+  "en": "Not you too, {n29}... Why are you angry at me?"
  },
  {
   "id": "p_sinden/9/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "誰かいる！",
-  "en": ""
+  "en": "Someone's there!"
  },
  {
   "id": "p_sinden/10/0",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…よく、来たな。",
-  "en": ""
+  "en": "...So, you have come."
  },
  {
   "id": "p_sinden/11/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どちらさま？",
-  "en": ""
+  "en": "And you are?"
  },
  {
   "id": "p_sinden/11/1",
   "head": "{L03}謎の男\n{L02}",
   "jp": "我が名など、\nどうでもいい…",
-  "en": ""
+  "en": "My name is of no importance..."
  },
  {
   "id": "p_sinden/11/2",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}！\nお前たちを待っていたぞ。",
-  "en": ""
+  "en": "{n30}! {n29}! I have been waiting for you!"
  },
  {
   "id": "p_sinden/11/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ど、どうして僕たちの名前を？",
-  "en": ""
+  "en": "H-how do you know our names?"
  },
  {
   "id": "p_sinden/11/4",
   "head": "{L03}謎の男\n{L02}",
   "jp": "それは秘密だ。\nそのほうが盛り上がる。",
-  "en": ""
+  "en": "That is a secret. It's more exciting that way."
  },
  {
   "id": "p_sinden/11/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "はぁ…\nで、なんのために待ってたの？",
-  "en": ""
+  "en": "Uh-huh... And you were waiting for us because...?"
  },
  {
   "id": "p_sinden/11/6",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、頑張るお前たちに\n技を授けてやろうと思ってな。",
-  "en": ""
+  "en": "Mm. You two are working hard, so I thought I would bestow a technique upon you."
  },
  {
   "id": "p_sinden/11/7",
   "head": "{L03}謎の男\n{L02}",
   "jp": "どうだ、覚える気はあるか？",
-  "en": ""
+  "en": "Well? Have you the will to learn it?"
  },
  {
   "id": "p_sinden/11/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え、技？\n（ドキドキ…）",
-  "en": ""
+  "en": "Huh? A technique? (Ba-dump, ba-dump...)"
  },
  {
   "id": "p_sinden/11/9",
   "head": "{L03}謎の男\n{L02}",
   "jp": "そうだ！\nお前たちの戦いは\n過酷なものになるかもしれん。",
-  "en": ""
+  "en": "Indeed! The battles before you may prove harsh!"
  },
  {
   "id": "p_sinden/11/10",
   "head": "{L03}謎の男\n{L02}",
   "jp": "だが、道は長く険しくとも、\n必ずや一筋の光明が闇を切り裂き\nお前たちを照らし出すはずだ。",
-  "en": ""
+  "en": "But though the road be long and steep, a single ray of light shall surely cleave the darkness and shine upon you!"
  },
  {
   "id": "p_sinden/11/11",
   "head": "{L03}謎の男\n{L02}",
   "jp": "しかし、そこに至るには\nお前たち自身の精進が\n必須となるだろう…",
-  "en": ""
+  "en": "Yet to reach that place, you must devote yourselves to your training..."
  },
  {
   "id": "p_sinden/11/12",
   "head": "{L03}謎の男\n{L02}",
   "jp": "自分が編み出した技は\nこの先、必ず役に立つはずだ！",
-  "en": ""
+  "en": "The technique I devised is certain to serve you well in the days ahead!"
  },
  {
   "id": "p_sinden/11/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（じーん…かっこいいかも。）",
-  "en": ""
+  "en": "(Wow... He's actually pretty cool.)"
  },
  {
   "id": "p_sinden/11/14",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今一度、問おう！\n我が技を会得する覚悟はあるか？",
-  "en": ""
+  "en": "I ask you once more! Are you prepared to master my technique?"
  },
  {
   "id": "p_sinden/11/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ、是非お願いします！\n師匠っ！",
-  "en": ""
+  "en": "Yes! Please teach me, Master!"
  },
  {
   "id": "p_sinden/11/16",
   "head": "{L03}謎の男\n{L02}",
   "jp": "その意気やよーしっっ！",
-  "en": ""
+  "en": "THAT'S the spirit!!"
  },
  {
   "id": "p_sinden/11/17",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ったく…\nこーいうノリに弱いんだから。",
-  "en": ""
+  "en": "Geez... He's such a sucker for this stuff."
  },
  {
   "id": "p_sinden/11/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（よーしっ、どんな特訓でも\n乗り越えてやるぞ！）",
-  "en": ""
+  "en": "(All right! No matter how tough the training is, I'll get through it!)"
  },
  {
   "id": "p_sinden/11/19",
   "head": "{L03}謎の男\n{L02}",
   "jp": "では、少しの間でいいから\n眼を閉じてみろ。",
-  "en": ""
+  "en": "Then close your eyes. Just for a moment will do."
  },
  {
   "id": "p_sinden/11/20",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ！",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "p_sinden/11/21",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "p_sinden/11/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（す、すごい気だ！\nワクワク…）",
-  "en": ""
+  "en": "(Wh-what incredible energy! I can't wait...)"
  },
  {
   "id": "p_sinden/11/23",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "p_sinden/11/24",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "p_sinden/11/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え、えっ？\nもう、おしまい？",
-  "en": ""
+  "en": "Huh? Wh-what? That's it?"
  },
  {
   "id": "p_sinden/11/26",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、お手軽でいいだろ。",
-  "en": ""
+  "en": "Mm. Nice and easy, right?"
  },
  {
   "id": "p_sinden/11/27",
   "head": "{L03}謎の男\n{L02}",
   "jp": "授けたのは、\n名づけて百式天眼・改。",
-  "en": ""
+  "en": "I have bestowed upon you the Hundred-Form Heavenly Eye, Mark II!"
  },
  {
   "id": "p_sinden/11/28",
   "head": "{L03}謎の男\n{L02}",
   "jp": "おのれの近くにうごめく\n敵の気配を確実に察知できる\nナイスな技だ。",
-  "en": ""
+  "en": "With it, you can unfailingly sense any enemy that stirs nearby. It's a pretty nifty technique."
  },
  {
   "id": "p_sinden/11/29",
   "head": "{L03}謎の男\n{L02}",
   "jp": "便利だろ？",
-  "en": ""
+  "en": "Handy, huh?"
  },
  {
   "id": "p_sinden/11/30",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わお、ラッキー㈱",
-  "en": ""
+  "en": "Ooh, lucky us㈱"
  },
  {
   "id": "p_sinden/11/31",
   "head": "{L03}謎の男\n{L02}",
   "jp": "何だ、{n30}。\n不服そうだな。",
-  "en": ""
+  "en": "What is it, {n30}? You look dissatisfied."
  },
  {
   "id": "p_sinden/11/32",
   "head": "{L34}{n30}\n{L33}",
   "jp": "い、いえ、べつに…\nどうも、ありがとうございます。",
-  "en": ""
+  "en": "N-no, not at all... Um, thank you very much."
  },
  {
   "id": "p_sinden/11/33",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむうむ、今後も精進しろよ。\nいつでも見守っているぞ。\nじゃあな。",
-  "en": ""
+  "en": "Good, good. Keep up your training. I shall always be watching over you. See ya."
  },
  {
   "id": "p_sinden/12/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あなたは…師匠！",
-  "en": ""
+  "en": "Oh, it's you... Master!"
  },
  {
   "id": "p_sinden/12/1",
   "head": "{L03}謎の男\n{L02}",
   "jp": "神像集めは進んでいるか？",
-  "en": ""
+  "en": "Is your search for the idols going well?"
  },
  {
   "id": "p_sinden/12/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ど、どうして、そんなコトまで\n知っているんですか？",
-  "en": ""
+  "en": "H-how do you know about that, too?"
  },
  {
   "id": "p_sinden/12/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ひょっとして\nわたしの追っかけ？",
-  "en": ""
+  "en": "Are you, like, a fan of mine or something?"
  },
  {
   "id": "p_sinden/12/4",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はっはっはっ。\nそれほど暇じゃない。",
-  "en": ""
+  "en": "Ha ha ha. I do not have that much free time."
  },
  {
   "id": "p_sinden/12/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "むかっ。",
-  "en": ""
+  "en": "Grr."
  },
  {
   "id": "p_sinden/12/6",
   "head": "{L03}謎の男\n{L02}",
   "jp": "一応、これは自分の任務の１つだな。",
-  "en": ""
+  "en": "I suppose you could call this one of my duties."
  },
  {
   "id": "p_sinden/12/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（…任務？）",
-  "en": ""
+  "en": "(...Duties?)"
  },
  {
   "id": "p_sinden/12/8",
   "head": "{L03}謎の男\n{L02}",
   "jp": "さて、今日も頑張るお前たちに\n技を授けにきた。",
-  "en": ""
+  "en": "Now then. You have been working hard again, so I have come to bestow another technique!"
  },
  {
   "id": "p_sinden/12/9",
   "head": "{L03}謎の男\n{L02}",
   "jp": "さぁ！！\nさっそく目を閉じるがいい！",
-  "en": ""
+  "en": "Come!! Close your eyes at once!"
  },
  {
   "id": "p_sinden/12/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あの…ちょっといいですか？",
-  "en": ""
+  "en": "U-um... Could I ask you something first?"
  },
  {
   "id": "p_sinden/12/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠は、技って\nどうやって身につけたんですか？",
-  "en": ""
+  "en": "How did you learn your techniques, Master?"
  },
  {
   "id": "p_sinden/12/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "特訓とか、修行とか…\nそれともボクたちのように…",
-  "en": ""
+  "en": "Was it special training, or ascetic discipline... or was it the way we do it?"
  },
  {
   "id": "p_sinden/12/13",
   "head": "{L03}謎の男\n{L02}",
   "jp": "自分か？\n自分は修行して覚えたぞ。",
-  "en": ""
+  "en": "Me? I learned mine by training."
  },
  {
   "id": "p_sinden/12/14",
   "head": "{L03}謎の男\n{L02}",
   "jp": "何だ、{n30}。\n修行がしたいのか？",
-  "en": ""
+  "en": "What's this, {n30}? Do you wish to train?"
  },
  {
   "id": "p_sinden/12/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はっ、はい！",
-  "en": ""
+  "en": "Y-yes, sir!"
  },
  {
   "id": "p_sinden/12/16",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今時、殊勝というか奇特な奴だな…",
-  "en": ""
+  "en": "How admirable. Or just plain odd, in this day and age..."
  },
  {
   "id": "p_sinden/12/17",
   "head": "{L03}謎の男\n{L02}",
   "jp": "よかろう！\nでは、特別に修行をつけてやるっ！",
-  "en": ""
+  "en": "Very well! I shall make an exception and train you myself!"
  },
  {
   "id": "p_sinden/12/18",
   "head": "{L35}{n29}\n{L33}",
   "jp": "え～、何でわざわざ\nめんどくさいほうを選ぶのよ！",
-  "en": ""
+  "en": "Whaaat? Why would you go and pick the hard way!?"
  },
  {
   "id": "p_sinden/12/19",
   "head": "{L34}{n30}\n{L33}",
   "jp": "だ、だって、\nそのほうが達成感あって\nウレシイじゃない。",
-  "en": ""
+  "en": "B-but it feels so much more rewarding that way. Wouldn't that be nice?"
  },
  {
   "id": "p_sinden/12/20",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ちなみに…",
-  "en": ""
+  "en": "By the way..."
  },
  {
   "id": "p_sinden/12/21",
   "head": "{L03}謎の男\n{L02}",
   "jp": "修行で覚えると５年はかかるぞ。\nたぶん。",
-  "en": ""
+  "en": "Learning it by training takes 5 years. Probably."
  },
  {
   "id": "p_sinden/12/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "がーん…",
-  "en": ""
+  "en": "Gah..."
  },
  {
   "id": "p_sinden/12/23",
   "head": "{L03}謎の男\n{L02}",
   "jp": "自分もたしか\nそれくらいかかったはずだ。",
-  "en": ""
+  "en": "I believe it took me about that long."
  },
  {
   "id": "p_sinden/12/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "……………",
-  "en": ""
+  "en": "..............."
  },
  {
   "id": "p_sinden/12/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "スミマセン、\nいつも通りでお願いします。",
-  "en": ""
+  "en": "I'm sorry. The usual way, please."
  },
  {
   "id": "p_sinden/12/26",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…そうか。\nまぁ、そのほうがいいかもな。",
-  "en": ""
+  "en": "...I see. Yeah, that's probably for the best."
  },
  {
   "id": "p_sinden/12/27",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…ハンパ者。",
-  "en": ""
+  "en": "...Quitter."
  },
  {
   "id": "p_sinden/12/28",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ご、ごめん。",
-  "en": ""
+  "en": "S-sorry."
  },
  {
   "id": "p_sinden/12/29",
   "head": "{L03}謎の男\n{L02}",
   "jp": "その昔、自分はサボりたい一心で\n楽して技を身につける方法を\n編み出したんだが…",
-  "en": ""
+  "en": "Long ago, I wanted to skip training so badly that I invented an easy way to learn techniques..."
  },
  {
   "id": "p_sinden/12/30",
   "head": "{L03}謎の男\n{L02}",
   "jp": "考えてみたら、\n自分は技を身につけた後なので\n結局楽にはならなかった。",
-  "en": ""
+  "en": "But come to think of it, I had already learned all of mine by then. It didn't save me any work at all."
  },
  {
   "id": "p_sinden/12/31",
   "head": "{L03}謎の男\n{L02}",
   "jp": "懐かしい思い出だ…",
-  "en": ""
+  "en": "Ah, memories..."
  },
  {
   "id": "p_sinden/12/32",
   "head": "{L03}謎の男\n{L02}",
   "jp": "まぁ、その話はいい。\nでは、眼を閉じろ！",
-  "en": ""
+  "en": "Well, enough about that. Now, close your eyes!"
  },
  {
   "id": "p_sinden/12/33",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ！",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "p_sinden/12/34",
   "head": "{L35}{n29}\n{L33}",
   "jp": "へーい。",
-  "en": ""
+  "en": "Fiiine."
  },
  {
   "id": "p_sinden/12/35",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "p_sinden/12/36",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "p_sinden/12/37",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "p_sinden/12/38",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こ、これは…",
-  "en": ""
+  "en": "Th-this is..."
  },
  {
   "id": "p_sinden/12/39",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふーん…\n何か新しい力が\n流れ込んできた気がする。",
-  "en": ""
+  "en": "Hmm... It feels like some kind of new power just flowed into me."
  },
  {
   "id": "p_sinden/12/40",
   "head": "{L03}謎の男\n{L02}",
   "jp": "名づけて王者練極気功！",
-  "en": ""
+  "en": "I call it Sovereign Qi Mastery!"
  },
  {
   "id": "p_sinden/12/41",
   "head": "{L03}謎の男\n{L02}",
   "jp": "おのれの潜在能力を\n引き出す技能といっていい。",
-  "en": ""
+  "en": "You might say it is a skill that draws out your hidden potential."
  },
  {
   "id": "p_sinden/12/42",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今までお前たちはコンボを５つ貯めて\nおまけの一撃を放っていた。",
-  "en": ""
+  "en": "Until now, you built up a combo of 5 and then unleashed a bonus strike."
  },
  {
   "id": "p_sinden/12/43",
   "head": "{L03}謎の男\n{L02}",
   "jp": "しかし、今１０コ貯められるように\nなったはずだ！",
-  "en": ""
+  "en": "But from now on, you can build it all the way to 10!"
  },
  {
   "id": "p_sinden/12/44",
   "head": "{L35}{n29}\n{L33}",
   "jp": "おお。",
-  "en": ""
+  "en": "Ooh."
  },
  {
   "id": "p_sinden/12/45",
   "head": "{L34}{n30}\n{L33}",
   "jp": "１０コまで\n貯めるとどうなるんですか？",
-  "en": ""
+  "en": "What happens when we build it up to 10?"
  },
  {
   "id": "p_sinden/12/46",
   "head": "{L03}謎の男\n{L02}",
   "jp": "より強力で、特殊効果が付加された\n一撃を放てるようになる。",
-  "en": ""
+  "en": "You can unleash a mightier strike that carries a special effect."
  },
  {
   "id": "p_sinden/12/47",
   "head": "{L34}{n30}\n{L33}",
   "jp": "特殊効果？",
-  "en": ""
+  "en": "A special effect?"
  },
  {
   "id": "p_sinden/12/48",
   "head": "{L03}謎の男\n{L02}",
   "jp": "まぁ、使ってみれば分かるハズだ。\nそろそろ自分は行くぞ。",
-  "en": ""
+  "en": "Eh, try it out and you'll see. Anyway, I should get going."
  },
  {
   "id": "p_sinden/12/49",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今後も精進するがいい。\nいつでもお前たちを見守っているぞ。",
-  "en": ""
+  "en": "Continue to train hard! I shall always be watching over you."
  },
  {
   "id": "p_sinden/13/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠！",
-  "en": ""
+  "en": "Master!"
  },
  {
   "id": "p_sinden/13/1",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、元気にやっているようで\n何よりだ。",
-  "en": ""
+  "en": "Mm. I am glad to see you both in good health."
  },
  {
   "id": "p_sinden/13/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠こそ！\nご無沙汰しています！",
-  "en": ""
+  "en": "You too, Master! It's been too long!"
  },
  {
   "id": "p_sinden/13/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うーむ、暑苦しい…",
-  "en": ""
+  "en": "Ugh, it's getting all sweaty and manly in here..."
  },
  {
   "id": "p_sinden/13/4",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今日、教えるのは奥義・双槌飛天㌘。\nお前たちが共同で攻撃できる技だ！",
-  "en": ""
+  "en": "Today I teach you the secret art, Twin Hammer Skyflight. With this, you two can attack together!"
  },
  {
   "id": "p_sinden/13/5",
   "head": "{L03}謎の男\n{L02}",
   "jp": "２人で行動する以上、\n合体技は基本だからな。",
-  "en": ""
+  "en": "If you are going to fight as a pair, a combination attack is a must."
  },
  {
   "id": "p_sinden/13/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "おお。",
-  "en": ""
+  "en": "Ooh."
  },
  {
   "id": "p_sinden/13/7",
   "head": "{L03}謎の男\n{L02}",
   "jp": "よし、さっそく\n目を閉じろ。",
-  "en": ""
+  "en": "Good. Now close your eyes."
  },
  {
   "id": "p_sinden/13/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい！",
-  "en": ""
+  "en": "Yes!"
  },
  {
   "id": "p_sinden/13/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほーい。",
-  "en": ""
+  "en": "Okaaay."
  },
  {
   "id": "p_sinden/13/10",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "p_sinden/13/11",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "p_sinden/13/12",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "p_sinden/13/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "それで\nどうしたらいいんですか？",
-  "en": ""
+  "en": "So, what do we have to do?"
  },
  {
   "id": "p_sinden/13/14",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、まずは２人とも\n両手を腰に添える。",
-  "en": ""
+  "en": "Mm. First, you both place your hands on your hips."
  },
  {
   "id": "p_sinden/13/15",
   "head": "{L03}謎の男\n{L02}",
   "jp": "しかるのちに向かい合って\n互いの腕を組んだあと、\n技の名前を叫ぶのだ！",
-  "en": ""
+  "en": "Then you face each other, link arms, and shout the name of the technique!"
  },
  {
   "id": "p_sinden/13/16",
   "head": "{L03}謎の男\n{L02}",
   "jp": "コホン…",
-  "en": ""
+  "en": "Ahem..."
  },
  {
   "id": "p_sinden/13/17",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…冗談だ。\nきちんと説明しよう。",
-  "en": ""
+  "en": "...I'm joking. Let me explain properly."
  },
  {
   "id": "p_sinden/13/18",
   "head": "{L03}謎の男\n{L02}",
   "jp": "２人で１つのコンボをためると\nこの技がストックされるのだ。",
-  "en": ""
+  "en": "When the two of you build up a single combo together, you put this technique in stock."
  },
  {
   "id": "p_sinden/13/19",
   "head": "{L35}{n29}\n{L33}",
   "jp": "と、言うと？",
-  "en": ""
+  "en": "Meaning?"
  },
  {
   "id": "p_sinden/13/20",
   "head": "{L03}謎の男\n{L02}",
   "jp": "パートナーの攻撃を最低１発含めて\n連続ヒットを５発以上続ければ\nオッケーということだな。",
-  "en": ""
+  "en": "Meaning you land 5 hits or more in a row, and at least 1 of them is your partner's. Then you're all set."
  },
  {
   "id": "p_sinden/13/21",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ちなみに\n攻撃の回数や順番は関係ない。",
-  "en": ""
+  "en": "By the way, it doesn't matter who hits how many times, or in what order."
  },
  {
   "id": "p_sinden/13/22",
   "head": "{L34}{n30}\n{L33}",
   "jp": "なるほど…\nわかりました！",
-  "en": ""
+  "en": "I see... Got it!"
  },
  {
   "id": "p_sinden/13/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ご教示ありがとうございます、\n師匠っ！",
-  "en": ""
+  "en": "Thank you for your guidance, Master!"
  },
  {
   "id": "p_sinden/13/24",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…今回でお前たちには\n自分の持つ全てを授けた！",
-  "en": ""
+  "en": "...With this, I have bestowed upon you all that I possess!"
  },
  {
   "id": "p_sinden/13/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え、そうなんですか？",
-  "en": ""
+  "en": "Oh, really?"
  },
  {
   "id": "p_sinden/13/26",
   "head": "{L03}謎の男\n{L02}",
   "jp": "よって、お前たちは既に\n免許皆伝の身！",
-  "en": ""
+  "en": "Therefore, you have now achieved full mastery!"
  },
  {
   "id": "p_sinden/13/27",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}…\nよく頑張ったな。",
-  "en": ""
+  "en": "{n30}, {n29}... You have worked hard."
  },
  {
   "id": "p_sinden/13/28",
   "head": "{L34}{n30}\n{L33}",
   "jp": "は、はいっ。",
-  "en": ""
+  "en": "Y-yes, sir."
  },
  {
   "id": "p_sinden/13/29",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（あまり頑張った実感\nないんだけどな～。）",
-  "en": ""
+  "en": "(It doesn't really feel like we worked all that hard, though...)"
  },
  {
   "id": "p_sinden/13/30",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、だが今後も精進を忘れるな。",
-  "en": ""
+  "en": "Mm. But do not neglect your training from here on."
  },
  {
   "id": "p_sinden/13/31",
   "head": "{L03}謎の男\n{L02}",
   "jp": "それではな。",
-  "en": ""
+  "en": "Until we meet again."
  },
  {
   "id": "p_sinden/13/32",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠っ、お達者で！",
-  "en": ""
+  "en": "Take care of yourself, Master!"
  },
  {
   "id": "p_sinden/13/33",
   "head": "{L03}謎の男\n{L02}",
   "jp": "…{n30}と{n29}もな。\nいつでもお前たちを\n見守っているぞ。",
-  "en": ""
+  "en": "...You too, {n30} and {n29}. I shall always be watching over you."
  },
  {
   "id": "p_sinden/14/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あなたは…師匠！",
-  "en": ""
+  "en": "It's you... Master!"
  },
  {
   "id": "p_sinden/14/1",
   "head": "{L03}謎の男\n{L02}",
   "jp": "待っていたぞ。\n今日も新しい技を教えよう。",
-  "en": ""
+  "en": "I have been waiting. Today I shall teach you another new technique."
  },
  {
   "id": "p_sinden/14/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠！\nボクたちはすでに\n免許皆伝の身では？",
-  "en": ""
+  "en": "Master! I thought we'd already achieved full mastery?"
  },
  {
   "id": "p_sinden/14/3",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、その通り！",
-  "en": ""
+  "en": "Mm. Indeed you have!"
  },
  {
   "id": "p_sinden/14/4",
   "head": "{L03}謎の男\n{L02}",
   "jp": "今日教えるのは\n{n30}たちではない。",
-  "en": ""
+  "en": "But today's lesson is not for you two, {n30}."
  },
  {
   "id": "p_sinden/14/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "え…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "p_sinden/14/6",
   "head": "{L03}謎の男\n{L02}",
   "jp": "おまえだっ！",
-  "en": ""
+  "en": "It is YOU!"
  },
  {
   "id": "p_sinden/14/7",
   "head": "{L03}{n21}\n{L02}",
   "jp": "みゃ～お。",
-  "en": ""
+  "en": "Meow~"
  },
  {
   "id": "p_sinden/14/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お前って…{n28}？",
-  "en": ""
+  "en": "By 'you', you mean... {n28}?"
  },
  {
   "id": "p_sinden/14/9",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、技を覚えて\nさらに２人の支えとなるがよい。",
-  "en": ""
+  "en": "Mm. Learn this technique, and be an even greater help to these two."
  },
  {
   "id": "p_sinden/14/10",
   "head": "{L03}{n21}\n{L02}",
   "jp": "にゃっ。",
-  "en": ""
+  "en": "Mew."
  },
  {
   "id": "p_sinden/14/11",
   "head": "{L03}謎の男\n{L02}",
   "jp": "いい返事だ…",
-  "en": ""
+  "en": "A fine answer..."
  },
  {
   "id": "p_sinden/14/12",
   "head": "{L03}謎の男\n{L02}",
   "jp": "では、いくぞ！\n目を閉じるがいい！",
-  "en": ""
+  "en": "Then here we go! Close your eyes!"
  },
  {
   "id": "p_sinden/14/13",
   "head": "{L03}{n21}\n{L02}",
   "jp": "みゃん㈱",
-  "en": ""
+  "en": "Mew㈱"
  },
  {
   "id": "p_sinden/14/14",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "p_sinden/14/15",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "p_sinden/14/16",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "p_sinden/14/17",
   "head": "{L03}{n21}\n{L02}",
   "jp": "にゃーお。",
-  "en": ""
+  "en": "Meooow."
  },
  {
   "id": "p_sinden/14/18",
   "head": "{L03}謎の男\n{L02}",
   "jp": "そう、名づけて\n奥義・雷撃爪牙走！",
-  "en": ""
+  "en": "Indeed! I call this secret art Thunderclaw Rush!"
  },
  {
   "id": "p_sinden/14/19",
   "head": "{L03}{n21}\n{L02}",
   "jp": "にゃ～？",
-  "en": ""
+  "en": "Mrow~?"
  },
  {
   "id": "p_sinden/14/20",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、２人がコンボを貯めるとき、\n{n28}も手伝うのだ。",
-  "en": ""
+  "en": "Mm. When these two build up a combo, {n28} will lend a paw."
  },
  {
   "id": "p_sinden/14/21",
   "head": "{L03}謎の男\n{L02}",
   "jp": "３人で１つのコンボを貯めた時\n三位一体にして強大無比の技を\n放つことができよう。",
-  "en": ""
+  "en": "When the 3 of you have built up a single combo, you can unleash the peerless might of a trinity!"
  },
  {
   "id": "p_sinden/14/22",
   "head": "{L03}{n21}\n{L02}",
   "jp": "にゃん。",
-  "en": ""
+  "en": "Mew."
  },
  {
   "id": "p_sinden/14/23",
   "head": "{L03}{n21}\n{L02}",
   "jp": "わんっ！",
-  "en": ""
+  "en": "Arf!"
  },
  {
   "id": "p_sinden/14/24",
   "head": "{L35}{n29}\n{L33}",
   "jp": "お前って…{n28}？",
-  "en": ""
+  "en": "By 'you', you mean... {n28}?"
  },
  {
   "id": "p_sinden/14/25",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、技を覚えて\nさらに２人の支えとなるがよい。",
-  "en": ""
+  "en": "Mm. Learn this technique, and be an even greater help to these two."
  },
  {
   "id": "p_sinden/14/26",
   "head": "{L03}{n21}\n{L02}",
   "jp": "うぉぅっ！",
-  "en": ""
+  "en": "Awoof!"
  },
  {
   "id": "p_sinden/14/27",
   "head": "{L03}謎の男\n{L02}",
   "jp": "いい返事だ…",
-  "en": ""
+  "en": "A fine answer..."
  },
  {
   "id": "p_sinden/14/28",
   "head": "{L03}謎の男\n{L02}",
   "jp": "では、いくぞ！\n目を閉じるがいい！",
-  "en": ""
+  "en": "Then here we go! Close your eyes!"
  },
  {
   "id": "p_sinden/14/29",
   "head": "{L03}{n21}\n{L02}",
   "jp": "おんっ。",
-  "en": ""
+  "en": "Woof."
  },
  {
   "id": "p_sinden/14/30",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ぬ～っ…",
-  "en": ""
+  "en": "Hrrrrm..."
  },
  {
   "id": "p_sinden/14/31",
   "head": "{L03}謎の男\n{L02}",
   "jp": "ハ～ッ！",
-  "en": ""
+  "en": "Hahh--!"
  },
  {
   "id": "p_sinden/14/32",
   "head": "{L03}謎の男\n{L02}",
   "jp": "はい、終わり。\nもういいぞ。",
-  "en": ""
+  "en": "Okay, done. You can open your eyes."
  },
  {
   "id": "p_sinden/14/33",
   "head": "{L03}{n21}\n{L02}",
   "jp": "うぉん。",
-  "en": ""
+  "en": "Wuff."
  },
  {
   "id": "p_sinden/14/34",
   "head": "{L03}謎の男\n{L02}",
   "jp": "そう、名づけて\n奥義・雷撃爪牙走！",
-  "en": ""
+  "en": "Indeed! I call this secret art Thunderclaw Rush!"
  },
  {
   "id": "p_sinden/14/35",
   "head": "{L03}{n21}\n{L02}",
   "jp": "わぉぅ？",
-  "en": ""
+  "en": "Awoo?"
  },
  {
   "id": "p_sinden/14/36",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、２人がコンボを貯めるとき、\n{n28}も手伝うのだ。",
-  "en": ""
+  "en": "Mm. When these two build up a combo, {n28} will lend a paw."
  },
  {
   "id": "p_sinden/14/37",
   "head": "{L03}謎の男\n{L02}",
   "jp": "３人で１つのコンボを貯めた時\n三位一体にして強大無比の技を\n放つことができよう。",
-  "en": ""
+  "en": "When the 3 of you have built up a single combo, you can unleash the peerless might of a trinity!"
  },
  {
   "id": "p_sinden/14/38",
   "head": "{L03}{n21}\n{L02}",
   "jp": "うぉん！",
-  "en": ""
+  "en": "Wuff!"
  },
  {
   "id": "p_sinden/14/39",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、さらに精進するのだぞ。",
-  "en": ""
+  "en": "Mm. Train harder still."
  },
  {
   "id": "p_sinden/14/40",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}、{n28}！\n自分がしてやれるのはここまでだ。",
-  "en": ""
+  "en": "{n30}! {n29}! {n28}! This is all that I can do for you."
  },
  {
   "id": "p_sinden/14/41",
   "head": "{L03}謎の男\n{L02}",
   "jp": "あとはお前たちの力で\n道を切り開け！",
-  "en": ""
+  "en": "Now carve out your path with your own strength!"
  },
  {
   "id": "p_sinden/14/42",
   "head": "{L34}{n30}\n{L33}",
   "jp": "は、はい！\n長い間のご指導、\nありがとうございました！",
-  "en": ""
+  "en": "Y-yes! Thank you very much for teaching us all this time!"
  },
  {
   "id": "p_sinden/14/43",
   "head": "{L03}謎の男\n{L02}",
   "jp": "うむ、それじゃあな。\nお前たちの健闘を祈るぞ。",
-  "en": ""
+  "en": "Mm. Well, see ya. I wish you victory in battle."
  },
  {
   "id": "p_sinden/14/44",
   "head": "{L35}{n29}\n{L33}",
   "jp": "行っちゃった…\n結局何者？",
-  "en": ""
+  "en": "And there he goes... So who WAS that guy?"
  },
  {
   "id": "p_sinden/14/45",
   "head": "{L34}{n30}\n{L33}",
   "jp": "分からないけど、\nきっとまた会える気がするんだ…",
-  "en": ""
+  "en": "I don't know, but I have a feeling we'll see him again..."
  },
  {
   "id": "p_sinden/15/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠！",
-  "en": ""
+  "en": "Master!"
  },
  {
   "id": "p_sinden/15/1",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}…\nお前たちに力を貸す者が\n家にいるはずだ。",
-  "en": ""
+  "en": "{n30}, {n29}... In your house, there should be one who can lend you their strength."
  },
  {
   "id": "p_sinden/15/2",
   "head": "{L03}謎の男\n{L02}",
   "jp": "その者を連れてくるがいい！",
-  "en": ""
+  "en": "Bring that one to me!"
  },
  {
   "id": "p_sinden/15/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えっ、そんな人いたかなぁ…",
-  "en": ""
+  "en": "Huh? Do we have anyone like that...?"
  },
  {
   "id": "p_sinden/16/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "師匠！",
-  "en": ""
+  "en": "Master!"
  },
  {
   "id": "p_sinden/16/1",
   "head": "{L03}謎の男\n{L02}",
   "jp": "{n30}、{n29}…",
-  "en": ""
+  "en": "{n30}, {n29}..."
  },
  {
   "id": "p_sinden/16/2",
   "head": "{L03}謎の男\n{L02}",
   "jp": "このアルジェスには\n冒険を助けてくれる者が\nお前たちを待っている。",
-  "en": ""
+  "en": "Here on Arges, there is one who waits to aid you on your adventure."
  },
  {
   "id": "p_sinden/16/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そ、そうなんですか？",
-  "en": ""
+  "en": "R-really?"
  },
  {
   "id": "p_sinden/16/4",
   "head": "{L03}謎の男\n{L02}",
   "jp": "そうだ。\nヒポリタの丘へ行って見るがいい。",
-  "en": ""
+  "en": "Indeed. Go and look on Hippolyta Hill."
  },
  {
   "id": "p_sinden/16/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "は、はいっ。\n（誰だろう？）",
-  "en": ""
+  "en": "Y-yes, sir. (I wonder who it is?)"
  },
  {
   "id": "p_sinden/17/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あれ…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "p_sinden/17/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "何か落ちてるよ。",
-  "en": ""
+  "en": "There's something on the ground."
  },
  {
   "id": "p_sinden/18/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なーんだ本か。\nつまらん。",
-  "en": ""
+  "en": "Oh, just a book. Boring."
  },
  {
   "id": "p_sinden/18/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "何の本だろう…",
-  "en": ""
+  "en": "I wonder what it's about..."
  },
  {
   "id": "p_sinden/18/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんなところに落ちてるのに\nずいぶん新しいなぁ。",
-  "en": ""
+  "en": "It looks awfully new for something lying around in a place like this."
  },
  {
   "id": "p_sinden/18/3",
   "head": "{L35}{n29}\n{L33}",
   "jp": "エッチな本じゃないでしょうね。",
-  "en": ""
+  "en": "It had better not be a dirty book."
  },
  {
   "id": "p_sinden/18/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}、\nちょっと待った！",
-  "en": ""
+  "en": "{n30}, wait a sec!"
  },
  {
   "id": "p_sinden/19/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わわっ！",
-  "en": ""
+  "en": "Yikes!"
  },
  {
   "id": "p_sinden/19/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ビックリした…\n何かビリッときたよ。",
-  "en": ""
+  "en": "That startled me... It gave me some kind of shock."
  },
  {
   "id": "p_sinden/19/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何かの力が\n封印されてたみたい。",
-  "en": ""
+  "en": "Looks like there was some kind of power sealed in it."
  },
  {
   "id": "p_sinden/19/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "早く言ってよ、もう。",
-  "en": ""
+  "en": "You could have told me sooner."
  },
  {
   "id": "p_sinden/19/4",
   "head": "{L35}{n29}\n{L33}",
   "jp": "で、何の本？",
-  "en": ""
+  "en": "So, what's the book?"
  },
  {
   "id": "p_sinden/19/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えーと、『奥義書』って書いてある。",
-  "en": ""
+  "en": "Let's see... It says 'Book of Secret Arts'."
  },
  {
   "id": "p_sinden/19/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "奥義だって、ワクワク。\n読んでみるね。",
-  "en": ""
+  "en": "Secret arts! I can't wait. Let me read it."
  },
  {
   "id": "p_sinden/19/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『拝啓、{n30}と{n29}へ』",
-  "en": ""
+  "en": "'Dear {n30} and {n29}...'"
  },
  {
   "id": "p_sinden/19/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "って、何でわたしたちの\n名前が書いてあるのよ！",
-  "en": ""
+  "en": "Hold on, why are OUR names in there!?"
  },
  {
   "id": "p_sinden/19/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "さ、さぁ。",
-  "en": ""
+  "en": "I-I have no idea."
  },
  {
   "id": "p_sinden/19/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『お前たちは大きな運命の渦へと\n巻き込まれつつある。』",
-  "en": ""
+  "en": "'You are being drawn into the great whirlpool of destiny.'"
  },
  {
   "id": "p_sinden/19/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『この先、今のままでは正直\nつらい戦いになるであろう。』",
-  "en": ""
+  "en": "'Frankly, as you are now, the battles ahead will be hard on you.'"
  },
  {
   "id": "p_sinden/19/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『そこで、我が秘技を託さんと\n筆をとった。』",
-  "en": ""
+  "en": "'I have therefore taken up my pen to entrust you with my secret technique.'"
  },
  {
   "id": "p_sinden/19/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "しかも、ずいぶん\nエラそうな文面ね。",
-  "en": ""
+  "en": "And he's pretty full of himself, too."
  },
  {
   "id": "p_sinden/19/14",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うーん、どことなく誰かの\nしゃべり方に似てるような…",
-  "en": ""
+  "en": "Hmm, it kind of sounds like the way somebody talks..."
  },
  {
   "id": "p_sinden/19/15",
   "head": "{L34}{n30}\n{L33}",
   "jp": "技を教えてくれるって書いてあるけど\nどうしたらいいのかな。",
-  "en": ""
+  "en": "It says it'll teach us a technique, but what are we supposed to do?"
  },
  {
   "id": "p_sinden/19/16",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『本書を手にした時に\n既に我が技を体得しているはずだ。\n以下にその説明を記す。』",
-  "en": ""
+  "en": "'Once you have taken this book in hand, the technique should already be yours. It is explained below.'"
  },
  {
   "id": "p_sinden/19/17",
   "head": "{L35}{n29}\n{L33}",
   "jp": "読むだけでいいってこと？",
-  "en": ""
+  "en": "So all we have to do is read it?"
  },
  {
   "id": "p_sinden/19/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "さっきビリッときたけど\nアレで技を覚えたのかなぁ。",
-  "en": ""
+  "en": "I did feel that shock earlier. Maybe that's how we learned it?"
  },
  {
   "id": "p_sinden/19/19",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うーん…\nで、続きは？",
-  "en": ""
+  "en": "Hmm... So, what else does it say?"
  },
  {
   "id": "p_sinden/20/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "前に落ちてた奥義書と同じね。\n{n30}拾ってみてよ。",
-  "en": ""
+  "en": "It's a Book of Secret Arts, just like the one we found before. Pick it up, {n30}."
  },
  {
   "id": "p_sinden/20/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "また、ビリッとするのかな。\nあの感覚が好きじゃないんだけど…",
-  "en": ""
+  "en": "Is it going to shock me again? I really don't like that feeling..."
  },
  {
   "id": "p_sinden/21/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "や、やっぱりビリッとくるなぁ。\n読んでみるね。",
-  "en": ""
+  "en": "Y-yep, there's the shock. Okay, I'll read it."
  },
  {
   "id": "p_sinden/21/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えーと…",
-  "en": ""
+  "en": "Let's see..."
  },
  {
   "id": "p_sinden/21/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『拝啓、{n30}と{n29}へ\n本書でもお前たちに技を託そう。』",
-  "en": ""
+  "en": "'Dear {n30} and {n29}... In this book, too, I entrust you with a technique.'"
  },
  {
   "id": "p_sinden/22/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は雷撃爪牙走。\n三位一体にして強大無比の技なり。』",
-  "en": ""
+  "en": "'It is called Thunderclaw Rush. A technique of peerless might, in which three become one.'"
  },
  {
   "id": "p_sinden/22/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『この技は、３者の協力が必要。\n３者で１つのコンボを貯めるべし。』",
-  "en": ""
+  "en": "'This technique takes the cooperation of all 3. Build up a single combo together.'"
  },
  {
   "id": "p_sinden/22/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『さすれば必殺の技放つこと\nかなわん。』",
-  "en": ""
+  "en": "'Do so, and you shall unleash a deadly technique.'"
  },
  {
   "id": "p_sinden/23/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は雷撃爪牙走。\n三位一体にして強大無比の技なり。』",
-  "en": ""
+  "en": "'It is called Thunderclaw Rush. A technique of peerless might, in which three become one.'"
  },
  {
   "id": "p_sinden/23/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『体得するには、３者の力が必要。\n３人目となる者を連れてくるべし。』",
-  "en": ""
+  "en": "'To master it takes the strength of 3. Bring with you the one who shall be the third.'"
  },
  {
   "id": "p_sinden/23/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『もし、３者となるものに\n心当たりがなければ、ヒポリタの丘に\nその姿を求めよ。』",
-  "en": ""
+  "en": "'If you know of no one who could be the third, seek that one on Hippolyta Hill.'"
  },
  {
   "id": "p_sinden/23/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、あれ？\n本が消えちゃった…",
-  "en": ""
+  "en": "H-huh? The book disappeared..."
  },
  {
   "id": "p_sinden/23/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "もう１人、仲間つれて\n出直せってコトかな。",
-  "en": ""
+  "en": "I guess it wants us to find one more friend and come back."
  },
  {
   "id": "p_sinden/23/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "え～、めんどくさいなぁ。\nそれにあと１人って誰だろ？",
-  "en": ""
+  "en": "Ugh, what a pain. And who's this third one supposed to be?"
  },
  {
   "id": "p_sinden/24/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は双槌飛天㌘。\n２人が協力することで\n絶大な威力を発揮する技なり。』",
-  "en": ""
+  "en": "'It is called Twin Hammer Skyflight. A technique of tremendous power, born of two working as one.'"
  },
  {
   "id": "p_sinden/24/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『２人で１つのコンボを貯めるべし。\nさすれば、おまけの一撃同様に\nこの技がストックされよう。』",
-  "en": ""
+  "en": "'Build up a single combo together, and this technique will be put in stock, just like a bonus strike.'"
  },
  {
   "id": "p_sinden/25/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は王者練極気功。\n己の潜在能力を高める術なり。』",
-  "en": ""
+  "en": "'It is called Sovereign Qi Mastery. An art that heightens your hidden potential.'"
  },
  {
   "id": "p_sinden/25/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『コンボを１０コ貯めることにより\nより強力な一撃を放つことを\n可能とせん。』",
-  "en": ""
+  "en": "'By building up a combo of 10, you can unleash a mightier strike.'"
  },
  {
   "id": "p_sinden/26/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『技の名は百式天眼・改。\n敵の気配を察知する術なり。』",
-  "en": ""
+  "en": "'It is called the Hundred-Form Heavenly Eye, Mark II. An art for sensing the presence of enemies.'"
  },
  {
   "id": "p_sinden/26/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『精神を糸を紡ぐがごとく集中し、\n己が神経を研ぎ澄ませ。』",
-  "en": ""
+  "en": "'Focus your mind as if you were spinning thread, and hone your every nerve.'"
  },
  {
   "id": "p_sinden/26/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『これを成せば、戦いを有利に\n進めることあいならん。』",
-  "en": ""
+  "en": "'Achieve this, and you shall hold the advantage in battle.'"
  },
  {
   "id": "p_sinden/27/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ホントに使えるように\nなったのかなー。",
-  "en": ""
+  "en": "Can we really use it now?"
  },
  {
   "id": "p_sinden/27/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "後で試してみよう！",
-  "en": ""
+  "en": "Let's try it out later!"
  }
 ]

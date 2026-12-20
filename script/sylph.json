@@ -3,629 +3,629 @@
   "id": "sylph/1/0",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…ここは？\n何だか変わった場所だけど。",
-  "en": ""
+  "en": "...Where are we? This is a strange sort of place."
  },
  {
   "id": "sylph/1/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "む…\n待って、{n30}。",
-  "en": ""
+  "en": "Hm... Wait, {n30}."
  },
  {
   "id": "sylph/1/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "不思議な気配が\n近づいてくる。",
-  "en": ""
+  "en": "Something weird's coming. I can feel it."
  },
  {
   "id": "sylph/1/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああっ、もう！",
-  "en": ""
+  "en": "Oh, for goodness' sake!"
  },
  {
   "id": "sylph/1/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "本当にあの子ったら\n手間がかかるんだからっ！",
-  "en": ""
+  "en": "That girl is such a handful!"
  },
  {
   "id": "sylph/1/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…何アレ？",
-  "en": ""
+  "en": "...What was THAT?"
  },
  {
   "id": "sylph/1/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "人…じゃないよね。",
-  "en": ""
+  "en": "That wasn't... a person, was it?"
  },
  {
   "id": "sylph/1/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "本で見る妖精に\nそっくりだったけど…",
-  "en": ""
+  "en": "She looked just like the fairies in books..."
  },
  {
   "id": "sylph/1/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "も、もしかして本物かな。\n{n29}、どう思う？",
-  "en": ""
+  "en": "C-could she be a real one? What do you think, {n29}?"
  },
  {
   "id": "sylph/1/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うーん…\n追いかけて聞いてみれば\nいいじゃん？",
-  "en": ""
+  "en": "Hmm... Why don't we go after her and ask?"
  },
  {
   "id": "sylph/1/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "よし、じゃあ\nレッツ・ゴー！",
-  "en": ""
+  "en": "All right, then. Let's go!"
  },
  {
   "id": "sylph/2/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ええ、遠くには\n行ってないはずです。",
-  "en": ""
+  "en": "Yes, I don't believe she has gone far."
  },
  {
   "id": "sylph/2/1",
   "head": "{L03}{n21}\n{L02}",
   "jp": "そうですか…",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "sylph/2/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "外はモンスターがいて\n危険だと言っているのに…",
-  "en": ""
+  "en": "I keep telling her there are monsters outside, and that it's dangerous, but..."
  },
  {
   "id": "sylph/2/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今度、族長からも\n言ってやってください！",
-  "en": ""
+  "en": "Please, Chief, you must have a word with her too!"
  },
  {
   "id": "sylph/2/4",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ふふっ。\nエイル、自分の小さかった頃を\n思い出してみて。",
-  "en": ""
+  "en": "Hee hee. Eir, try to remember when you were little yourself."
  },
  {
   "id": "sylph/2/5",
   "head": "{L03}{n21}\n{L02}",
   "jp": "あれくらいの年になると\n外の世界に憧れるものですよ。",
-  "en": ""
+  "en": "At that age, everyone longs for the world outside."
  },
  {
   "id": "sylph/2/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それはそうですが…\nでも！",
-  "en": ""
+  "en": "That may be so, but... still!"
  },
  {
   "id": "sylph/2/7",
   "head": "{L03}{n21}\n{L02}",
   "jp": "わかってるわ。\n帰ってきたら、ここへ来るよう\n伝えてちょうだい。",
-  "en": ""
+  "en": "I know, dear. When she comes back, tell her to come and see me."
  },
  {
   "id": "sylph/2/8",
   "head": "{L03}{n21}\n{L02}",
   "jp": "だから、あまり\n叱りすぎないであげてね。",
-  "en": ""
+  "en": "So please, don't scold her too harshly."
  },
  {
   "id": "sylph/2/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…はい。",
-  "en": ""
+  "en": "...Yes."
  },
  {
   "id": "sylph/2/10",
   "head": "{L03}{n21}\n{L02}",
   "jp": "あら？",
-  "en": ""
+  "en": "Oh?"
  },
  {
   "id": "sylph/2/11",
   "head": "{L03}{n21}\n{L02}",
   "jp": "まあまあ、\n珍しいお客さんね。",
-  "en": ""
+  "en": "My, my. What rare guests."
  },
  {
   "id": "sylph/3/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ひっ、に、人間！？",
-  "en": ""
+  "en": "Eek! H-humans?!"
  },
  {
   "id": "sylph/3/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こ、こんにちは。",
-  "en": ""
+  "en": "H-hello."
  },
  {
   "id": "sylph/3/2",
   "head": "{L03}{n21}\n{L02}",
   "jp": "はい、こんにちわ。",
-  "en": ""
+  "en": "Yes, hello there."
  },
  {
   "id": "sylph/3/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "一体どうやって\nここに…",
-  "en": ""
+  "en": "How in the world did you get here...?"
  },
  {
   "id": "sylph/3/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "森の中を探索していたら\nここにたどり着いたんです。",
-  "en": ""
+  "en": "We were exploring the woods, and we ended up here."
  },
  {
   "id": "sylph/3/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あの、ここは一体…",
-  "en": ""
+  "en": "Um, what is this place...?"
  },
  {
   "id": "sylph/3/6",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ここは、私たち風の妖精、\nシルフが暮らす村よ。",
-  "en": ""
+  "en": "This is the village of the Sylphs, the fairies of the wind."
  },
  {
   "id": "sylph/3/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほえー、\nやっぱり妖精なんだ？",
-  "en": ""
+  "en": "Whoa, so you really ARE fairies?"
  },
  {
   "id": "sylph/3/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "小さい頃、よくママが\n妖精の話をしてくれたじゃん。",
-  "en": ""
+  "en": "Remember how Mom always told us fairy stories when we were little?"
  },
  {
   "id": "sylph/3/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あれもパラディスみたいに\n作り話かと思ってた。",
-  "en": ""
+  "en": "I figured those were made up, just like Paradys."
  },
  {
   "id": "sylph/3/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "う、うん。",
-  "en": ""
+  "en": "O-okay."
  },
  {
   "id": "sylph/3/11",
   "head": "{L34}{n30}\n{L33}",
   "jp": "本当にいたなんて\nじーんとしちゃうなぁ。",
-  "en": ""
+  "en": "To think they're really real... I'm so moved."
  },
  {
   "id": "sylph/3/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "って、パラディスも\n本当にいたんだって！",
-  "en": ""
+  "en": "Wait, Paradys was real too!"
  },
  {
   "id": "sylph/3/13",
   "head": "{L35}{n29}\n{L33}",
   "jp": "へいへい。",
-  "en": ""
+  "en": "Yeah, yeah."
  },
  {
   "id": "sylph/3/14",
   "head": "{L03}{n21}\n{L02}",
   "jp": "私の名前はエンプルフ。\nシルフの族長です。",
-  "en": ""
+  "en": "My name is Empulf. I am the Chief of the Sylphs."
  },
  {
   "id": "sylph/3/15",
   "head": "{L03}{n21}\n{L02}",
   "jp": "こちらにいるのは\nエイルよ。",
-  "en": ""
+  "en": "And this is Eir."
  },
  {
   "id": "sylph/3/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ど、どうも。",
-  "en": ""
+  "en": "H-hello there."
  },
  {
   "id": "sylph/3/17",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ボクは{n30}です。",
-  "en": ""
+  "en": "I'm {n30}."
  },
  {
   "id": "sylph/3/18",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたしは{n29}だよ。\nよろしく。",
-  "en": ""
+  "en": "I'm {n29}. Hiya."
  },
  {
   "id": "sylph/3/19",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ふふ、よろしく。",
-  "en": ""
+  "en": "Heh. A pleasure to meet you."
  },
  {
   "id": "sylph/3/20",
   "head": "{L03}{n21}\n{L02}",
   "jp": "それで、あなたたちは\nどうしてこの森に？",
-  "en": ""
+  "en": "And what brings the two of you to these woods?"
  },
  {
   "id": "sylph/3/21",
   "head": "{L34}{n30}\n{L33}",
   "jp": "僕たち、６つの神像を\n探しているんです。",
-  "en": ""
+  "en": "We're searching for the six idols."
  },
  {
   "id": "sylph/3/22",
   "head": "{L03}{n20}\n{L02}",
   "jp": "…神像？",
-  "en": ""
+  "en": "...Idols?"
  },
  {
   "id": "sylph/3/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい、村の宝なんです。",
-  "en": ""
+  "en": "Yes. They're our village's treasure."
  },
  {
   "id": "sylph/3/24",
   "head": "{L34}{n30}\n{L33}",
   "jp": "見知らぬ男に\n祭壇から盗まれてしまって。",
-  "en": ""
+  "en": "A strange man stole them from the altar."
  },
  {
   "id": "sylph/3/25",
   "head": "{L03}{n21}\n{L02}",
   "jp": "そう…それは大変ね…",
-  "en": ""
+  "en": "I see... How dreadful for you..."
  },
  {
   "id": "sylph/3/26",
   "head": "{L03}{n21}\n{L02}",
   "jp": "男…ですか…残念ですが、\n私には心当たりがありません…",
-  "en": ""
+  "en": "A man, you say... I am sorry, but no one comes to mind..."
  },
  {
   "id": "sylph/3/27",
   "head": "{L03}{n21}\n{L02}",
   "jp": "エイルはどうですか？",
-  "en": ""
+  "en": "What about you, Eir?"
  },
  {
   "id": "sylph/3/28",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いいえ、私も…",
-  "en": ""
+  "en": "No, I haven't seen anyone either..."
  },
  {
   "id": "sylph/3/29",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そうですか…",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "sylph/3/30",
   "head": "{L03}{n21}\n{L02}",
   "jp": "でも、村の宝を取り戻そうなんて\n２人とも若いのに感心だわ。",
-  "en": ""
+  "en": "But to set out after your village's treasure, and at your age... I'm impressed, dears."
  },
  {
   "id": "sylph/3/31",
   "head": "{L03}{n21}\n{L02}",
   "jp": "大変でしょうけど、\n頑張ってくださいね。",
-  "en": ""
+  "en": "It won't be easy, but do keep at it."
  },
  {
   "id": "sylph/3/32",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ、\n頑張ります！",
-  "en": ""
+  "en": "We will! We'll do our best!"
  },
  {
   "id": "sylph/3/33",
   "head": "{L35}{n29}\n{L33}",
   "jp": "くふっ、新しい服のため、\n報奨金のため～。",
-  "en": ""
+  "en": "Eheh. For new clothes! For the reward money~!"
  },
  {
   "id": "sylph/3/34",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n29}さんはやるわよっ㈱",
-  "en": ""
+  "en": "{n29} is ON it!㈱"
  },
  {
   "id": "sylph/3/35",
   "head": "{L03}{n21}\n{L02}",
   "jp": "でも、本当に久しぶりね。\n人間の方がいらっしゃるのは。",
-  "en": ""
+  "en": "My, it really has been a long time since we had a human visitor."
  },
  {
   "id": "sylph/3/36",
   "head": "{L34}{n30}\n{L33}",
   "jp": "昔は人が来ていたんですか。",
-  "en": ""
+  "en": "So people used to come here?"
  },
  {
   "id": "sylph/3/37",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ええ、そういう時もあったわ。\nもう数百年も昔のことだけど。",
-  "en": ""
+  "en": "Oh yes, there was such a time. Though that was several hundred years ago."
  },
  {
   "id": "sylph/3/38",
   "head": "{L35}{n29}\n{L33}",
   "jp": "数百年～っ？",
-  "en": ""
+  "en": "Several HUNDRED years?!"
  },
  {
   "id": "sylph/3/39",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もしかして、族長さんは\nその時から生きてるの？",
-  "en": ""
+  "en": "Wait, were you already alive back then, Chief?"
  },
  {
   "id": "sylph/3/40",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ふふ、そうよ。",
-  "en": ""
+  "en": "Heh. I was indeed."
  },
  {
   "id": "sylph/3/41",
   "head": "{L03}{n21}\n{L02}",
   "jp": "その頃、人と妖精は\nまだ一緒に暮らしていたの。",
-  "en": ""
+  "en": "In those days, humans and fairies still lived side by side."
  },
  {
   "id": "sylph/3/42",
   "head": "{L34}{n30}\n{L33}",
   "jp": "へー、そんな時代が\nあったんですね。",
-  "en": ""
+  "en": "Wow, I never knew there was a time like that."
  },
  {
   "id": "sylph/3/43",
   "head": "{L03}{n21}\n{L02}",
   "jp": "あなたたちがここを訪れたのは\n何かの巡り合わせかも\nしれませんね。",
-  "en": ""
+  "en": "Perhaps it was fate that led the two of you here."
  },
  {
   "id": "sylph/3/44",
   "head": "{L03}{n21}\n{L02}",
   "jp": "大したものはないけど\n立ち寄った時には\nくつろいでいってくださいな。",
-  "en": ""
+  "en": "We haven't much to offer, but whenever you stop by, do make yourselves at home."
  },
  {
   "id": "sylph/3/45",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ。\nありがとうございます！",
-  "en": ""
+  "en": "We will. Thank you very much!"
  },
  {
   "id": "sylph/3/46",
   "head": "{L35}{n29}\n{L33}",
   "jp": "助かるわ。\n森の中歩き回って\nもうヘロヘロ～。",
-  "en": ""
+  "en": "You're a lifesaver. We've been tramping all over these woods, and I'm pooped~"
  },
  {
   "id": "sylph/3/47",
   "head": "{L03}{n21}\n{L02}",
   "jp": "……………",
-  "en": ""
+  "en": "..............."
  },
  {
   "id": "sylph/3/48",
   "head": "{L03}{n21}\n{L02}",
   "jp": "そうだわ、あなたたち\n森の中で私たちの仲間を\n見かけなかったかしら？",
-  "en": ""
+  "en": "Oh, that reminds me. Did you two happen to see one of our people out in the woods?"
  },
  {
   "id": "sylph/3/49",
   "head": "{L34}{n30}\n{L33}",
   "jp": "いえ、見ていませんけど…",
-  "en": ""
+  "en": "No, I'm afraid we didn't..."
  },
  {
   "id": "sylph/3/50",
   "head": "{L03}{n21}\n{L02}",
   "jp": "そう…１人村を\n飛び出してしまった子がいるの。",
-  "en": ""
+  "en": "I see... One of our girls has run away from the village."
  },
  {
   "id": "sylph/3/51",
   "head": "{L03}{n21}\n{L02}",
   "jp": "もし、見かけたら\n戻るよう伝えてくださいね。",
-  "en": ""
+  "en": "If you do come across her, please tell her to come home."
  },
  {
   "id": "sylph/3/52",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、はい。",
-  "en": ""
+  "en": "Oh, okay."
  },
  {
   "id": "sylph/4/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "リップルの危ないところを\n助けてくださったそうですね。",
-  "en": ""
+  "en": "I hear you rescued Ripple when she was in danger."
  },
  {
   "id": "sylph/4/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "本当にありがとう。",
-  "en": ""
+  "en": "Thank you, truly."
  },
  {
   "id": "sylph/4/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "そんな…\n偶然通りかかっただけです。",
-  "en": ""
+  "en": "Oh, no... We just happened to be passing by."
  },
  {
   "id": "sylph/4/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "あの子は、昔から\n夢見がちで思いこむと一直線。",
-  "en": ""
+  "en": "That child has always been a dreamer. Once she gets an idea into her head, there is no stopping her."
  },
  {
   "id": "sylph/4/4",
   "head": "{L03}{n21}\n{L02}",
   "jp": "何かご迷惑を\nおかけしませんでしたか？",
-  "en": ""
+  "en": "I do hope she wasn't any trouble?"
  },
  {
   "id": "sylph/4/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "大丈夫。\nちゃんと言って聞かせたわ。",
-  "en": ""
+  "en": "It's fine. I had a good talk with her."
  },
  {
   "id": "sylph/4/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "{n30}はやめとけって。",
-  "en": ""
+  "en": "Told her she can do better than {n30}."
  },
  {
   "id": "sylph/4/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あは、あはは…",
-  "en": ""
+  "en": "Aha... ahaha..."
  },
  {
   "id": "sylph/4/8",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それはそうと、あなたたちに\n渡したいものがあります。",
-  "en": ""
+  "en": "Now then, dears, there is something I would like you to have."
  },
  {
   "id": "sylph/4/9",
   "head": "{L03}{n20}\n{L02}",
   "jp": "エイル、お渡しして。",
-  "en": ""
+  "en": "Eir, if you would."
  },
  {
   "id": "sylph/4/10",
   "head": "{L03}{n21}\n{L02}",
   "jp": "はい。",
-  "en": ""
+  "en": "Yes, sir."
  },
  {
   "id": "sylph/4/11",
   "head": "{L03}{n21}\n{L02}",
   "jp": "どうぞ。",
-  "en": ""
+  "en": "Here you are."
  },
  {
   "id": "sylph/4/12",
   "jp": "{L96}水の鍵{L33}を手に入れた！",
-  "en": ""
+  "en": "Got the {L96}Water Key{L33}!"
  },
  {
   "id": "sylph/4/13",
   "head": "{L34}{n30}\n{L33}",
   "jp": "これは…鍵？",
-  "en": ""
+  "en": "Is this... a key?"
  },
  {
   "id": "sylph/4/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もしかして、宝物の鍵っ！？",
-  "en": ""
+  "en": "Is it the key to a treasure?!"
  },
  {
   "id": "sylph/4/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふふふ。\nそれは自分たちで\n確かめてみてください。",
-  "en": ""
+  "en": "Heh heh. That is for the two of you to find out."
  },
  {
   "id": "sylph/4/16",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも、きっと神像探しに\n役立つと思いますよ。",
-  "en": ""
+  "en": "But I am sure it will help you in your search for the idols."
  },
  {
   "id": "sylph/4/17",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ふーん。\nで、どこで使うものなの？",
-  "en": ""
+  "en": "Huh. So where do we use it?"
  },
  {
   "id": "sylph/4/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それは私にも分かりません。",
-  "en": ""
+  "en": "That, I do not know myself."
  },
  {
   "id": "sylph/4/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でも、アルジェスのどこかに\nその鍵で開く扉があるはずです。",
-  "en": ""
+  "en": "But somewhere on Arges, there should be a door that it opens."
  },
  {
   "id": "sylph/4/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "えー…はっきりしないなぁ。\n何かヒントないの？",
-  "en": ""
+  "en": "Aww... That's pretty vague. Got any hints?"
  },
  {
   "id": "sylph/4/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうね…",
-  "en": ""
+  "en": "Let me see..."
  },
  {
   "id": "sylph/4/22",
   "head": "{L03}{n20}\n{L02}",
   "jp": "このアルジェスには\n私たちシルフを含めて\n妖精が４種族住んでいます。",
-  "en": ""
+  "en": "Four tribes of fairies live here on Arges, we Sylphs among them."
  },
  {
   "id": "sylph/4/23",
   "head": "{L03}{n20}\n{L02}",
   "jp": "その鍵は水の妖精から預かったもの。\nそれだけは、はっきりしています。",
-  "en": ""
+  "en": "That key was entrusted to us by the water fairies. That much I can say for certain."
  },
  {
   "id": "sylph/4/24",
   "head": "{L35}{n29}\n{L33}",
   "jp": "水の妖精かぁ…",
-  "en": ""
+  "en": "Water fairies, huh..."
  },
  {
   "id": "sylph/4/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "預かったものなのに\nもらっちゃっていいんですか？",
-  "en": ""
+  "en": "But if you're keeping it for someone, is it really all right for us to take it?"
  },
  {
   "id": "sylph/4/26",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ええ、あなたたちになら\n役立ててもらえそうです。",
-  "en": ""
+  "en": "Yes. I feel sure you two will put it to good use."
  },
  {
   "id": "sylph/4/27",
   "head": "{L34}{n30}\n{L33}",
   "jp": "わかりました、\nありがとうございます！",
-  "en": ""
+  "en": "All right, then. Thank you very much!"
  },
  {
   "id": "sylph/4/28",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふふ。\nたまには、ここに\n遊びにきてくださいね。",
-  "en": ""
+  "en": "Heh. Do come and visit us from time to time."
  }
 ]
