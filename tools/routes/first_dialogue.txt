@@ -1,4 +1,4 @@
-start wait:3 start wait:9 start wait:4 circle wait:7
+wait:6 start wait:3 start wait:9 start wait:4 circle wait:7
 triangle wait:2 left wait:1 circle wait:5
 triangle wait:2 left wait:1 circle wait:5
 circle wait:5

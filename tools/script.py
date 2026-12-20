@@ -96,15 +96,24 @@ def vis_len(text):
 
 
 def wrap(en, width=WIDTH):
-    """Greedy word wrap; a newline in `en` is a forced break."""
+    """Word wrap into as few lines as possible, of even length; a newline in `en` is a forced break."""
     lines = []
     for para in en.split('\n'):
-        cur, *words = para.split(' ')       # a leading space stays: some lines continue a number the game prints
-        for word in words:
-            if cur and vis_len(cur + ' ' + word) > width:
-                lines.append(cur); cur = word
-            else: cur += ' ' + word
-        lines.append(cur)
+        words = para.split(' '); widths = [vis_len(w) for w in words]; space = vis_len(' ')
+
+        def greedy(limit):
+            out = [[words[0]]]; n = widths[0]           # a leading space stays: some lines continue a number the game prints
+            for word, w in zip(words[1:], widths[1:]):
+                if n and n + space + w > limit: out.append([word]); n = w
+                else: out[-1].append(word); n += space + w
+            return out
+        best = greedy(width)
+        for limit in range(width - 10, width // 3, -10):
+            if len(best) == 1 or max(widths) > limit: break
+            new = greedy(limit)
+            if len(new) > len(best): break
+            best = new
+        lines += [' '.join(l) for l in best]
     return lines
 
 
