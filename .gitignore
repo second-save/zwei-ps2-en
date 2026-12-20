@@ -1,0 +1,19 @@
+rom/
+build/
+work/
+dist/
+release/
+.venv/
+__pycache__/
+.DS_Store
+Zwei (Japan)/
+tools/*/
+!tools/routes/
+!tools/debug/
+!tools/hooks/
+*.iso
+*.bin
+*.cue
+*.p2s
+*.ps2
+*.elf
