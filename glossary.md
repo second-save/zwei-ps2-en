@@ -20,7 +20,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Item-get lines: "Got the X!" Item names are capitalised as in the tables below; elements are Earth, Water, Fire, Wind, Light, Dark, always in that wording.
 - Forms of address: 姐さん -> Boss, 師匠 -> Master, シスター -> Sister, 村長 -> Mayor, 姫 -> Princess, 族長 -> Chief, 長老 -> Elder, オーナー -> Owner. さん/ちゃん/君/様/殿 vanish; 先生 becomes "Doctor" for Peacham and "teacher" for Kite.
 - Boxes: about 45 characters per line, 6 lines at most. English is plain ASCII apart from the marks allowed above.
-- Placeholder glyphs in the dumps: ㈱ = heart mark, † = 巫, ‡ = 綺, ㈹ = 坑, ㌃ = 蘇, 〒 = 璧, ㍑ = 裔, ㌧ = 遥, 〆 = 壺.
+- Placeholder glyphs in the dumps: ㈱ = heart mark, † = 巫, ‡ = 綺, ㈹ = 墟, ㌃ = 甦, 〒 = 璧, ㍑ = 裔, ㌧ = 遥, 〆 = 壺.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
@@ -121,7 +121,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | エスピナ神殿 | Espina Temple | | Official per English guide | Espina Shrine |
 | セルペンティナ | Serpentina | | Flying magic fortress. Official. | Serpentine |
 | 幻の大地 | Mythical Land | | 幻の大地《セルペンティナ》 = Mythical Land Serpentina (official per guide) | Phantom Land |
-| セルプ廃坑 | Serp Mine | | Abandoned mine by the village; 坑 shows as ㈹ (unconfirmed) | Selp Ruins |
+| セルプ廃墟 | Serp Ruins | | Ruins by the village; 墟 shows as ㈹ (confirmed from the font glyph and the area banner) | Serp Mine / Selp Ruins |
 | セルプ門 | Serp Gate | | Its old name (unconfirmed) | |
 | 門 | gate | | 『門』 = 'gate'; Pipiro glosses it as "warp gate" | portal |
 | パーヴェル庭園 | Pavel Gardens | | Water dungeon. Official per English guide | Pavel Garden |

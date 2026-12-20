@@ -96,8 +96,8 @@ The four can be done in any order, so the same scenes exist in several files wit
    tears into her: 500 years of "duty" is an insult to the people she saved, and the modern world will
    pay its debt itself. The woman agrees to show them the way up.
 
-### Act 5 - Serp Mine and Serpentina (selpremains.json 1-9, siro.json)
-1. The abandoned Serp Mine was once the Serp Gate, the only way into the flying fortress Serpentina
+### Act 5 - Serp Ruins and Serpentina (selpremains.json 1-9, siro.json)
+1. The abandoned Serp Ruins was once the Serp Gate, the only way into the flying fortress Serpentina
    (now descended over Arges). The six orbs go into six pillars and the gate opens; the effort
    exhausts the woman. The mysterious man steps in to guard her (see reveals).
 2. Serpentina: snow (Pipiro hates cold), then a view of the round earth. They find the masked man
@@ -111,7 +111,7 @@ The four can be done in any order, so the same scenes exist in several files wit
 
 ### Epilogue - one week later (myhome.json 3-5, mati.json 17, selpremains.json 10-14)
 - Pipiro cooks breakfast for once (her mother's recipes); Pokkle expects rain.
-- At the Serp Mine the three keeper brothers stand their last watch; Paradys and Tiara close the gate.
+- At the Serp Ruins the three keeper brothers stand their last watch; Paradys and Tiara close the gate.
 - Lunch at the kids' house. The couple will build a small house in Puck. Pipiro demands a wedding date
   and waves away "difference in rank": there are no kings or nobles now.
 - Last line: their mission is over, the kids' adventure may have only begun.
@@ -150,7 +150,7 @@ Tiara; only someone like Paradys can use them. Returning them to the altar does 
 
 **SPOILERS - do not give away early**: the mysterious man (謎の男) who teaches skills is **Cyrus**, eldest
 of the three keeper brothers (Cyrus, Philip, Paul). Their clan descends from warriors who fought
-beside Tiara and stayed to watch over Arges. Revealed at the Serp Mine (selpremains.json 9). Villagers
+beside Tiara and stayed to watch over Arges. Revealed at the Serp Ruins (selpremains.json 9). Villagers
 mention "Cyrus" by name earlier (Paul fears his scolding), so never attach that name to the teacher
 before this scene. There are two versions of the scene: one if the kids met him before, one if not.
 
@@ -258,7 +258,7 @@ Their parents remarried each other and have both died; the Sister looks after th
 | sylph.json, wendine.json, salamander.json, norm.json | The four fairy villages |
 | siro.json | Serpentina, final battle, ending scene |
 | society.json | Church meeting and the reward |
-| selpremains.json | Serp Mine: opening the gate, Cyrus, epilogue |
+| selpremains.json | Serp Ruins: opening the gate, Cyrus, epilogue |
 | dragon_boss.json, akuma_boss.json | Optional dragons and Demon Generals |
 | event_boss.json | All boss-room scenes: Corvette, the masked man, idols, orbs |
 | hospital.json | Miles at the clinic |

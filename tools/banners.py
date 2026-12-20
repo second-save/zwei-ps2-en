@@ -13,7 +13,7 @@ FONT = 'fonts/MPLUSRounded1c-Bold.ttf'
 
 # 384x64, 14 frames: the name on a red oval, blurring in and out
 SMALL = {
-    'FIELD01__b_a00': 'Klopp Caverns', 'FIELD01__b_b00': 'Serp Mine', 'FIELD01__b_c00': 'Spiri Labyrinth',
+    'FIELD01__b_a00': 'Klopp Caverns', 'FIELD01__b_b00': 'Serp Ruins', 'FIELD01__b_c00': 'Spiri Labyrinth',
     'FIELD01__b_d00': 'Caiaphas Woods', 'FIELD01__b_f00': 'Pavel Gardens', 'FIELD01__b_g00': 'Espina Temple',
     'FIELD01__b_h00': 'Holy Site Klaproth', 'FIELD01__b_i00': 'Mt. St. Kenopi', 'FIELD01__b_k00': 'Daphne Desert',
     'FIELD01__b_l00': 'Hippolyta Hill', 'FIELD01__b_m00': 'Lake Tripoca', 'FIELD01__b_n00': 'Mysterious Passage',
@@ -301,7 +301,7 @@ def column_gain(L, t, narrow=1.0):
 
 
 def flicker(L):
-    """b10 Serp Mine: columns switched on at random, smeared vertically; the name of the fortress flashes near the end."""
+    """b10 Serp Ruins: columns switched on at random, smeared vertically; the name of the fortress flashes near the end."""
     ink = light(L); done = relight(L, [(0, 'void', 0)]); out = []
     for t, im in enumerate(L.ims):
         if t < 24:
@@ -639,7 +639,7 @@ LARGE = {
     'HAIKYO01__b_h01': ('Holy Site Klaproth', 46, 86, bursts),
     'P_SINDEN01__b_f01': ('Pavel Gardens', 34, 85, rings),
     'SUGI02__b_c13': ('Inside the Ancient Cedar', 26, 85, relight, dict(plan=[(0, 'void', 0)], local=(16, 2.5), wide=2)),
-    'SIRO07__b_b10': ('Serp Mine', 25, 85, flicker),
+    'SIRO07__b_b10': ('Serp Ruins', 25, 85, flicker),
     'E_SINDEN01__b_n01': ('Mysterious Passage', 38, 79, letter_by_letter, {}, dict(cy=50, split=30)),
     'MEIKYU01__b_c01': ('Spiri Labyrinth', 46, 86, spin),
     'MEIKYU05__b_c01': ('Spiri Labyrinth', 46, 86, spin),

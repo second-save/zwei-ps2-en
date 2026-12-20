@@ -3854,7 +3854,7 @@
  {
   "id": "elf/59D8E2/0",
   "jp": "遠くにカヤパの森と\nセルプ廃㈹が見えるよ。",
-  "en": "You can see Caiaphas Woods and the Serp Mine in the distance."
+  "en": "You can see Caiaphas Woods and the Serp Ruins in the distance."
  },
  {
   "id": "elf/59D90C/0",
@@ -16714,13 +16714,13 @@
   "id": "elf/5C44C6",
   "jp": "\nセルプ廃㈹に\n行くわよ。",
   "w": 140,
-  "en": "\nOff to the\nSerp Mine."
+  "en": "\nOff to the\nSerp Ruins."
  },
  {
   "id": "elf/5C44DF",
   "jp": "\nセルプ廃㈹に\n行こう。",
   "w": 140,
-  "en": "\nLet's go to the\nSerp Mine."
+  "en": "\nLet's go to the\nSerp Ruins."
  },
  {
   "id": "elf/5C44F6",
@@ -25107,7 +25107,7 @@
   "id": "elf/5CB98F",
   "jp": "{L01}セルプ廃㈹",
   "w": 300,
-  "en": "{L01}Serp Mine"
+  "en": "{L01}Serp Ruins"
  },
  {
   "id": "elf/5CB99D",
@@ -26925,7 +26925,7 @@
   "id": "elf/5CCE15",
   "jp": "廃・地竜の回廊",
   "w": 220,
-  "en": "Mine: Earth Dragon Corridor"
+  "en": "Ruins: Earth Dragon Corridor"
  },
  {
   "id": "elf/5CCE24",
@@ -29907,7 +29907,7 @@
   "id": "elf/5CEFC8",
   "jp": "廃・地竜の回廊",
   "w": 220,
-  "en": "Mine: Earth Dragon Corridor"
+  "en": "Ruins: Earth Dragon Corridor"
  },
  {
   "id": "elf/5CEFD7",
@@ -34851,7 +34851,7 @@
   "id": "elf/5D353A",
   "jp": "{L01}セルプ廃㈹",
   "w": 240,
-  "en": "{L01}Serp Mine"
+  "en": "{L01}Serp Ruins"
  },
  {
   "id": "elf/5D3548",
