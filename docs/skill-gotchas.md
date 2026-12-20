@@ -8,4 +8,8 @@
 - pipeline.md: plain spaces from `%8d` must stay as wide as a digit in a VWF, else right-aligned numbers slide onto their labels.
 - pipeline.md: trace `strncpy` sizes; fixed record fields cut English silently and no RAM search shows it.
 - graphics.md: replace duplicated images by content hash, not by name + hash: one copy had another file name.
+- pipeline.md: with a VWF, find every copy of the "advance by half the font width" code, not only the one the first test hits:
+  text after a mid-line colour change was misplaced in ~110 lines because the bubble loop was a second copy.
+- platform-ps2: PCSX2's own video capture can be toggled without focus (CGEventPostToPid of its hotkey): clips with sound.
+- publish: ffmpeg's palettegen drops small colour areas; Pillow's MAXCOVERAGE palette keeps them.
 - armips: macro parameters need `@@`.

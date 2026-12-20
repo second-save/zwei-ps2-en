@@ -17,6 +17,10 @@ SET = {
     ('UI', 'StartFullscreen'): 'false',
     ('UI', 'SetupWizardIncomplete'): 'false',
     ('SPU2/Output', 'OutputMuted'): 'true',
+    ('Hotkeys', 'ToggleVideoCapture'): 'Keyboard/F12',   # tools/trailer.py records clips with it
+    ('EmuCore/GS', 'VideoCaptureAutoResolution'): 'true',
+    ('EmuCore/GS', 'OsdShowVideoCapture'): 'false',
+    ('EmuCore/GS', 'OsdMessagesPos'): '0',
     ('AutoUpdater', 'CheckAtStartup'): 'false',
     ('Achievements', 'Enabled'): 'false',
 }

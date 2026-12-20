@@ -61,6 +61,18 @@ def press(p, names, hold=0.12, wait=0.4):
     time.sleep(wait)
 
 
+def record():
+    """Start or stop PCSX2's own video capture (F12, bound by pcsx2_setup.py; files in tools/pcsx2/videos).
+    The key goes to our process only: no focus change, the window can stay covered."""
+    import ctypes
+    cg = ctypes.CDLL('/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics')
+    cg.CGEventCreateKeyboardEvent.restype = ctypes.c_void_p
+    cg.CGEventCreateKeyboardEvent.argtypes = [ctypes.c_void_p, ctypes.c_uint16, ctypes.c_bool]
+    cg.CGEventPostToPid.argtypes = [ctypes.c_int, ctypes.c_void_p]
+    for down in (True, False):
+        cg.CGEventPostToPid(int(open(PIDF).read()), cg.CGEventCreateKeyboardEvent(None, 111, down)); time.sleep(0.08)
+
+
 def _state(p, slot=9):
     for f in glob.glob(os.path.join(SST, f'*.{slot:02d}.p2s')): os.remove(f)
     p.save(slot)

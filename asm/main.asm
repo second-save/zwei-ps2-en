@@ -180,6 +180,20 @@
     b       0x4473E8
     addu    s0, s0, v1
 
+; Its two copies (speech bubbles 0x447470, plain 0x4478E0): s0 = source, s4 = segment buffer, s1 += advance.
+; The advance places what follows a colour change, so a fixed one leaves gaps around every coloured word.
+.macro @segment_adv,@@site,@@next
+    .org @@site
+        andi    a0, a0, 0xff
+        jal     vwf_adv
+        addiu   s0, s0, 1
+        addiu   s4, s4, 1
+        b       @@next
+        addu    s1, s1, v1
+.endmacro
+    @segment_adv 0x447814, 0x447860
+    @segment_adv 0x447BAC, 0x447BF8
+
 ; Text width 0x447C70, default single-byte character: v0 += advance (s3 = current character)
 .org 0x447DE8
     jal     vwf_adv

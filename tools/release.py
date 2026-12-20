@@ -22,5 +22,6 @@ assert p.wait() == 0 and h.hexdigest() == want, 'the patch does not rebuild the 
 out = f'dist/zwei-ps2-en-{version}.zip'
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
     z.write(PATCH, os.path.basename(PATCH))
-    z.writestr('README.md', readme.split('## Build from source')[0])
+    z.writestr('README.md', readme.split('## Build from source')[0].replace(
+        '(docs/media/', '(https://raw.githubusercontent.com/second-save/zwei-ps2-en/main/docs/media/'))
 print(out, os.path.getsize(out), 'bytes, ISO sha1', want)

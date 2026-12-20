@@ -3729,13 +3729,13 @@
   "id": "event_boss/100/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}水の魔宝石{L33}』いただきよ！",
-  "en": "'{L96}Water gem{L33},' come to mama!"
+  "en": "'{L96}Water orb{L33},' come to mama!"
  },
  {
   "id": "event_boss/100/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『{L96}水の魔宝石{L33}』入手だよ！",
-  "en": "We got the '{L96}water gem{L33}'!"
+  "en": "We got the '{L96}water orb{L33}'!"
  },
  {
   "id": "event_boss/100/2",
