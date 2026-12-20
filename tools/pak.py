@@ -15,6 +15,23 @@ def entries(data):
     return out
 
 
+def build(data, repl=None):
+    """Rebuild a pak with some files replaced ({name: bytes}); files follow the table, each aligned to 0x80.
+    With no replacement the result equals `data` for every pak on the disc that has aligned files (tools/check.py)."""
+    repl = repl or {}
+    es = entries(data)
+    missing = set(repl) - {e[0] for e in es}
+    if missing: raise KeyError(f'not in pak: {missing}')
+    out = bytearray(data[:0x10 + len(es) * 0x1C])
+    for i, (name, off, size, extra) in enumerate(es):
+        blob = repl.get(name, data[off:off + size])
+        out += bytes(-len(out) % 0x80)
+        struct.pack_into('<II', out, 0x10 + i * 0x1C + 16, len(out), len(blob))
+        out += blob
+    end = es[-1][1] + es[-1][2]
+    return bytes(out) + (data[end:] if not repl else bytes(-len(out) % 0x800))
+
+
 if __name__ == '__main__':
     data = open(sys.argv[2], 'rb').read()
     for name, off, size, extra in entries(data):

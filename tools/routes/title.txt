@@ -1,0 +1,1 @@
+start wait:3 start wait:9 start wait:4 circle wait:7

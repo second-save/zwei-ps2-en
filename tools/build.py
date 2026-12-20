@@ -1,0 +1,160 @@
+"""Build build/zwei_en.iso from rom/zwei.iso.
+
+The ISO is copied (APFS clone) and patched in place:
+- SLPM_656.63: lead-byte patches + asm/main.asm (armips) + a new segment (code, relocated strings); the grown
+  ELF is written after the last file and its directory record repointed.
+- ZWEI.VCD paks: a rebuilt pak that still fits its padded slot is written in place, a bigger one is appended
+  to the VCD (the last file on the disc) and its table entry repointed.
+
+usage: build.py [--no-iso]     (--no-iso stops after the ELF and paks, for tools/check.py)
+"""
+import hashlib, json, glob, os, struct, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+sys.path.insert(0, 'tools')
+import lzs, pak, vcd, script, vwf
+
+ROM, OUT = 'rom/zwei.iso', 'build/zwei_en.iso'
+ELF_NAME = b'SLPM_656.63;1'
+VCD_NAME = b'ZWEI.VCD;1'
+SECTOR = 2048
+
+# New ELF segment: placed where the heap used to start (end of bss); crt0's SetupHeap is moved up in asm/main.asm.
+SEG_ADDR, SEG_SIZE, SEG_FILE = 0x1B78480, 0x40000, 0x4E1800
+
+# `slti x, c, 0xE0` in every inline "is this a Shift-JIS lead byte" test: 0xE0 -> 0x100, so that 0xA0-0xFF
+# are all single-byte characters. (0x44CD18, the SJIS->JIS converter, keeps its own test.)
+LEAD_SITES = (0x14722C, 0x446FEC, 0x447504, 0x447964, 0x447CE0, 0x44E7F4, 0x44EE34, 0x4E0E14, 0x4E104C, 0x4E271C,
+              0x4E35E4, 0x506B14, 0x13CD5C, 0x13E16C, 0x540004)
+
+
+def check_rom():
+    """SHA-1 of the dump against rom.sha1; the result is cached on (size, mtime)."""
+    want = open('rom.sha1').read().split()[0]
+    st = os.stat(ROM); key = f'{want} {st.st_size} {int(st.st_mtime)}'
+    if os.path.exists('work/rom.ok') and open('work/rom.ok').read() == key: return
+    h = hashlib.sha1()
+    with open(ROM, 'rb') as f:
+        for blk in iter(lambda: f.read(1 << 24), b''): h.update(blk)
+    if h.hexdigest() != want: raise SystemExit(f'{ROM}: sha1 {h.hexdigest()} is not the dump in rom.sha1')
+    open('work/rom.ok', 'w').write(key)
+
+
+def off(addr): return addr - 0x100000 + 0x80
+
+
+def build_elf():
+    elf = bytearray(open('work/iso/SLPM_656.63', 'rb').read())
+    for a in LEAD_SITES:
+        o = off(a)
+        assert elf[o:o + 2] == b'\xe0\x00' and elf[o + 3] & 0xFC == 0x28, hex(a)   # slti rt, rs, 0xe0
+        elf[o:o + 2] = b'\x00\x01'
+    elf += bytes(SEG_FILE - len(elf)) + bytes(SEG_SIZE)
+    ph = 52 + 32                                                             # second program header (empty PT_LOAD)
+    assert struct.unpack_from('<IIIIII', elf, ph)[:3] == (1, 0x4E1600, SEG_ADDR)
+    struct.pack_into('<IIIIIIII', elf, ph, 1, SEG_FILE, SEG_ADDR, SEG_ADDR, SEG_SIZE, SEG_SIZE, 7, 0x10)
+    open('build/SLPM_656.63', 'wb').write(elf)
+    open('build/vwf_widths.bin', 'wb').write(vwf.table())
+    r = subprocess.run(['tools/armips/build/armips', 'asm/main.asm', '-sym', 'build/main.sym',
+                        '-equ', 'SEG_ADDR', str(SEG_ADDR), '-equ', 'SEG_SIZE', str(SEG_SIZE), '-equ', 'SEG_FILE', str(SEG_FILE)],
+                       capture_output=True, text=True)
+    if r.returncode: raise SystemExit('armips failed:\n' + r.stdout + r.stderr)
+    return open('build/SLPM_656.63', 'rb').read()
+
+
+def build_text():
+    """-> ({name.lzs: bytes}, problems)"""
+    speakers = json.load(open('script/speakers.json', encoding='utf-8'))
+    out = {}; problems = []
+    for f in sorted(glob.glob('script/*.json')):
+        name = os.path.basename(f)[:-5]
+        if name == 'speakers': continue
+        entries = json.load(open(f, encoding='utf-8'))
+        if os.environ.get('ZWEI_MARKER'):        # marker build: every segment shows its id and keeps its codes
+            import re
+            for e in entries:
+                e['en'] = f'[{e["id"]}] ' + ''.join(c for c in re.findall(r'\{[A-Za-z]\d+\}', e['jp']) if c[1] != 'L') \
+                          + ' The quick brown fox jumps over the lazy dog.'
+        if not any(e.get('en') for e in entries) and not any(speakers.values()): continue
+        raw = script.build_file(name, entries, speakers, problems)
+        out[name + '.lzs'] = lzs.compress(raw)
+    return out, problems
+
+
+def build_paks(orig):
+    """orig(name) -> original pak bytes. -> {pak name: new bytes}"""
+    out = {}
+    text, problems = build_text()
+    for p in problems: print('script:', p)
+    if problems: raise SystemExit(f'{len(problems)} script problems')
+    if text: out['TEXT.pak'] = pak.build(orig('TEXT.pak'), text)
+    for name in ('FONT.pak', 'boot1.pak', '_boot1.pak'):
+        d = orig(name)
+        fi = next(d[o:o + s] for n, o, s, _ in pak.entries(d) if n == 'font20.fi')
+        out[name] = pak.build(d, {'font20.fi': vwf.patch_font(fi)})   # English glyphs in cells 0xA0-0xFE
+    return out
+
+
+def dir_record(f, name):
+    """-> file offset of the root directory record for `name`."""
+    f.seek(16 * SECTOR + 156); root = f.read(34)
+    lba, size = struct.unpack_from('<I', root, 2)[0], struct.unpack_from('<I', root, 10)[0]
+    f.seek(lba * SECTOR); d = f.read(size)
+    p = d.find(name)
+    assert p >= 33 and d[p - 1] == len(name), name
+    return lba * SECTOR + p - 33
+
+
+def set_record(f, rec, lba=None, size=None):
+    if lba is not None: f.seek(rec + 2); f.write(struct.pack('<I', lba) + struct.pack('>I', lba))
+    if size is not None: f.seek(rec + 10); f.write(struct.pack('<I', size) + struct.pack('>I', size))
+
+
+def build_iso(elf, paks):
+    if os.path.exists(OUT): os.remove(OUT)
+    subprocess.run(['cp', '-c', os.path.realpath(ROM), OUT], check=True)     # APFS clone: no 1.3 GB copy
+    os.chmod(OUT, 0o644)
+    with open(OUT, 'r+b') as f:
+        vrec = dir_record(f, VCD_NAME)
+        f.seek(vrec + 2); vlba = struct.unpack('<I', f.read(4))[0]
+        f.seek(vrec + 10); vsize = struct.unpack('<I', f.read(4))[0]
+        base = vlba * SECTOR
+
+        class Sub:                                                           # the VCD as a file object for vcd.entries
+            def seek(self, p): f.seek(base + p)
+            def read(self, n): return f.read(n)
+        es = {(d, n): (size, padded, o, pos) for d, n, size, padded, o, pos in vcd.entries(Sub())}
+        f.seek(base + 8); data_base = struct.unpack('<I', f.read(4))[0]
+        for name, blob in paks.items():
+            size, padded, o, pos = es[('PAK', name)]
+            if len(blob) <= padded:
+                f.seek(base + o); f.write(blob + bytes(padded - len(blob)))
+                f.seek(base + pos + 32); f.write(struct.pack('<I', len(blob)))
+            else:
+                vsize += -vsize % SECTOR
+                npad = len(blob) + -len(blob) % SECTOR
+                f.seek(base + vsize); f.write(blob + bytes(npad - len(blob)))
+                f.seek(base + pos + 32); f.write(struct.pack('<III', len(blob), npad, vsize - data_base))
+                vsize += npad
+        set_record(f, vrec, size=vsize)
+        elba = vlba + (vsize + SECTOR - 1) // SECTOR
+        f.seek(elba * SECTOR); f.write(elf + bytes(-len(elf) % SECTOR))
+        set_record(f, dir_record(f, ELF_NAME), lba=elba, size=len(elf))
+        total = elba + (len(elf) + SECTOR - 1) // SECTOR + 4
+        f.truncate(total * SECTOR)
+        f.seek(16 * SECTOR + 80); f.write(struct.pack('<I', total) + struct.pack('>I', total))
+
+
+def main():
+    os.makedirs('build', exist_ok=True)
+    check_rom()
+    elf = build_elf()
+    paks = build_paks(lambda n: open(f'work/vcd/PAK/{n}', 'rb').read())
+    if '--no-iso' in sys.argv: return
+    build_iso(elf, paks)
+    print(OUT, os.path.getsize(OUT), 'bytes;', len(paks), 'paks replaced')
+
+
+if __name__ == '__main__':
+    main()
