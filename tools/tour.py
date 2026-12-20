@@ -30,7 +30,8 @@ def sheet(files, out, cols):
 
 def main(a):
     out, opt = a.pop(0), {'--cols': '4'}
-    while a and a[0].startswith('--'): opt[a.pop(0)] = a.pop(0)
+    while a and a[0].startswith('--'):
+        k = a.pop(0); opt[k] = a.pop(0)
     if '--boot' in opt:
         ps2.stop(); ps2.start(opt['--boot'])
     p, files = Pine(), []

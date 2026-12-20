@@ -13,7 +13,7 @@ import hashlib, json, glob, os, struct, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, 'tools')
-import lzs, pak, vcd, script, vwf, elfstr
+import lzs, pak, vcd, script, vwf, elfstr, gfx
 
 ROM, OUT = 'rom/zwei.iso', 'build/zwei_en.iso'
 ELF_NAME = b'SLPM_656.63;1'
@@ -113,18 +113,24 @@ def build_text():
 
 
 def build_paks(orig):
-    """orig(name) -> original pak bytes. -> {pak name: new bytes}"""
+    """orig(name) -> original pak bytes. -> {(VCD folder, file name): new bytes}"""
     out = {}
     text, problems = build_text()
     for p in problems: print('script:', p)
     if problems: raise SystemExit(f'{len(problems)} script problems')
-    if text: out['TEXT.pak'] = pak.build(orig('TEXT.pak'), text)
-    for name in ('FONT.pak', 'boot1.pak', '_boot1.pak'):
-        d = orig(name)
-        fi = {n: d[o:o + s] for n, o, s, _ in pak.entries(d)}
-        new = {'font20.fi': vwf.patch_font(fi['font20.fi'])}
-        if name != 'FONT.pak': new['font18.fi'] = vwf.patch_font(fi['font18.fi'], 18)   # FONT.pak's is an older layout without ASCII cells
-        out[name] = pak.build(d, new)
+    edits = gfx.edits(); names = {n for n, _ in edits}
+    for path in sorted(glob.glob('work/vcd/PAK/*.pak')):     # the same picture often sits in several paks
+        name = os.path.basename(path); d = orig(name); new = {}
+        if name == 'TEXT.pak': new = text
+        for n, o, s, _ in pak.entries(d):
+            blob = d[o:o + s]; b = None
+            if n in names: b = edits.get((n, hashlib.md5(blob).hexdigest()))
+            elif n.endswith('.ags'): b = elfstr.rename_ags(blob)
+            elif name in ('FONT.pak', 'boot1.pak', '_boot1.pak') and n == 'font20.fi': b = vwf.patch_font(blob)
+            elif name in ('boot1.pak', '_boot1.pak') and n == 'font18.fi': b = vwf.patch_font(blob, 18)   # FONT.pak's is an older layout
+            if b and b != blob: new[n] = b
+        if new: out['PAK', name] = pak.build(d, new)
+    for f in glob.glob('build/pss/*.pss'): out['PSS', os.path.basename(f)] = open(f, 'rb').read()
     return out
 
 
@@ -158,8 +164,8 @@ def build_iso(elf, paks):
             def read(self, n): return f.read(n)
         es = {(d, n): (size, padded, o, pos) for d, n, size, padded, o, pos in vcd.entries(Sub())}
         f.seek(base + 8); data_base = struct.unpack('<I', f.read(4))[0]
-        for name, blob in paks.items():
-            size, padded, o, pos = es[('PAK', name)]
+        for key, blob in paks.items():
+            size, padded, o, pos = es[key]
             if len(blob) <= padded:
                 f.seek(base + o); f.write(blob + bytes(padded - len(blob)))
                 f.seek(base + pos + 32); f.write(struct.pack('<I', len(blob)))
@@ -185,7 +191,7 @@ def main():
     paks = build_paks(lambda n: open(f'work/vcd/PAK/{n}', 'rb').read())
     if '--no-iso' in sys.argv: return
     build_iso(elf, paks)
-    print(OUT, os.path.getsize(OUT), 'bytes;', len(paks), 'paks replaced')
+    print(OUT, os.path.getsize(OUT), 'bytes;', len(paks), 'archive files replaced')
 
 
 if __name__ == '__main__':

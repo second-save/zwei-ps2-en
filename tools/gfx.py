@@ -9,7 +9,7 @@ An image is addressed as PAK/name[#index]. Palettes are kept: an edited PNG is m
 usage: gfx.py dump OUTDIR [ext ...]      every unique image -> PNG, with OUTDIR/index.tsv (id, size, paks holding it)
        gfx.py png PAK/name[#n] OUT.png
 """
-import collections, functools, glob, hashlib, os, struct, sys
+import collections, functools, glob, hashlib, os, re, struct, sys
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -167,6 +167,26 @@ def files(exts):
         for n, o, s, _ in pak.entries(d):
             if os.path.splitext(n)[1].lower() in exts:
                 b = d[o:o + s]; out.setdefault(hashlib.md5(b).hexdigest(), (n, b, []))[2].append(p)
+    return out
+
+
+def edits():
+    """The English graphics in gfx/ -> {(file name, md5 of the original file): new bytes}.
+    gfx/png/PAK__name.ext[_n].png   picture n of a file, same size as `dump` writes it
+    gfx/raw/PAK__name.ext           a whole replacement file (.mmv movies)"""
+    out, files_ = {}, {}
+    for f in sorted(glob.glob('gfx/png/*.png')):
+        m = re.fullmatch(r'(\w+?)__(.+?\.\w{3})(?:_(\d+))?\.png', os.path.basename(f))
+        files_.setdefault((m[1], m[2]), []).append((int(m[3] or 0), f))
+    for (p, n), pics in files_.items():
+        old = load(f'{p}/{n}')[0]; buf = bytearray(old)
+        for i, f in pics: pictures(n, old)[i].write(buf, Image.open(f))
+        out[n, hashlib.md5(old).hexdigest()] = bytes(buf)
+    for f in sorted(glob.glob('gfx/raw/*__*')):
+        p, n = os.path.basename(f).split('__')
+        d = open(f'{PAKS}/{p}.pak', 'rb').read()
+        old = next(d[o:o + s] for m, o, s, _ in pak.entries(d) if m == n)
+        out[n, hashlib.md5(old).hexdigest()] = open(f, 'rb').read()
     return out
 
 

@@ -100,9 +100,16 @@ ASM = {0x57DC40, 0x57DCC0, 0x57DEC0, 0x57DF40, 0x57DD40, 0x57DDC0, 0x57DE40, 0x5
        0x580CC0, 0x592F80, 0x593010, 0x5BDC00} | set(range(0x5C0272, 0x5C0422, 0x12))
 
 
+# tables the code reads by position (base, cell size, cells): the English must fit its cell and never moves
+TABLES = [(0x562C50, 0x14, 4), (0x562CC0, 8, 7), (0x562D00, 8, 8), (0x5635C0, 8, 7), (0x5832B0, 0x14, 4), (0x583EB0, 0x20, 7),
+          (0x5840A0, 0x20, 5), (0x584140, 0x10, 2), (0x584160, 0x20, 8), (0x584260, 0x20, 8), (0x5843A0, 0x20, 5),
+          (0x590130, 8, 4), (0x590250, 0x10, 4), (0x5C0265, 0xD, 1)]
+CELLS = {base + i * size: size for base, size, n in TABLES for i in range(n)}
+
+
 def scan():
     elf = open(ELF, 'rb').read()
-    out = {}
+    out = {a: {'text': cstr(elf, a).decode('cp932'), 'code': [], 'data': []} for a in CELLS}
     refs, users = code_refs()
 
     def add(t, kind, where):
@@ -119,7 +126,7 @@ def scan():
     kinds = classify([(a, out[a]['text']) for a in sorted(out)])
     names = ags_names()
     for a in out:
-        out[a]['kind'] = kinds[a]
+        out[a]['kind'] = 'plain' if a in CELLS else kinds[a]
         # a UI object name the code looks up in an .ags layout: translating it would break the lookup
         if out[a]['text'].encode('cp932') in names: out[a]['kind'] = 'key'
         elif a in ASM: out[a]['kind'] = 'asm'
@@ -135,14 +142,16 @@ def garbage(t):
 
 
 def ags_names():
-    """Every NUL-terminated Shift-JIS run of 4+ bytes inside the .ags UI layouts of the disc."""
+    """Every Japanese object name in the .ags UI layouts of the disc."""
     import glob, pak
     names = set()
     for f in glob.glob(os.path.join(ROOT, 'work/vcd/PAK/*.pak')):
         d = open(f, 'rb').read()
         for n, o, s, _ in pak.entries(d):
             if n.lower().endswith('.ags'):
-                names.update(m for m in re.findall(rb'[^\0]{4,}', d[o:o + s]) if JP.search(m))
+                for i in range(struct.unpack_from('<I', d, o + 0x24)[0]):
+                    m = d[o + 0x100 + i * 0xB0:o + 0x180 + i * 0xB0].split(b'\0')[0]
+                    if JP.search(m): names.add(m)
     return names
 
 
@@ -211,16 +220,37 @@ def extract():
     for e in out:
         o = old.get(e['id'], {})
         e['en'] = o.get('en', '') if o.get('jp') == e['jp'] else ''
+        if cell := CELLS.get(int(e['id'][4:10], 16)): e['max'] = cell - 1       # bytes, colour code included
     json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len(out), 'entries from', len(refs), 'strings;', sum(1 for r in refs.values() if r['kind'] == 'script'), 'script strings')
+
+
+def labels():
+    """labels.json: {Japanese name of a UI layout object: English}. The game finds the object by this name and
+    prints the same string, so the executable (kind 'key') and the .ags files get the same new name."""
+    return json.load(open(os.path.join(ROOT, 'labels.json'), encoding='utf-8'))
+
+
+def rename_ags(data):
+    """.ags bytes with the objects in labels.json renamed (object records: 0xB0 bytes from 0x100, name first; count at 0x24)."""
+    out = bytearray(data); keys = labels()
+    for i in range(struct.unpack_from('<I', data, 0x24)[0]):
+        o = 0x100 + i * 0xB0; name = data[o:o + 0x80].split(b'\0')[0]
+        try: en = keys.get(name.decode('cp932'))
+        except UnicodeDecodeError: continue
+        if en: out[o:o + 0x80] = plain_encode(en).ljust(0x80, b'\0')
+    return bytes(out)
 
 
 def build_strings(entries, speakers, problems):
     """-> {addr: new bytes} for every string that has a translation."""
     import script
-    refs = load_refs(); by_id = {e['id']: e for e in entries}; out = {}
+    refs = load_refs(); by_id = {e['id']: e for e in entries}; out = {}; keys = labels()
     for a, r in refs.items():
         data = r['text'].encode('cp932')
+        if r['kind'] == 'key':
+            if r['text'] in keys: out[a] = plain_encode(keys[r['text']])
+            continue
         if r['kind'] == 'script':
             new = script.build_chunk(f'elf/{a:06X}', data, by_id, speakers, problems)
         else:
@@ -254,8 +284,9 @@ def insert(elf, strings, seg_addr, seg_off, seg_start, seg_size, problems):
         for d in r['data']: struct.pack_into('<I', elf, off(d), new)
 
     for a in sorted(strings):
-        new = strings[a]; r = refs[a]; size = len(r['text'].encode('cp932')) + 1
-        if len(new) < size:
+        new = strings[a]; r = refs[a]; size = CELLS.get(a) or len(r['text'].encode('cp932')) + 1
+        if a in CELLS and len(new) >= size: problems.append(f'elf/{a:06X}: {len(new)} bytes in a table cell of {size}')
+        elif len(new) < size:
             elf[off(a):off(a) + size] = new + bytes(size - len(new))
         elif all(x[2] for x in r['code']):
             n = len(new) + 1
