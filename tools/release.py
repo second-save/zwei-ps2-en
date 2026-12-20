@@ -11,7 +11,8 @@ def sha1(f): return hashlib.file_digest(f, 'sha1').hexdigest()
 
 version = sys.argv[1]
 assert sha1(open(ROM, 'rb')) == open('rom.sha1').read().split()[0], 'wrong ROM'
-want = sha1(open(ISO, 'rb'))
+want = sha1(open(ISO, 'rb')); readme = open('README.md', encoding='utf-8').read()
+assert want in readme, f'put the new ISO SHA-1 in README.md: {want}'
 os.makedirs('dist', exist_ok=True)
 subprocess.run([*X, '-e', '-9', '-S', 'djw', '-f', '-s', ROM, ISO, PATCH], check=True)
 p = subprocess.Popen([*X, '-d', '-c', '-s', ROM, PATCH], stdout=subprocess.PIPE)    # piped: no room for a second ISO
@@ -21,5 +22,5 @@ assert p.wait() == 0 and h.hexdigest() == want, 'the patch does not rebuild the 
 out = f'dist/zwei-ps2-en-{version}.zip'
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
     z.write(PATCH, os.path.basename(PATCH))
-    z.writestr('README.md', open('README.md', encoding='utf-8').read().split('## Build from source')[0].replace('@SHA1@', want))
+    z.writestr('README.md', readme.split('## Build from source')[0])
 print(out, os.path.getsize(out), 'bytes, ISO sha1', want)

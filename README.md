@@ -23,7 +23,7 @@ Apply `zwei_en.xdelta` with Delta Patcher (Windows, Linux), MultiPatch (Mac), or
 
     xdelta3 -d -s "Zwei!! (Japan).iso" zwei_en.xdelta "Zwei!! (English).iso"
 
-The result has SHA-1 `@SHA1@`.
+The result has SHA-1 `8bb570fed12bc5ac6b4119c12ef3fc670649d41c`.
 
 Start a new game: PCSX2 savestates from the Japanese version carry its old code and text.
 
