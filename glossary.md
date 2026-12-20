@@ -244,4 +244,34 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | イージー / ハード / スペシャル | Easy / Hard / Special | | Labyrinth courses | |
 | つばい！！ | Zwei!! | | Game title when the Robo says it | |
 
+## Terms settled during translation and review
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| ダプネ砂漠 | Daphne Desert | | place | |
+| トリポカ湖 / トリポカ湖地下道 | Lake Tripoca / Lake Tripoca Tunnels | | place | |
+| オアシス地下道 | Oasis Tunnels | | place | |
+| 鎮魂の塔 | Requiem Tower | | place | |
+| 夢幻迷宮 / 煉獄 | Dream Labyrinth / Purgatory | | place | |
+| 天の回廊 / 冥の回廊 / 王の回廊 | Celestial Corridor / Nether Corridor / Royal Corridor | | place | |
+| こぼるとの森 | Kobold Woods | | place | |
+| ツープラトン / スリープラトン | Double Team / Triple Team | | attack | |
+| ジハード | Holy War | | attack | |
+| 修羅の舞 / 夜叉の舞 | Asura Dance / Yaksha Dance | | attack | |
+| 那由他 / 虚無撃 | Myriad / Void Strike | | attack | |
+| 復活の炎 / 炎の雨 | Flames of Rebirth / Rain of Fire | | attack | |
+| アスラタケ / コスラ | Asura Shroom / Mini-Asura | | monster | |
+| ナイトロード / アークナイト | Night Lord / Arch Knight | | monster (king of the vampires) | Knight Lord |
+| デアボロス / センチネル | Diabolos / Sentinel | | monster | |
+| こぼるたん | Super Kobold | | monster; こぼるたんＸ is Super Kobold X | |
+| 火の壷 / 水の壷 | Fire Jar / Water Jar | | item | Fire Pot |
+| 砂袋 | Bag of Sand | | item | sandbag |
+| 交代の笛 | Swap Whistle | | item | |
+| 龍神の兜 / 賢者の衣 / 闘士の服 | Dragon God Helm / Sage Robe / Fighter Garb | | equipment sets: Dragon God, Sage, Fighter, Heavy, Aluminum | |
+| プックベリー / プック茸 | Puckberry / Puck Mushroom | | item | |
+| 銘菓つちのこ | Tsuchinoko Cake | | item | |
+| 呪い予防薬 / 呪いのお守り | Anti-Curse Potion / Curse Ward Charm | | pattern for every status | |
+
+Further marks: ☆ ♪ and the heart follow the last word without a space. "!?", never "?!". The game draws ㍾ and ￥ as the
+penne sign (kept in menus; "penne" in speech) and ㍻ as the × button.
+
 ## Decisions from earlier batches

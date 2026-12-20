@@ -201,7 +201,7 @@
   "id": "wendine/3/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ…由緒ある村をつぶして\n建てたランドがこのありさま…\n先代の女王に申し訳が立ちません。",
-  "en": "Ohh... We tore down our historic village to build this, and look at it now... How can I ever face our late queen?"
+  "en": "Ohh... We tore down our historic village to build this, and look at it now... How can I ever face our former queen?"
  },
  {
   "id": "wendine/3/12",
@@ -391,7 +391,7 @@
   "id": "wendine/4/13",
   "head": "{L03}{n20}\n{L02}",
   "jp": "はい…\n先代の女王様から預かったものです。",
-  "en": "Yes... Our previous queen entrusted it to me."
+  "en": "Yes... Our former queen entrusted it to me."
  },
  {
   "id": "wendine/4/14",
@@ -421,7 +421,7 @@
   "id": "wendine/4/18",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ええ、先代の女王様は５００年前\n†女姫ティアラ様のもとで\n戦いました。",
-  "en": "Yes. 500 years ago, our previous queen fought under the Priestess Princess, Tiara."
+  "en": "Yes. 500 years ago, our former queen fought under the Priestess Princess, Tiara."
  },
  {
   "id": "wendine/4/19",

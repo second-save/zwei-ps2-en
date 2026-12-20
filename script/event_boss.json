@@ -195,7 +195,7 @@
   "id": "event_boss/2/27",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ギャグを言うんだったら\nせめてこれくらいは\nパンチを効かせなきゃ☆",
-  "en": "If you're going to tell jokes, they need at least this much punch ☆"
+  "en": "If you're going to tell jokes, they need at least this much punch☆"
  },
  {
   "id": "event_boss/2/28",
@@ -495,13 +495,13 @@
   "id": "event_boss/14/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "うぉん☆",
-  "en": "Awoo ☆"
+  "en": "Awoo☆"
  },
  {
   "id": "event_boss/14/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ははっ…",
-  "en": "Haha..."
+  "en": "Ha ha..."
  },
  {
   "id": "event_boss/14/4",
@@ -561,7 +561,7 @@
   "id": "event_boss/15/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ははっ…",
-  "en": "Haha..."
+  "en": "Ha ha..."
  },
  {
   "id": "event_boss/15/3",
@@ -1119,7 +1119,7 @@
   "id": "event_boss/27/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…そうだね。",
-  "en": "Yeah... Let's."
+  "en": "Yeah... You're right."
  },
  {
   "id": "event_boss/28/0",
@@ -1473,7 +1473,7 @@
   "id": "event_boss/33/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ま、わたしの才能を\n持ってすれば当然よね☆",
-  "en": "Well, naturally. With talent like mine ☆"
+  "en": "Well, naturally. With talent like mine☆"
  },
  {
   "id": "event_boss/33/3",
@@ -1521,7 +1521,7 @@
   "id": "event_boss/33/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "さ、奥の部屋に行きましょ♪",
-  "en": "Come on, to the back room ♪"
+  "en": "Come on, to the back room♪"
  },
  {
   "id": "event_boss/34/0",
@@ -1875,7 +1875,7 @@
   "id": "event_boss/46/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん…そうだね。",
-  "en": "Yeah... Let's."
+  "en": "Yeah... You're right."
  },
  {
   "id": "event_boss/46/4",
@@ -1905,7 +1905,7 @@
   "id": "event_boss/47/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あったあった☆",
-  "en": "There it is ☆"
+  "en": "There it is☆"
  },
  {
   "id": "event_boss/48/0",
@@ -1941,7 +1941,7 @@
   "id": "event_boss/54/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "２個目ゲ～ット♪",
-  "en": "And that makes two ♪"
+  "en": "And that makes two♪"
  },
  {
   "id": "event_boss/54/1",
@@ -2133,7 +2133,7 @@
   "id": "event_boss/59/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そーいうコト☆",
-  "en": "Bingo ☆"
+  "en": "Bingo☆"
  },
  {
   "id": "event_boss/59/2",
@@ -2241,7 +2241,7 @@
   "id": "event_boss/66/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "やっぱり、わたしの推測は\n正しかったみたいね☆",
-  "en": "Looks like my theory was right on the money ☆"
+  "en": "Looks like my theory was right on the money☆"
  },
  {
   "id": "event_boss/66/2",
@@ -2583,7 +2583,7 @@
   "id": "event_boss/72/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "えーと…",
-  "en": "Let's see..."
+  "en": "Uh..."
  },
  {
   "id": "event_boss/72/8",
@@ -2631,31 +2631,31 @@
   "id": "event_boss/72/15",
   "head": "{L35}{n29}\n{L33}",
   "jp": "そんなことより\n目の前にある神像だって☆",
-  "en": "Now forget him and look at the idol right in front of us ☆"
+  "en": "Now forget him and look at the idol right in front of us☆"
  },
  {
   "id": "event_boss/73/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}地の神像{L33}』いただき♪",
-  "en": "I'll be taking that '{L96}Earth Idol{L33}' ♪"
+  "en": "I'll be taking that '{L96}Earth Idol{L33}'♪"
  },
  {
   "id": "event_boss/74/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}風の神像{L33}』いただき♪",
-  "en": "I'll be taking that '{L96}Wind Idol{L33}' ♪"
+  "en": "I'll be taking that '{L96}Wind Idol{L33}'♪"
  },
  {
   "id": "event_boss/75/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}水の神像{L33}』いただき♪",
-  "en": "I'll be taking that '{L96}Water Idol{L33}' ♪"
+  "en": "I'll be taking that '{L96}Water Idol{L33}'♪"
  },
  {
   "id": "event_boss/76/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "『{L96}火の神像{L33}』いただき♪",
-  "en": "I'll be taking that '{L96}Fire Idol{L33}' ♪"
+  "en": "I'll be taking that '{L96}Fire Idol{L33}'♪"
  },
  {
   "id": "event_boss/77/0",
@@ -3279,7 +3279,7 @@
   "id": "event_boss/91/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あは…\nなんだかなぁ…",
-  "en": "Haha... What can you do...?"
+  "en": "Ha ha... What can you do...?"
  },
  {
   "id": "event_boss/91/2",
@@ -3399,7 +3399,7 @@
   "id": "event_boss/91/21",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うんうん、その調子☆",
-  "en": "There you go. That's more like it ☆"
+  "en": "There you go. That's more like it☆"
  },
  {
   "id": "event_boss/91/22",
@@ -3501,7 +3501,7 @@
   "id": "event_boss/93/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "色々と、調べてみましょ☆",
-  "en": "Let's go snoop around ☆"
+  "en": "Let's go snoop around☆"
  },
  {
   "id": "event_boss/94/0",
@@ -3717,7 +3717,7 @@
   "id": "event_boss/99/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ラッキー㈱\nもらっとくわよ。",
-  "en": "Lucky me㈱ I'm keeping it."
+  "en": "Lucky me㈱\nI'm keeping it."
  },
  {
   "id": "event_boss/99/10",
@@ -3843,13 +3843,13 @@
   "id": "event_boss/103/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "装備すれば風属性の魔法が\n使えるようになるわ。",
-  "en": "Equip it, and we can use wind magic."
+  "en": "Equip it, and we can use Wind magic."
  },
  {
   "id": "event_boss/103/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん。",
-  "en": "Okay."
+  "en": "Yeah."
  },
  {
   "id": "event_boss/104/0",

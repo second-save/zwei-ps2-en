@@ -21,7 +21,7 @@
   "id": "akuma_boss/2/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}女神の宝玉使いたる\nサラマンダーに封じられし\n我が嘆き、思い知るがいい！",
-  "en": "{L96}Sealed was I by the Salamanders, wielders of the goddess's orb! Now shall you know my sorrow!"
+  "en": "{L96}Sealed was I by the Salamanders, wielders of the Goddess's orb! Now shall you know my sorrow!"
  },
  {
   "id": "akuma_boss/3/0",
@@ -39,7 +39,7 @@
   "id": "akuma_boss/3/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}女神の宝玉使いたる\nウンディーネに封じられし\n我が怒り、とくと味わえ！",
-  "en": "{L96}Sealed was I by the Undines, wielders of the goddess's orb! Now shall you taste my wrath!"
+  "en": "{L96}Sealed was I by the Undines, wielders of the Goddess's orb! Now shall you taste my wrath!"
  },
  {
   "id": "akuma_boss/4/0",
@@ -57,6 +57,6 @@
   "id": "akuma_boss/4/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}女神の宝玉使いたる\nノームどもに封じられし\n我が憎悪、受け取るがいい！",
-  "en": "{L96}Sealed was I by the Gnomes, wielders of the goddess's orb! Now shall you bear my hatred!"
+  "en": "{L96}Sealed was I by the Gnomes, wielders of the Goddess's orb! Now shall you bear my hatred!"
  }
 ]

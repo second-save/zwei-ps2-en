@@ -163,7 +163,7 @@
   "id": "elf/5635D8",
   "jp": "手",
   "w": 180,
-  "en": "Hand",
+  "en": "Hands",
   "max": 7
  },
  {
@@ -177,7 +177,7 @@
   "id": "elf/5635E8",
   "jp": "足",
   "w": 180,
-  "en": "Foot",
+  "en": "Feet",
   "max": 7
  },
  {
@@ -239,7 +239,7 @@
   "id": "elf/566010/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "また、ゴミを捨てたわね～。\nぷんぷんっ！",
-  "en": "So you've been dumping trash again~ Hmph, hmph!"
+  "en": "So you've been dumping garbage again~ Hmph, hmph!"
  },
  {
   "id": "elf/566010/1",
@@ -329,7 +329,7 @@
   "id": "elf/567D80/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いーい？\nあなたたちが敵を倒せば倒すほど\nゴミをプレゼントしてやるわよっ。",
-  "en": "Now listen. The more enemies you defeat, the more trash I'll give you!"
+  "en": "Now listen. The more enemies you defeat, the more garbage I'll give you!"
  },
  {
   "id": "elf/567D80/3",
@@ -892,7 +892,7 @@
   "id": "elf/591D1C",
   "jp": "{L11}アイテム入手{L01}：",
   "w": 220,
-  "en": "{L11}Item pickup{L01}:"
+  "en": "{L11}Item Pickup{L01}:"
  },
  {
   "id": "elf/591D31",
@@ -904,7 +904,7 @@
   "id": "elf/591D50",
   "jp": "{L01}-----------袋グリッド優先",
   "w": 220,
-  "en": "{L01}                        Bag first"
+  "en": "{L01}                        Bag slots first"
  },
  {
   "id": "elf/591D6D",
@@ -988,7 +988,7 @@
   "id": "elf/591EBB",
   "jp": "{L11}--連射ロック-",
   "w": 220,
-  "en": "{L11}     Autofire lock"
+  "en": "{L11}     Auto-Fire Lock"
  },
  {
   "id": "elf/591ECC",
@@ -1108,7 +1108,7 @@
   "id": "elf/592054",
   "jp": "{L01}ギブアップ",
   "w": 220,
-  "en": "{L01}Give up"
+  "en": "{L01}Give Up"
  },
  {
   "id": "elf/592062",
@@ -1168,25 +1168,25 @@
   "id": "elf/5920CB",
   "jp": "{L01}半減",
   "w": 220,
-  "en": "{L01}Halved"
+  "en": "{L01}Halve"
  },
  {
   "id": "elf/5920D3",
   "jp": "{L01}無効",
   "w": 220,
-  "en": "{L01}Nullified"
+  "en": "{L01}Block"
  },
  {
   "id": "elf/5920DB",
   "jp": "{L01}吸収",
   "w": 220,
-  "en": "{L01}Absorbed"
+  "en": "{L01}Absorb"
  },
  {
   "id": "elf/5920E3",
   "jp": "{L01}弱点",
   "w": 220,
-  "en": "{L01}Weak point"
+  "en": "{L01}Weak"
  },
  {
   "id": "elf/5920EB",
@@ -1198,7 +1198,7 @@
   "id": "elf/592105",
   "jp": "{L01}袋のアイテム",
   "w": 220,
-  "en": "{L01}Bag items"
+  "en": "{L01}Bag Items"
  },
  {
   "id": "elf/592115",
@@ -1216,13 +1216,13 @@
   "id": "elf/59212B",
   "jp": "{L01}地道にがんばれ",
   "w": 220,
-  "en": "{L01}Slow and steady"
+  "en": "{L01}Steady Does It"
  },
  {
   "id": "elf/59213D",
   "jp": "{L11}地道にがんばれ",
   "w": 220,
-  "en": "{L11}Slow and steady"
+  "en": "{L11}Steady Does It"
  },
  {
   "id": "elf/59214F",
@@ -1234,55 +1234,55 @@
   "id": "elf/592159",
   "jp": "{L01}いけいけ",
   "w": 220,
-  "en": "{L01}Go all out"
+  "en": "{L01}Go All Out"
  },
  {
   "id": "elf/592165",
   "jp": "{L11}いけいけ",
   "w": 220,
-  "en": "{L11}Go all out"
+  "en": "{L11}Go All Out"
  },
  {
   "id": "elf/592171",
   "jp": "{L01}命を大切に",
   "w": 220,
-  "en": "{L01}Stay alive"
+  "en": "{L01}Play It Safe"
  },
  {
   "id": "elf/59217F",
   "jp": "{L11}命を大切に",
   "w": 220,
-  "en": "{L11}Stay alive"
+  "en": "{L11}Play It Safe"
  },
  {
   "id": "elf/59218D",
   "jp": "{L01}攻撃するな",
   "w": 220,
-  "en": "{L01}Don't attack"
+  "en": "{L01}Don't Attack"
  },
  {
   "id": "elf/59219B",
   "jp": "{L11}攻撃するな",
   "w": 220,
-  "en": "{L11}Don't attack"
+  "en": "{L11}Don't Attack"
  },
  {
   "id": "elf/5921A9",
   "jp": "{L01}何もするな",
   "w": 220,
-  "en": "{L01}Do nothing"
+  "en": "{L01}Do Nothing"
  },
  {
   "id": "elf/5921B7",
   "jp": "{L11}何もするな",
   "w": 220,
-  "en": "{L11}Do nothing"
+  "en": "{L11}Do Nothing"
  },
  {
   "id": "elf/5921C5",
   "jp": "{L01}連れていません",
   "w": 220,
-  "en": "{L01}Not with you"
+  "en": "{L01}No pet with you"
  },
  {
   "id": "elf/5921DD",
@@ -1378,7 +1378,7 @@
   "id": "elf/5922A6",
   "jp": "{L01}次のレベルまで",
   "w": 220,
-  "en": "{L01}To next level"
+  "en": "{L01}To Next Level"
  },
  {
   "id": "elf/5922B8",
@@ -1402,7 +1402,7 @@
   "id": "elf/5922EC",
   "jp": "{L01}袋容量",
   "w": 220,
-  "en": "{L01}Bag space"
+  "en": "{L01}Bag Space"
  },
  {
   "id": "elf/5922FB",
@@ -1414,7 +1414,7 @@
   "id": "elf/59230B",
   "jp": "{L01}プレイ時間",
   "w": 220,
-  "en": "{L01}Play time"
+  "en": "{L01}Play Time"
  },
  {
   "id": "elf/592320",
@@ -1868,7 +1868,7 @@
   "id": "elf/595290/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ！",
-  "en": "Yes, sir!"
+  "en": "Yes, ma'am!"
  },
  {
   "id": "elf/595290/6",
@@ -2002,7 +2002,7 @@
   "id": "elf/595B76/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{L96}女神の宝玉使いたる\nサラマンダーに封じられし\n我が嘆き、思い知るがいい！",
-  "en": "{L96}Sealed was I by the Salamanders, wielders of the goddess's orb! Now shall you know my sorrow!"
+  "en": "{L96}Sealed was I by the Salamanders, wielders of the Goddess's orb! Now shall you know my sorrow!"
  },
  {
   "id": "elf/595CB0/0",
@@ -3151,13 +3151,13 @@
   "id": "elf/59BE9F/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "装備すれば風属性の魔法が\n使えるようになるわ。",
-  "en": "Equip it, and we can use wind magic."
+  "en": "Equip it, and we can use Wind magic."
  },
  {
   "id": "elf/59BE9F/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん。",
-  "en": "Okay."
+  "en": "Yeah."
  },
  {
   "id": "elf/59C10C/0",
@@ -6987,7 +6987,7 @@
   "id": "elf/5A32CE/18",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あいつら？",
-  "en": "What other two?"
+  "en": "Who's \"they\"?"
  },
  {
   "id": "elf/5A32CE/19",
@@ -7089,7 +7089,7 @@
   "id": "elf/5A39FC/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんだと～っ！？",
-  "en": "What did you say?!"
+  "en": "What did you say!?"
  },
  {
   "id": "elf/5A39FC/10",
@@ -7441,7 +7441,7 @@
   "id": "elf/5A437F/50",
   "head": "{L34}{n30}\n{L33}",
   "jp": "戻るって、まさか…",
-  "en": "Returned? You don't mean..."
+  "en": "Go back? You don't mean..."
  },
  {
   "id": "elf/5A437F/51",
@@ -7913,7 +7913,7 @@
   "id": "elf/5A6F80/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "…むふふ㈱",
-  "en": "...Mmheehee...♪"
+  "en": "...Mmheehee...㈱"
  },
  {
   "id": "elf/5A6F80/6",
@@ -8042,7 +8042,7 @@
   "id": "elf/5A7340/11",
   "head": "{L03}{n19}\n{L02}",
   "jp": "すっげーなー、かっくいー。\nそんなスゴイ人間がいたんだな！",
-  "en": "Whoa, so cooool! There was a human THAT awesome?!"
+  "en": "Whoa, so cooool! There was a human THAT awesome!?"
  },
  {
   "id": "elf/5A7340/12",
@@ -8179,7 +8179,7 @@
   "id": "elf/5A7340/34",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん。",
-  "en": "Okay."
+  "en": "Yeah."
  },
  {
   "id": "elf/5A7340/35",
@@ -8191,7 +8191,7 @@
   "id": "elf/5A7340/36",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ！",
-  "en": "Yes, sir!"
+  "en": "We will!"
  },
  {
   "id": "elf/5A7340/37",
@@ -8209,7 +8209,7 @@
   "id": "elf/5A82C0/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "また扉～！？",
-  "en": "ANOTHER door?!"
+  "en": "ANOTHER door!?"
  },
  {
   "id": "elf/5A82C0/2",
@@ -8239,19 +8239,19 @@
   "id": "elf/5A82C0/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えっ、看板から！？",
-  "en": "What, from the sign?!"
+  "en": "What, from the sign!?"
  },
  {
   "id": "elf/5A82C0/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うん。",
-  "en": "Okay."
+  "en": "Yeah."
  },
  {
   "id": "elf/5A82C0/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "えっ、看板から！！？",
-  "en": "What, from the SIGN?!!"
+  "en": "What, from the SIGN!!?"
  },
  {
   "id": "elf/5A82C0/9",
@@ -8431,7 +8431,7 @@
   "id": "elf/5A9780/4",
   "head": "{L34}{n30}\n{L33}",
   "jp": "魔王にやられたんですか！？",
-  "en": "Did the Demon Lord do this to you?!"
+  "en": "Did the Demon Lord do this to you!?"
  },
  {
   "id": "elf/5A9780/5",
@@ -8587,7 +8587,7 @@
   "id": "elf/5A9780/30",
   "head": "{L34}{n30}\n{L33}",
   "jp": "だ、大丈夫ですか！？",
-  "en": "A-are you all right?!"
+  "en": "A-are you all right!?"
  },
  {
   "id": "elf/5A9780/31",
@@ -8858,7 +8858,7 @@
   "id": "elf/5AADC0/5",
   "head": "{L03}魔王ヴェスパー\n{L02}",
   "jp": "{L96}５００年ものあいだ\n我を封じただけでは飽きたらず\nまたしても邪魔だてするかッ！？",
-  "en": "{L96}Was it not enough to seal me away for 500 years? Must you stand in my way yet again?!"
+  "en": "{L96}Was it not enough to seal me away for 500 years? Must you stand in my way yet again!?"
  },
  {
   "id": "elf/5AADC0/6",
@@ -9686,13 +9686,13 @@
   "id": "elf/5AFED7/4",
   "head": "{L35}{n00}\n{L33}",
   "jp": "{n29}なんか\nってなによ！\nなんかって！",
-  "en": "What do you mean, \"even someone like {n29}\"?! EVEN?!"
+  "en": "What do you mean, \"even someone like {n29}\"!? EVEN!?"
  },
  {
   "id": "elf/5AFED7/5",
   "head": "{L34}{n00}\n{L33}",
   "jp": "（がーん……\nライバル出現……！？）",
-  "en": "(Gah... A rival appears...?!)"
+  "en": "(Gah... A rival appears...!?)"
  },
  {
   "id": "elf/5B0041/0",
@@ -10067,7 +10067,7 @@
   "id": "elf/5B0EC2/10",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そのつぼには\n消えない火が宿っていて\n暖かさが絶えないとか。",
-  "en": "They say a fire that never goes out lives in the pot, so it's always warm."
+  "en": "They say a fire that never goes out lives in the jar, so it's always warm."
  },
  {
   "id": "elf/5B0EC2/11",
@@ -10187,7 +10187,7 @@
   "id": "elf/5B14E9/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "会話ってたのしーよね！！",
-  "en": "Isn't talking to people fun?!"
+  "en": "Isn't talking to people fun!?"
  },
  {
   "id": "elf/5B14E9/1",
@@ -11681,7 +11681,7 @@
   "id": "elf/5B5E58/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "よし、おじさんからのご褒美だ。",
-  "en": "All right, here's a reward from your old teacher."
+  "en": "All right, this calls for a little reward from me."
  },
  {
   "id": "elf/5B5E58/2",
@@ -12016,7 +12016,7 @@
   "id": "elf/5B6ED0/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ああ…由緒ある村をつぶして\n建てたランドがこのありさま…\n先代の女王に申し訳が立ちません。",
-  "en": "Ohh... We tore down our historic village to build this, and look at it now... How can I ever face our late queen?"
+  "en": "Ohh... We tore down our historic village to build this, and look at it now... How can I ever face our former queen?"
  },
  {
   "id": "elf/5B6ED0/12",
@@ -12892,7 +12892,7 @@
  {
   "id": "elf/5BE878/1",
   "jp": "ペットレベル４",
-  "en": "Pet Level 4"
+  "en": "Pet level 4"
  },
  {
   "id": "elf/5BEA5E/0",
@@ -12925,13 +12925,13 @@
   "id": "elf/5BEE4E/0",
   "head": "{L03}アスモデウス\n{L96}",
   "jp": "女神の宝玉使いたる\nシルフどもに封じられし\n我が恨み…",
-  "en": "The Sylphs sealed me away with the orb of their goddess..."
+  "en": "Sealed was I by the Sylphs, wielders of the goddess's orb..."
  },
  {
   "id": "elf/5BEE4E/1",
   "head": "{L03}アスモデウス\n{L96}",
   "jp": "今より晴らさん！",
-  "en": "Now I shall have my revenge!"
+  "en": "Now shall I have my revenge!"
  },
  {
   "id": "elf/5BEF08/0",
@@ -12941,7 +12941,7 @@
  {
   "id": "elf/5BEF08/1",
   "jp": "ペットレベル１",
-  "en": "Pet Level 1"
+  "en": "Pet level 1"
  },
  {
   "id": "elf/5BEFC2/0",
@@ -13078,7 +13078,7 @@
   "id": "elf/5C04E6",
   "jp": "{L01}確認{L01}\n\nデスクトップ上でペットが\nアイテムを入手しました。\n「我が家」の倉庫にあります。",
   "w": 300,
-  "en": "{L01}Notice{L01}\n\nYour pet found an item on the\ndesktop. It has been put in the\nstoreroom at \"My Home\"."
+  "en": "{L01}Notice{L01}\n\nYour pet found an item on the\ndesktop. It has been put into\nstorage at \"My Home\"."
  },
  {
   "id": "elf/5C15C0",
@@ -13312,7 +13312,7 @@
   "id": "elf/5C18CC",
   "jp": "香ばしい㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Smells great ㈱\nHP   %5d\nEXP %5d"
+  "en": "Smells great㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C18ED",
@@ -13348,7 +13348,7 @@
   "id": "elf/5C194A",
   "jp": "海鮮たっぷり㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Full of seafood ㈱\nHP   %5d\nEXP %5d"
+  "en": "Full of seafood㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C196F",
@@ -13690,7 +13690,7 @@
   "id": "elf/5C1D95",
   "jp": "お菓子㈱㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Sweets ㈱㈱\nHP   %5d\nEXP %5d"
+  "en": "Sweets㈱㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C1DB6",
@@ -13708,7 +13708,7 @@
   "id": "elf/5C1DD2",
   "jp": "名物お菓子㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Local specialty ㈱\nHP   %5d\nEXP %5d"
+  "en": "Local specialty㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C1DF5",
@@ -13888,7 +13888,7 @@
   "id": "elf/5C2012",
   "jp": "ぷるぷるん㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Jiggle jiggle ㈱\nHP   %5d\nEXP %5d"
+  "en": "Jiggle jiggle㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C2035",
@@ -14206,7 +14206,7 @@
   "id": "elf/5C2435",
   "jp": "霜降りだぁ㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "So marbled! ㈱\nHP   %5d\nEXP %5d"
+  "en": "So marbled!㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C2458",
@@ -14350,7 +14350,7 @@
   "id": "elf/5C25FF",
   "jp": "塩焼きで㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Salt-grilled ㈱\nHP   %5d\nEXP %5d"
+  "en": "Salt-grilled㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C2620",
@@ -14596,7 +14596,7 @@
   "id": "elf/5C2918",
   "jp": "甘酸っぱい㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Sweet and tart ㈱\nHP   %5d\nEXP %5d"
+  "en": "Sweet and tart㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C293B",
@@ -14668,7 +14668,7 @@
   "id": "elf/5C29FC",
   "jp": "カワイイ㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "So cute ㈱\nHP   %5d\nEXP %5d"
+  "en": "So cute㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C2A1D",
@@ -14842,7 +14842,7 @@
   "id": "elf/5C2C31",
   "jp": "ふるふる㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Wobble wobble ㈱\nHP   %5d\nEXP %5d"
+  "en": "Wobble wobble㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C2C52",
@@ -15184,7 +15184,7 @@
   "id": "elf/5C305C",
   "jp": "ころころ㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Roly-poly ㈱\nHP   %5d\nEXP %5d"
+  "en": "Roly-poly㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C307D",
@@ -15220,7 +15220,7 @@
   "id": "elf/5C30CC",
   "jp": "おいしそう㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Looks yummy ㈱\nHP   %5d\nEXP %5d"
+  "en": "Looks yummy㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C30EF",
@@ -16564,7 +16564,7 @@
   "id": "elf/5C425D",
   "jp": "\n休憩所で\nセーブできる。",
   "w": 140,
-  "en": "\nYou can save at\nrest areas."
+  "en": "\nYou can save at\nrest stops."
  },
  {
   "id": "elf/5C4276",
@@ -16702,7 +16702,7 @@
   "id": "elf/5C449C",
   "jp": "\n大冒険\n楽しかった㈱",
   "w": 140,
-  "en": "\nWhat a fun, big\nadventure ㈱"
+  "en": "\nWhat a fun, big\nadventure㈱"
  },
  {
   "id": "elf/5C44B1",
@@ -17020,13 +17020,13 @@
   "id": "elf/5C4989",
   "jp": "\nスリー\nプラトン！",
   "w": 140,
-  "en": "\nThree-man\ntag team!"
+  "en": "\nTriple\nTeam!"
  },
  {
   "id": "elf/5C499C",
   "jp": "\nツー\nプラトン！",
   "w": 140,
-  "en": "\nTwo-man\ntag team!"
+  "en": "\nDouble\nTeam!"
  },
  {
   "id": "elf/5C49AD",
@@ -17620,7 +17620,7 @@
   "id": "elf/5C53DA",
   "jp": "足の装備品。\nピンクで\nカワイイ㈱",
   "w": 140,
-  "en": "Foot gear. Pink\nand super cute ㈱"
+  "en": "Foot gear. Pink\nand super cute㈱"
  },
  {
   "id": "elf/5C53FB",
@@ -18508,7 +18508,7 @@
   "id": "elf/5C5F2A",
   "jp": "腕の装備品。\n\n。",
   "w": 140,
-  "en": "Arm gear."
+  "en": "Hand gear."
  },
  {
   "id": "elf/5C5F3B",
@@ -18652,7 +18652,7 @@
   "id": "elf/5C60CD",
   "jp": "腕の装備品。\nアルミだけど\n威力はすごい。",
   "w": 140,
-  "en": "Arm gear. Just\naluminum, but it\nworks wonders."
+  "en": "Hand gear. Just\naluminum, but it\nworks wonders."
  },
  {
   "id": "elf/5C60F6",
@@ -18742,7 +18742,7 @@
   "id": "elf/5C6226",
   "jp": "手の装備品。\n腕最強の防具。\nすごいよ。",
   "w": 140,
-  "en": "Arm gear. The best\narm armor there\nis. Amazing."
+  "en": "Hand gear. The\nbest hand armor\nthere is. Amazing."
  },
  {
   "id": "elf/5C624D",
@@ -18772,7 +18772,7 @@
   "id": "elf/5C6299",
   "jp": "手の装備品。\n丈夫な革製。",
   "w": 140,
-  "en": "Arm gear. Made of\ntough leather."
+  "en": "Hand gear. Made\nof tough leather."
  },
  {
   "id": "elf/5C62B3",
@@ -18808,7 +18808,7 @@
   "id": "elf/5C6310",
   "jp": "腕の装備品。\n魔法を防ぐ\n魔法の腕輪。",
   "w": 140,
-  "en": "Arm gear. A magic\nbracelet that\nwards off magic."
+  "en": "Hand gear. A magic\nbracelet that\nwards off magic."
  },
  {
   "id": "elf/5C6335",
@@ -18838,7 +18838,7 @@
   "id": "elf/5C6379",
   "jp": "腕の装備品。\n防御アップの\n魔法のリスト。",
   "w": 140,
-  "en": "Arm gear. Magic\ngauntlets that\nraise defense."
+  "en": "Hand gear. Magic\ngauntlets that\nraise defense."
  },
  {
   "id": "elf/5C63A2",
@@ -18874,7 +18874,7 @@
   "id": "elf/5C63F3",
   "jp": "腕の装備品。\n筋力アップの\n魔法のこて。",
   "w": 140,
-  "en": "Arm gear. Magic\ngauntlets that\nraise strength."
+  "en": "Hand gear. Magic\ngauntlets that\nraise strength."
  },
  {
   "id": "elf/5C641A",
@@ -18892,13 +18892,13 @@
   "id": "elf/5C6434",
   "jp": "闇の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full ofdark power."
+  "en": "Gauntlets full of dark power."
  },
  {
   "id": "elf/5C6449",
   "jp": "腕の装備品。\n闇属性の\n魔法のこて。",
   "w": 140,
-  "en": "Arm gear. Magic\ngauntlets of the\ndark element."
+  "en": "Hand gear. Magic\ngauntlets of the\ndark element."
  },
  {
   "id": "elf/5C646C",
@@ -18916,13 +18916,13 @@
   "id": "elf/5C6486",
   "jp": "光の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full oflight power."
+  "en": "Gauntlets full of light power."
  },
  {
   "id": "elf/5C649B",
   "jp": "腕の装備品。\n光属性の\n魔法のこて。",
   "w": 140,
-  "en": "Arm gear. Magic\ngauntlets of the\nlight element."
+  "en": "Hand gear. Magic\ngauntlets of the\nlight element."
  },
  {
   "id": "elf/5C64BE",
@@ -18940,13 +18940,13 @@
   "id": "elf/5C64D8",
   "jp": "風の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full ofwind power."
+  "en": "Gauntlets full of wind power."
  },
  {
   "id": "elf/5C64ED",
   "jp": "腕の装備品。\n風属性の\n魔法のこて。",
   "w": 140,
-  "en": "Arm gear. Magic\ngauntlets of the\nwind element."
+  "en": "Hand gear. Magic\ngauntlets of the\nwind element."
  },
  {
   "id": "elf/5C6510",
@@ -18964,13 +18964,13 @@
   "id": "elf/5C652C",
   "jp": "火の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full offire power."
+  "en": "Gauntlets full of fire power."
  },
  {
   "id": "elf/5C6541",
   "jp": "腕の装備品。\n炎属性の\n魔法のこて。",
   "w": 140,
-  "en": "Arm gear. Magic\ngauntlets of the\nfire element."
+  "en": "Hand gear. Magic\ngauntlets of the\nfire element."
  },
  {
   "id": "elf/5C6564",
@@ -18988,13 +18988,13 @@
   "id": "elf/5C657E",
   "jp": "水の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full ofwater power."
+  "en": "Gauntlets full of water power."
  },
  {
   "id": "elf/5C6593",
   "jp": "腕の装備品。\n水属性の\n魔法のこて。",
   "w": 140,
-  "en": "Arm gear. Magic\ngauntlets of the\nwater element."
+  "en": "Hand gear. Magic\ngauntlets of the\nwater element."
  },
  {
   "id": "elf/5C65B6",
@@ -19012,13 +19012,13 @@
   "id": "elf/5C65CE",
   "jp": "地の力を秘めたこて。",
   "w": 240,
-  "en": "Gauntlets full ofearth power."
+  "en": "Gauntlets full of earth power."
  },
  {
   "id": "elf/5C65E3",
   "jp": "腕の装備品。\n大地属性の\n魔法のこて。",
   "w": 140,
-  "en": "Arm gear. Magic\ngauntlets of the\nearth element."
+  "en": "Hand gear. Magic\ngauntlets of the\nearth element."
  },
  {
   "id": "elf/5C6608",
@@ -19408,7 +19408,7 @@
   "id": "elf/5C6AF0",
   "jp": "闇の力を秘めた兜。",
   "w": 240,
-  "en": "A helm full ofdark power."
+  "en": "A helm full of dark power."
  },
  {
   "id": "elf/5C6B03",
@@ -19432,7 +19432,7 @@
   "id": "elf/5C6B3E",
   "jp": "光の力を秘めた兜。",
   "w": 240,
-  "en": "A helm full oflight power."
+  "en": "A helm full of light power."
  },
  {
   "id": "elf/5C6B51",
@@ -19456,7 +19456,7 @@
   "id": "elf/5C6B8C",
   "jp": "風の力を秘めた兜。",
   "w": 240,
-  "en": "A helm full ofwind power."
+  "en": "A helm full of wind power."
  },
  {
   "id": "elf/5C6B9F",
@@ -19480,7 +19480,7 @@
   "id": "elf/5C6BDC",
   "jp": "火の力を秘めた兜。",
   "w": 240,
-  "en": "A helm full offire power."
+  "en": "A helm full of fire power."
  },
  {
   "id": "elf/5C6BEF",
@@ -19552,7 +19552,7 @@
   "id": "elf/5C6CC8",
   "jp": "ユーディトの\n生写真☆\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nJudith ☆\nSuper rare♪"
+  "en": "A candid photo of\nJudith☆\nSuper rare♪"
  },
  {
   "id": "elf/5C6CE9",
@@ -19588,7 +19588,7 @@
   "id": "elf/5C6D46",
   "jp": "ポリーの\n生写真☆\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nPolly ☆\nSuper rare♪"
+  "en": "A candid photo of\nPolly☆\nSuper rare♪"
  },
  {
   "id": "elf/5C6D63",
@@ -19618,7 +19618,7 @@
   "id": "elf/5C6DA5",
   "jp": "エーフェの\n生写真☆\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nEffe ☆\nSuper rare♪"
+  "en": "A candid photo of\nEffe☆\nSuper rare♪"
  },
  {
   "id": "elf/5C6DC4",
@@ -19648,7 +19648,7 @@
   "id": "elf/5C6E0A",
   "jp": "リュシルの\n生写真☆\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nLucille ☆\nSuper rare♪"
+  "en": "A candid photo of\nLucille☆\nSuper rare♪"
  },
  {
   "id": "elf/5C6E29",
@@ -19678,7 +19678,7 @@
   "id": "elf/5C6E71",
   "jp": "ティアラの\n生写真㈱\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nTiara ㈱\nSuper rare♪"
+  "en": "A candid photo of\nTiara㈱\nSuper rare♪"
  },
  {
   "id": "elf/5C6E90",
@@ -19708,7 +19708,7 @@
   "id": "elf/5C6ED4",
   "jp": "ラズベリーの\n生写真☆\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nRaspberry ☆\nSuper rare♪"
+  "en": "A candid photo of\nRaspberry☆\nSuper rare♪"
  },
  {
   "id": "elf/5C6EF5",
@@ -19738,7 +19738,7 @@
   "id": "elf/5C6F3D",
   "jp": "ナターリャの\n生写真㈱\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nNatalya ㈱\nSuper rare♪"
+  "en": "A candid photo of\nNatalya㈱\nSuper rare♪"
  },
  {
   "id": "elf/5C6F5E",
@@ -20050,7 +20050,7 @@
   "id": "elf/5C72B4",
   "jp": "ペットがシスターに",
   "w": 240,
-  "en": "A present from the Sister:"
+  "en": "A present from Sister:"
  },
  {
   "id": "elf/5C72C7",
@@ -20194,7 +20194,7 @@
   "id": "elf/5C7465",
   "jp": "日付がわかる\nカレンダー㈱",
   "w": 140,
-  "en": "A calendar that\nshows the date ㈱"
+  "en": "A calendar that\nshows the date㈱"
  },
  {
   "id": "elf/5C747F",
@@ -20252,7 +20252,7 @@
   "id": "elf/5C7567",
   "jp": "計算できる\n電卓だ㈱",
   "w": 140,
-  "en": "A calculator for\ndoing sums ㈱"
+  "en": "A calculator for\ndoing sums㈱"
  },
  {
   "id": "elf/5C757B",
@@ -20287,7 +20287,7 @@
   "id": "elf/5C75DF",
   "jp": "時間がわかる\n時計だ㈱",
   "w": 140,
-  "en": "A clock that\ntells the time ㈱"
+  "en": "A clock that\ntells the time㈱"
  },
  {
   "id": "elf/5C75F5",
@@ -20352,7 +20352,7 @@
   "id": "elf/5C76BF",
   "jp": "ゲーム機だ㈱",
   "w": 240,
-  "en": "A game console ㈱"
+  "en": "A game console㈱"
  },
  {
   "id": "elf/5C76CC",
@@ -20387,7 +20387,7 @@
   "id": "elf/5C7743",
   "jp": "ゲームの\nデータだ㈱",
   "w": 140,
-  "en": "It's game data ㈱"
+  "en": "It's game data㈱"
  },
  {
   "id": "elf/5C7757",
@@ -20459,7 +20459,7 @@
   "id": "elf/5C7810",
   "jp": "ピーチャムの\n生写真㈱\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nPeacham ㈱\nSuper rare♪"
+  "en": "A candid photo of\nPeacham㈱\nSuper rare♪"
  },
  {
   "id": "elf/5C7831",
@@ -20633,7 +20633,7 @@
   "id": "elf/5C7A10",
   "jp": "自宅の蓄音機にかけると",
   "w": 220,
-  "en": "Put it on the phonograph at"
+  "en": "Put it on the gramophone at"
  },
  {
   "id": "elf/5C7A27",
@@ -20819,7 +20819,7 @@
   "id": "elf/5C7C6C",
   "jp": "ニナの\n生写真☆\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nNina ☆\nSuper rare♪"
+  "en": "A candid photo of\nNina☆\nSuper rare♪"
  },
  {
   "id": "elf/5C7C87",
@@ -20849,7 +20849,7 @@
   "id": "elf/5C7CC7",
   "jp": "ミナの\n生写真☆\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nMina ☆\nSuper rare♪"
+  "en": "A candid photo of\nMina☆\nSuper rare♪"
  },
  {
   "id": "elf/5C7CE2",
@@ -20879,7 +20879,7 @@
   "id": "elf/5C7D26",
   "jp": "レーニの\n生写真㈱\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nReni ㈱\nSuper rare♪"
+  "en": "A candid photo of\nReni㈱\nSuper rare♪"
  },
  {
   "id": "elf/5C7D43",
@@ -20909,7 +20909,7 @@
   "id": "elf/5C7D89",
   "jp": "プラムの\n生写真㈱\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nPlum ㈱\nSuper rare♪"
+  "en": "A candid photo of\nPlum㈱\nSuper rare♪"
  },
  {
   "id": "elf/5C7DA6",
@@ -20939,7 +20939,7 @@
   "id": "elf/5C7DE6",
   "jp": "アプパの\n生写真㈱\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nAppa ㈱\nSuper rare♪"
+  "en": "A candid photo of\nAppa㈱\nSuper rare♪"
  },
  {
   "id": "elf/5C7E03",
@@ -20969,7 +20969,7 @@
   "id": "elf/5C7E3F",
   "jp": "チェリパの\n生写真㈱\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nCheripa ㈱\nSuper rare♪"
+  "en": "A candid photo of\nCheripa㈱\nSuper rare♪"
  },
  {
   "id": "elf/5C7E5E",
@@ -20999,7 +20999,7 @@
   "id": "elf/5C7EA4",
   "jp": "クライティの\n生写真㈱\nレアもの♪",
   "w": 140,
-  "en": "A candid photo of\nClytie ㈱\nSuper rare♪"
+  "en": "A candid photo of\nClytie㈱\nSuper rare♪"
  },
  {
   "id": "elf/5C7EC5",
@@ -21065,7 +21065,7 @@
   "id": "elf/5C7F91",
   "jp": "嬉し恥ずかし\n愛のお手紙㈱",
   "w": 140,
-  "en": "A sweet, bashful\nletter of love ㈱"
+  "en": "A sweet, bashful\nletter of love㈱"
  },
  {
   "id": "elf/5C7FAB",
@@ -21767,7 +21767,7 @@
   "id": "elf/5C86EA",
   "jp": "光の力を象徴している。",
   "w": 220,
-  "en": "The very symbol oflight."
+  "en": "The very symbol of light."
  },
  {
   "id": "elf/5C8701",
@@ -21785,7 +21785,7 @@
   "id": "elf/5C8719",
   "jp": "風の力を象徴している。",
   "w": 220,
-  "en": "The very symbol ofwind."
+  "en": "The very symbol of wind."
  },
  {
   "id": "elf/5C8730",
@@ -21803,7 +21803,7 @@
   "id": "elf/5C8746",
   "jp": "火の力を象徴している。",
   "w": 220,
-  "en": "The very symbol offire."
+  "en": "The very symbol of fire."
  },
  {
   "id": "elf/5C875D",
@@ -21821,7 +21821,7 @@
   "id": "elf/5C8775",
   "jp": "水の力を象徴している。",
   "w": 220,
-  "en": "The very symbol ofwater."
+  "en": "The very symbol of water."
  },
  {
   "id": "elf/5C878C",
@@ -21839,7 +21839,7 @@
   "id": "elf/5C87A2",
   "jp": "地の力を象徴している。",
   "w": 220,
-  "en": "The very symbol ofearth."
+  "en": "The very symbol of earth."
  },
  {
   "id": "elf/5C87B9",
@@ -21923,7 +21923,7 @@
   "id": "elf/5C888E",
   "jp": "きもちいい風㈱\n誰か欲しい人\nいるかな？",
   "w": 140,
-  "en": "Ahh, a breeze ㈱\nWonder if anyone\nwants this?"
+  "en": "Ahh, a breeze㈱\nWonder if anyone\nwants this?"
  },
  {
   "id": "elf/5C88B5",
@@ -22019,13 +22019,13 @@
   "id": "elf/5C89C2",
   "jp": "うれしいレアアイテム㈱",
   "w": 220,
-  "en": "What a lovely rare item ㈱"
+  "en": "What a lovely rare item㈱"
  },
  {
   "id": "elf/5C89D9",
   "jp": "飾りのついた\nキーホルダー\nちょーレア㈱",
   "w": 140,
-  "en": "A key ring with\ndecorations.\nUltra rare ㈱"
+  "en": "A key ring with\ndecorations.\nUltra rare㈱"
  },
  {
   "id": "elf/5C8A00",
@@ -22055,13 +22055,13 @@
   "id": "elf/5C8A40",
   "jp": "強力なレアアイテム㈱",
   "w": 220,
-  "en": "A powerful rare item ㈱"
+  "en": "A powerful rare item㈱"
  },
  {
   "id": "elf/5C8A55",
   "jp": "不思議な\nサークレット。\nちょーレア㈱",
   "w": 140,
-  "en": "A mysterious\ncirclet.\nUltra rare ㈱"
+  "en": "A mysterious\ncirclet.\nUltra rare㈱"
  },
  {
   "id": "elf/5C8A7A",
@@ -22223,7 +22223,7 @@
   "id": "elf/5C8C54",
   "jp": "使うと瞬時に\n精霊の処へ♪",
   "w": 140,
-  "en": "Zips you off to\nthe spirit. ♪"
+  "en": "Zips you off to\nthe spirit.♪"
  },
  {
   "id": "elf/5C8C6E",
@@ -22463,7 +22463,7 @@
   "id": "elf/5C8F2F",
   "jp": "菌類㈱\nＨＰ---%5d\nＥｘｐ-%5d",
   "w": 140,
-  "en": "Fungus ㈱\nHP   %5d\nExp  %5d"
+  "en": "Fungus㈱\nHP   %5d\nEXP %5d"
  },
  {
   "id": "elf/5C8F4C",
@@ -22547,7 +22547,7 @@
   "id": "elf/5C903B",
   "jp": "ペットの\n成長を\n促進します♪",
   "w": 140,
-  "en": "Helps your pet\ngrow big and\nstrong. ♪"
+  "en": "Helps your pet\ngrow big and\nstrong.♪"
  },
  {
   "id": "elf/5C9058",
@@ -22755,7 +22755,7 @@
   "id": "elf/5C9269",
   "jp": "超極上の酒㈱\nＨＰを\n１００回復。",
   "w": 140,
-  "en": "Sublime booze ㈱\nRestores\n100 HP."
+  "en": "Sublime booze㈱\nRestores\n100 HP."
  },
  {
   "id": "elf/5C928A",
@@ -25173,25 +25173,25 @@
   "id": "elf/5CBA42",
   "jp": "{L01}ボクたちの村♪",
   "w": 320,
-  "en": "{L01}Our very own village ♪"
+  "en": "{L01}Our very own village♪"
  },
  {
   "id": "elf/5CBA54",
   "jp": "{L01}わたしたちの村♪",
   "w": 320,
-  "en": "{L01}Our village! ♪"
+  "en": "{L01}Our village!♪"
  },
  {
   "id": "elf/5CBA68",
   "jp": "{L01}ボクたちの家♪",
   "w": 320,
-  "en": "{L01}Our home sweet home ♪"
+  "en": "{L01}Our home sweet home♪"
  },
  {
   "id": "elf/5CBA7A",
   "jp": "{L01}わたしたちの家♪",
   "w": 320,
-  "en": "{L01}Our house! ♪"
+  "en": "{L01}Our house!♪"
  },
  {
   "id": "elf/5CBA8E",
@@ -25233,7 +25233,7 @@
   "id": "elf/5CBB48",
   "jp": "{L01}ここの料理はアルジェス１♪",
   "w": 320,
-  "en": "{L01}The best food in all of Arges! ♪"
+  "en": "{L01}The best food in all of Arges!♪"
  },
  {
   "id": "elf/5CBB66",
@@ -25281,7 +25281,7 @@
   "id": "elf/5CBC38",
   "jp": "{L01}とっても水が‡麗で冷たい☆",
   "w": 320,
-  "en": "{L01}The water's so clear and cold! ☆"
+  "en": "{L01}The water's so clear and cold!☆"
  },
  {
   "id": "elf/5CBC56",
@@ -25329,7 +25329,7 @@
   "id": "elf/5CBD1E",
   "jp": "{L01}ゲームしよ、ゲーム♪",
   "w": 320,
-  "en": "{L01}Let's play a game! C'mon! ♪"
+  "en": "{L01}Let's play a game! C'mon!♪"
  },
  {
   "id": "elf/5CBD36",
@@ -29199,7 +29199,7 @@
   "id": "elf/5CE736",
   "jp": "聖獣だったが、今は",
   "w": 220,
-  "en": "guarded the temple, it is"
+  "en": "guarded the shrine, it is"
  },
  {
   "id": "elf/5CE749",
@@ -29289,7 +29289,7 @@
   "id": "elf/5CE85B",
   "jp": "神殿を守る番犬だったが",
   "w": 220,
-  "en": "A watchdog of the temple."
+  "en": "A watchdog of the shrine."
  },
  {
   "id": "elf/5CE872",
@@ -30303,7 +30303,7 @@
   "id": "elf/5CF4C0",
   "jp": "口癖は「ヒギャ！」",
   "w": 240,
-  "en": "Catchphrase: \"Fiaargh!\""
+  "en": "Catchphrase: \"Graaah!\""
  },
  {
   "id": "elf/5CF4D3",
@@ -30315,7 +30315,7 @@
   "id": "elf/5CF4EA",
   "jp": "口癖は「ミギャ！」",
   "w": 240,
-  "en": "Catchphrase: \"Wataargh!\""
+  "en": "Catchphrase: \"Glub!\""
  },
  {
   "id": "elf/5CF4FD",
@@ -30327,7 +30327,7 @@
   "id": "elf/5CF514",
   "jp": "口癖は「カギャ！」",
   "w": 240,
-  "en": "Catchphrase: \"Windaargh!\""
+  "en": "Catchphrase: \"Skree!\""
  },
  {
   "id": "elf/5CF527",
@@ -30339,7 +30339,7 @@
   "id": "elf/5CF53E",
   "jp": "口癖は「チギャ！」",
   "w": 240,
-  "en": "Catchphrase: \"Eartaargh!\""
+  "en": "Catchphrase: \"Graah!\""
  },
  {
   "id": "elf/5CF551",
@@ -30819,7 +30819,7 @@
   "id": "elf/5CFBDB",
   "jp": "■風の宝玉ゲット、軽い♪",
   "w": 240,
-  "en": "* Got the wind orb! So light! ♪"
+  "en": "* Got the wind orb! So light!♪"
  },
  {
   "id": "elf/5CFBF4",
@@ -30843,7 +30843,7 @@
   "id": "elf/5CFC3F",
   "jp": "■風の宝玉入手、さわっ♪",
   "w": 240,
-  "en": "* Found the wind orb. Swish ♪"
+  "en": "* Found the wind orb. Swish♪"
  },
  {
   "id": "elf/5CFC64",
@@ -30897,7 +30897,7 @@
   "id": "elf/5CFCF8",
   "jp": "■光の宝玉を入手、きら♪",
   "w": 240,
-  "en": "* Found the light orb. Gleam ♪"
+  "en": "* Found the light orb. Gleam♪"
  },
  {
   "id": "elf/5CFD11",
@@ -30993,7 +30993,7 @@
   "id": "elf/5CFE52",
   "jp": "いけど、わたしは無制限♪",
   "w": 240,
-  "en": "but for me there's no limit! ♪"
+  "en": "but for me there's no limit!♪"
  },
  {
   "id": "elf/5CFE6B",
@@ -31341,7 +31341,7 @@
   "id": "elf/5D0340",
   "jp": "■砂袋の力によって、",
   "w": 240,
-  "en": "* The sandbag did its thing, and"
+  "en": "* The Bag of Sand worked, and"
  },
  {
   "id": "elf/5D0355",
@@ -31359,7 +31359,7 @@
   "id": "elf/5D037D",
   "jp": "ありつけるかも♪",
   "w": 240,
-  "en": "treasure in it for me! ♪"
+  "en": "treasure in it for me!♪"
  },
  {
   "id": "elf/5D038E",
@@ -31383,7 +31383,7 @@
   "id": "elf/5D03CB",
   "jp": "階段の下に答えはある！",
   "w": 240,
-  "en": "that the sandbag revealed!"
+  "en": "that the Bag of Sand revealed!"
  },
  {
   "id": "elf/5D03E2",
@@ -31617,7 +31617,7 @@
   "id": "elf/5D070C",
   "jp": "だらけのダンジョン㈱",
   "w": 240,
-  "en": "just full of maids ㈱"
+  "en": "just full of maids㈱"
  },
  {
   "id": "elf/5D0721",
@@ -31713,13 +31713,13 @@
   "id": "elf/5D087C",
   "jp": "と～ってもカワイイ子犬㈱",
   "w": 240,
-  "en": "the cuuutest puppy ever ㈱"
+  "en": "the cuuutest puppy ever㈱"
  },
  {
   "id": "elf/5D0895",
   "jp": "ずっと一緒だよ♪",
   "w": 240,
-  "en": "We'll be together forever! ♪"
+  "en": "We'll be together forever!♪"
  },
  {
   "id": "elf/5D08A6",
@@ -31743,7 +31743,7 @@
   "id": "elf/5D08ED",
   "jp": "と～ってもカワイイ子猫㈱",
   "w": 240,
-  "en": "the cuuutest kitten ever ㈱"
+  "en": "the cuuutest kitten ever㈱"
  },
  {
   "id": "elf/5D0906",
@@ -31755,13 +31755,13 @@
   "id": "elf/5D092B",
   "jp": "{L02}飛行機を作ろう♪",
   "w": 240,
-  "en": "{L02}Let's Build a Plane! ♪"
+  "en": "{L02}Let's Build a Plane!♪"
  },
  {
   "id": "elf/5D093F",
   "jp": "{L48}飛行機を作ろう♪",
   "w": 240,
-  "en": "{L48}Let's Build a Plane! ♪"
+  "en": "{L48}Let's Build a Plane!♪"
  },
  {
   "id": "elf/5D0953",
@@ -31821,7 +31821,7 @@
   "id": "elf/5D0A1C",
   "jp": "役に立ったみたいだ♪",
   "w": 240,
-  "en": "we found were a real help! ♪"
+  "en": "we found were a real help!♪"
  },
  {
   "id": "elf/5D0A31",
@@ -31845,7 +31845,7 @@
   "id": "elf/5D0A78",
   "jp": "２人とも、満足そう☆",
   "w": 240,
-  "en": "They both look so happy. ☆"
+  "en": "They both look so happy.☆"
  },
  {
   "id": "elf/5D0A99",
@@ -32001,7 +32001,7 @@
   "id": "elf/5D0C9A",
   "jp": "使って宣伝しないとね☆",
   "w": 240,
-  "en": "and spread the word! ☆"
+  "en": "and spread the word!☆"
  },
  {
   "id": "elf/5D0CB1",
@@ -32127,7 +32127,7 @@
   "id": "elf/5D0E81",
   "jp": "■お酒をゲット♪",
   "w": 240,
-  "en": "* We got the liquor! ♪"
+  "en": "* We got the liquor!♪"
  },
  {
   "id": "elf/5D0E92",
@@ -32157,7 +32157,7 @@
   "id": "elf/5D0EF2",
   "jp": "鍵をもらった、やったね♪",
   "w": 240,
-  "en": "for a key. We did it! ♪"
+  "en": "for a key. We did it!♪"
  },
  {
   "id": "elf/5D0F17",
@@ -32217,7 +32217,7 @@
   "id": "elf/5D0FD0",
   "jp": "持っていこう♪",
   "w": 240,
-  "en": "my picture book along! ♪"
+  "en": "my picture book along!♪"
  },
  {
   "id": "elf/5D0FDF",
@@ -32265,7 +32265,7 @@
   "id": "elf/5D1074",
   "jp": "喜んでもらえて嬉しい☆",
   "w": 240,
-  "en": "I'm so glad they liked it. ☆"
+  "en": "I'm so glad they liked it.☆"
  },
  {
   "id": "elf/5D1097",
@@ -32289,7 +32289,7 @@
   "id": "elf/5D10D0",
   "jp": "妖精、本当にいたんだ♪",
   "w": 240,
-  "en": "me about are really real! ♪"
+  "en": "me about are really real!♪"
  },
  {
   "id": "elf/5D10E7",
@@ -32331,7 +32331,7 @@
   "id": "elf/5D116F",
   "jp": "姉としては複雑な気分ね☆",
   "w": 240,
-  "en": "As his sister, I'm torn. ☆"
+  "en": "As his sister, I'm torn.☆"
  },
  {
   "id": "elf/5D1188",
@@ -32367,7 +32367,7 @@
   "id": "elf/5D11F5",
   "jp": "■水の鍵を族長に戴いた。",
   "w": 240,
-  "en": "* The Chief gave us a Water Key."
+  "en": "* We got the Chief's Water Key."
  },
  {
   "id": "elf/5D120E",
@@ -32433,7 +32433,7 @@
   "id": "elf/5D12DA",
   "jp": "そして免許皆伝、やった♪",
   "w": 240,
-  "en": "And now I have full mastery! ♪"
+  "en": "And now I have full mastery!♪"
  },
  {
   "id": "elf/5D12F3",
@@ -32697,7 +32697,7 @@
   "id": "elf/5D16B6",
   "jp": "これでやっと一安心♪",
   "w": 240,
-  "en": "What a relief! ♪"
+  "en": "What a relief!♪"
  },
  {
   "id": "elf/5D16D7",
@@ -32895,7 +32895,7 @@
   "id": "elf/5D19B9",
   "jp": "になった。自業自得ね♪",
   "w": 240,
-  "en": "Serves him right. ♪"
+  "en": "Serves him right.♪"
  },
  {
   "id": "elf/5D19D0",
@@ -33369,7 +33369,7 @@
   "id": "elf/5D205E",
   "jp": "ゆっくり休んでて頂戴♪",
   "w": 240,
-  "en": "and have a nice long rest. ♪"
+  "en": "and have a nice long rest.♪"
  },
  {
   "id": "elf/5D2075",
@@ -33549,7 +33549,7 @@
   "id": "elf/5D22DC",
   "jp": "ついに夢の１０万ペンネ㈱",
   "w": 240,
-  "en": "100,000 penne, here I come ㈱"
+  "en": "100,000 penne, here I come㈱"
  },
  {
   "id": "elf/5D22F5",
@@ -33561,7 +33561,7 @@
   "id": "elf/5D230E",
   "jp": "達成感で胸が一杯だ☆",
   "w": 240,
-  "en": "I feel such a sense of pride. ☆"
+  "en": "I feel such a sense of pride.☆"
  },
  {
   "id": "elf/5D2323",
@@ -33609,7 +33609,7 @@
   "id": "elf/5D23BE",
   "jp": "経験ができたからね♪",
   "w": 240,
-  "en": "many experiences, after all! ♪"
+  "en": "many experiences, after all!♪"
  },
  {
   "id": "elf/5D23DF",
@@ -33651,7 +33651,7 @@
   "id": "elf/5D2457",
   "jp": "■聖騎士、†女姫、魔王…",
   "w": 240,
-  "en": "* Knight, princess, dark lord..."
+  "en": "* Knight, princess, Demon Lord:"
  },
  {
   "id": "elf/5D2470",
@@ -33981,7 +33981,7 @@
   "id": "elf/5D28E2",
   "jp": "感じでワクワクする♪",
   "w": 240,
-  "en": "I'm so excited! ♪"
+  "en": "I'm so excited!♪"
  },
  {
   "id": "elf/5D28F7",
@@ -34143,7 +34143,7 @@
   "id": "elf/5D2B2F",
   "jp": "{L02}覆面男とコルベット",
   "w": 240,
-  "en": "{L02}Mask Guy and Corvette"
+  "en": "{L02}The Masked Man and Corvette"
  },
  {
   "id": "elf/5D2B45",
@@ -34203,7 +34203,7 @@
   "id": "elf/5D2BFB",
   "jp": "わたしって天才じゃん♪",
   "w": 240,
-  "en": "I'm a genius! ♪"
+  "en": "I'm a genius!♪"
  },
  {
   "id": "elf/5D2C12",
@@ -34263,7 +34263,7 @@
   "id": "elf/5D2CCB",
   "jp": "{L02}覆面の男、再び",
   "w": 240,
-  "en": "{L02}Mask Guy Returns"
+  "en": "{L02}The Masked Man Returns"
  },
  {
   "id": "elf/5D2CDD",
@@ -34557,7 +34557,7 @@
   "id": "elf/5D30F4",
   "jp": "盛り沢山…ふふふ㈱",
   "w": 240,
-  "en": "sweets, too... Hee hee hee ㈱"
+  "en": "sweets, too... Hee hee hee㈱"
  },
  {
   "id": "elf/5D3107",
@@ -34611,7 +34611,7 @@
   "id": "elf/5D31A5",
   "jp": "{L02}謎の覆面男、現る",
   "w": 240,
-  "en": "{L02}Enter: Mask Guy"
+  "en": "{L02}Enter: the Masked Man"
  },
  {
   "id": "elf/5D31B9",
@@ -34797,7 +34797,7 @@
   "id": "elf/5D344E",
   "jp": "出てきたので嬉しい♪",
   "w": 240,
-  "en": "lesson. That made my day ♪"
+  "en": "lesson. That made my day♪"
  },
  {
   "id": "elf/5D3463",
@@ -35025,7 +35025,7 @@
   "id": "elf/5D3CD9",
   "jp": "{L01}確認{L01}\n\nデスクトップ上でペットが\nアイテムを入手しました。\n「我が家」の倉庫にあります。",
   "w": 480,
-  "en": "{L01}Notice{L01}\n\nYour pet found an item on the\ndesktop. It has been put in the\nstoreroom at \"My Home\"."
+  "en": "{L01}Notice{L01}\n\nYour pet found an item on the\ndesktop. It has been put into\nstorage at \"My Home\"."
  },
  {
   "id": "elf/5D3EC0",

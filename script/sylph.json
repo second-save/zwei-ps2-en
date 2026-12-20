@@ -141,7 +141,7 @@
   "id": "sylph/3/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ひっ、に、人間！？",
-  "en": "Eek! H-humans?!"
+  "en": "Eek! H-humans!?"
  },
  {
   "id": "sylph/3/1",
@@ -201,7 +201,7 @@
   "id": "sylph/3/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "う、うん。",
-  "en": "O-okay."
+  "en": "Y-yeah."
  },
  {
   "id": "sylph/3/11",
@@ -255,7 +255,7 @@
   "id": "sylph/3/19",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ふふ、よろしく。",
-  "en": "Heh. A pleasure to meet you."
+  "en": "Hee hee. A pleasure to meet you."
  },
  {
   "id": "sylph/3/20",
@@ -369,7 +369,7 @@
   "id": "sylph/3/38",
   "head": "{L35}{n29}\n{L33}",
   "jp": "数百年～っ？",
-  "en": "Several HUNDRED years?!"
+  "en": "Several HUNDRED years!?"
  },
  {
   "id": "sylph/3/39",
@@ -381,7 +381,7 @@
   "id": "sylph/3/40",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ふふ、そうよ。",
-  "en": "Heh. I was indeed."
+  "en": "Hee hee. I was indeed."
  },
  {
   "id": "sylph/3/41",
@@ -453,7 +453,7 @@
   "id": "sylph/3/52",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、はい。",
-  "en": "Oh, okay."
+  "en": "Oh, right."
  },
  {
   "id": "sylph/4/0",
@@ -519,7 +519,7 @@
   "id": "sylph/4/10",
   "head": "{L03}{n21}\n{L02}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes, Chief."
  },
  {
   "id": "sylph/4/11",
@@ -542,13 +542,13 @@
   "id": "sylph/4/14",
   "head": "{L35}{n29}\n{L33}",
   "jp": "もしかして、宝物の鍵っ！？",
-  "en": "Is it the key to a treasure?!"
+  "en": "Is it the key to a treasure!?"
  },
  {
   "id": "sylph/4/15",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふふふ。\nそれは自分たちで\n確かめてみてください。",
-  "en": "Heh heh. That is for the two of you to find out."
+  "en": "Hee hee. That is for the two of you to find out."
  },
  {
   "id": "sylph/4/16",
@@ -626,6 +626,6 @@
   "id": "sylph/4/28",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ふふ。\nたまには、ここに\n遊びにきてくださいね。",
-  "en": "Heh. Do come and visit us from time to time."
+  "en": "Hee hee. Do come and visit us from time to time."
  }
 ]

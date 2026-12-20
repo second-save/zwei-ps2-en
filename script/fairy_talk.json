@@ -51,7 +51,7 @@
   "id": "fairy_talk/3/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そして、悪魔側の四魔将たちとの\n戦いの末、その力のほとんどを\n失ってしまいました。",
-  "en": "And after battling the demons' Four Demon Generals, they lost nearly all of their power."
+  "en": "And after the battle against the Four Demon Generals, they lost nearly all of their power."
  },
  {
   "id": "fairy_talk/3/2",
@@ -437,7 +437,7 @@
   "id": "fairy_talk/20/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いらっしゃいませ。\nミルフのお店へようこそ☆",
-  "en": "Hello there. Welcome to Mylph's shop ☆"
+  "en": "Hello there. Welcome to Mylph's shop☆"
  },
  {
   "id": "fairy_talk/21/0",
@@ -653,19 +653,19 @@
   "id": "fairy_talk/37/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お～いらは鍛冶屋\n仕事一筋、頑固者～♪",
-  "en": "Oh, I'm a smith, I live to work, as stubborn as they come ♪"
+  "en": "Oh, I'm a smith, I live to work, as stubborn as they come♪"
  },
  {
   "id": "fairy_talk/37/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今日も～明日も～\n自慢の槌でキンコンカン♪",
-  "en": "Today, tomorrow, every day, my trusty hammer goes clang-clang-clang ♪"
+  "en": "Today, tomorrow, every day, my trusty hammer goes clang-clang-clang♪"
  },
  {
   "id": "fairy_talk/37/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "細工もトラップもお手のもの～♪\nと、くらぁ！",
-  "en": "Fancy work or booby traps, I'll make 'em all for you ♪ Oh yeah!"
+  "en": "Fancy work or booby traps, I'll make 'em all for you♪ Oh yeah!"
  },
  {
   "id": "fairy_talk/37/3",
@@ -742,19 +742,19 @@
   "id": "fairy_talk/41/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お～いらは鍛冶屋\n仕事一筋、頑固者～♪",
-  "en": "Oh, I'm a smith, I live to work, as stubborn as they come ♪"
+  "en": "Oh, I'm a smith, I live to work, as stubborn as they come♪"
  },
  {
   "id": "fairy_talk/41/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今日も～明日も～\n自慢の槌でキンコンカン♪",
-  "en": "Today, tomorrow, every day, my trusty hammer goes clang-clang-clang ♪"
+  "en": "Today, tomorrow, every day, my trusty hammer goes clang-clang-clang♪"
  },
  {
   "id": "fairy_talk/41/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "細工もトラップもお手のもの～♪\nと、くらぁ！",
-  "en": "Fancy work or booby traps, I'll make 'em all for you ♪ Oh yeah!"
+  "en": "Fancy work or booby traps, I'll make 'em all for you♪ Oh yeah!"
  },
  {
   "id": "fairy_talk/41/3",
@@ -807,19 +807,19 @@
   "id": "fairy_talk/42/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お～いらは鍛冶屋\n仕事一筋、頑固者～♪",
-  "en": "Oh, I'm a smith, I live to work, as stubborn as they come ♪"
+  "en": "Oh, I'm a smith, I live to work, as stubborn as they come♪"
  },
  {
   "id": "fairy_talk/42/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今日も～明日も～\n自慢の槌でキンコンカン♪",
-  "en": "Today, tomorrow, every day, my trusty hammer goes clang-clang-clang ♪"
+  "en": "Today, tomorrow, every day, my trusty hammer goes clang-clang-clang♪"
  },
  {
   "id": "fairy_talk/42/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "細工もトラップもお手のもの～♪\nと、くらぁ！",
-  "en": "Fancy work or booby traps, I'll make 'em all for you ♪ Oh yeah!"
+  "en": "Fancy work or booby traps, I'll make 'em all for you♪ Oh yeah!"
  },
  {
   "id": "fairy_talk/42/3",
@@ -1216,7 +1216,7 @@
   "id": "fairy_talk/62/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（駆けつけたいのは\nヤマヤマじゃが…）",
-  "en": "(I'd dearly love to rush to their side, but...)"
+  "en": "(I'd dearly love to rush to his side, but...)"
  },
  {
   "id": "fairy_talk/63/0",
@@ -1228,7 +1228,7 @@
   "id": "fairy_talk/63/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "（駆けつけたいのは\nヤマヤマじゃが…）",
-  "en": "(I'd dearly love to rush to their side, but...)"
+  "en": "(I'd dearly love to rush to his side, but...)"
  },
  {
   "id": "fairy_talk/63/2",
@@ -1300,7 +1300,7 @@
   "id": "fairy_talk/68/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "イッヒッヒッ、\n宴会が楽しみじゃのう。",
-  "en": "Ee-hee-hee! I can't wait for the party."
+  "en": "Ee-hee-hee! I can't wait for the feast."
  },
  {
   "id": "fairy_talk/68/1",
@@ -1324,7 +1324,7 @@
   "id": "fairy_talk/69/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes."
  },
  {
   "id": "fairy_talk/69/2",
@@ -1732,7 +1732,7 @@
   "id": "fairy_talk/91/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おかげでちらほらお客さんが\n来てくれるようになったわ。\nどうも、ありがとねっ☆",
-  "en": "Thanks to you, we're starting to get a guest here and there. I really appreciate it ☆"
+  "en": "Thanks to you, we're starting to get a guest here and there. I really appreciate it☆"
  },
  {
   "id": "fairy_talk/91/2",
@@ -2617,7 +2617,7 @@
   "id": "fairy_talk/121/27",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、はい。",
-  "en": "Oh, okay."
+  "en": "Oh, right."
  },
  {
   "id": "fairy_talk/121/28",

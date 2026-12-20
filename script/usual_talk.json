@@ -51,7 +51,7 @@
   "id": "usual_talk/2/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "（女神の宝玉のおかげで\n魔王にも勝てたワケだしね…）",
-  "en": "(We did beat the Demon Lord thanks to the goddesses' orbs, after all...)"
+  "en": "(We did beat the Demon Lord thanks to the Goddess's orbs, after all...)"
  },
  {
   "id": "usual_talk/2/6",
@@ -63,7 +63,7 @@
   "id": "usual_talk/2/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes, Sister."
  },
  {
   "id": "usual_talk/2/8",
@@ -213,7 +213,7 @@
   "id": "usual_talk/6/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes, Sister."
  },
  {
   "id": "usual_talk/6/3",
@@ -267,7 +267,7 @@
   "id": "usual_talk/8/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "うん。",
-  "en": "Okay."
+  "en": "Yeah."
  },
  {
   "id": "usual_talk/8/3",
@@ -291,7 +291,7 @@
   "id": "usual_talk/8/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes."
  },
  {
   "id": "usual_talk/8/7",
@@ -399,13 +399,13 @@
   "id": "usual_talk/12/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "これも女神の\n加護によるものでしょう。",
-  "en": "This, too, must be the protection of the goddess."
+  "en": "This, too, must be the Goddess's protection at work."
  },
  {
   "id": "usual_talk/13/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "きっと女神は、あなた達を\n見守って下さっているのでしょう。",
-  "en": "I'm sure the goddess is watching over you both."
+  "en": "I'm sure the Goddess is watching over you both."
  },
  {
   "id": "usual_talk/13/1",
@@ -501,7 +501,7 @@
   "id": "usual_talk/17/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "女神に仕える私にとって、\nあなたたちは実の子供と同じ…",
-  "en": "I serve the goddess, so you two are the same as my own children to me..."
+  "en": "I serve the Goddess, so you two are the same as my own children to me..."
  },
  {
   "id": "usual_talk/17/1",
@@ -549,7 +549,7 @@
   "id": "usual_talk/19/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あなた達に女神の\nご加護がありますように…",
-  "en": "May the goddess protect you both..."
+  "en": "May the Goddess protect you both..."
  },
  {
   "id": "usual_talk/20/0",
@@ -723,7 +723,7 @@
   "id": "usual_talk/22/23",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes, Sister."
  },
  {
   "id": "usual_talk/22/24",
@@ -1365,7 +1365,7 @@
   "id": "usual_talk/42/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "こんにちは。",
-  "en": "Hello there,"
+  "en": "Hello."
  },
  {
   "id": "usual_talk/42/3",
@@ -1521,7 +1521,7 @@
   "id": "usual_talk/49/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ええ！？\nおじいちゃんの秘蔵のお酒？",
-  "en": "Whaaat?! Grandpa's secret stash?"
+  "en": "Whaaat!? Grandpa's secret stash?"
  },
  {
   "id": "usual_talk/49/1",
@@ -1718,7 +1718,7 @@
   "id": "usual_talk/57/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "地震、大きかったわねぇ！",
-  "en": "Wasn't that a big earthquake?!"
+  "en": "Wasn't that a big earthquake!?"
  },
  {
   "id": "usual_talk/57/1",
@@ -1856,13 +1856,13 @@
   "id": "usual_talk/63/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "わたし達、森で妖精に会ったの！\nスゴいでしょ！？",
-  "en": "We met fairies in the woods! Isn't that awesome?!"
+  "en": "We met fairies in the woods! Isn't that awesome!?"
  },
  {
   "id": "usual_talk/63/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "本当！？\nそれはステキねぇ！",
-  "en": "Really?! Oh, how lovely!"
+  "en": "Really!? Oh, how lovely!"
  },
  {
   "id": "usual_talk/63/3",
@@ -2042,7 +2042,7 @@
   "id": "usual_talk/69/4",
   "head": "{L03}{n20}\n{L02}",
   "jp": "{n29}ったら…\nシスターに怒られちゃうわよ？",
-  "en": "Oh, {n29}... The Sister will scold you, you know."
+  "en": "Oh, {n29}... Sister will scold you, you know."
  },
  {
   "id": "usual_talk/69/5",
@@ -2108,7 +2108,7 @@
   "id": "usual_talk/70/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "シスター、怒ると怖いわよ～。",
-  "en": "The Sister is scary when she's angry, you know."
+  "en": "Sister is scary when she's angry, you know."
  },
  {
   "id": "usual_talk/70/2",
@@ -2168,7 +2168,7 @@
   "id": "usual_talk/71/7",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ！",
-  "en": "Yes, sir!"
+  "en": "Yes, we are!"
  },
  {
   "id": "usual_talk/71/8",
@@ -2611,7 +2611,7 @@
   "id": "usual_talk/97/6",
   "head": "{L34}{n30}\n{L33}",
   "jp": "…はい！",
-  "en": "...Yes, Sister!"
+  "en": "...Yes, sir!"
  },
  {
   "id": "usual_talk/97/7",
@@ -3018,7 +3018,7 @@
   "id": "usual_talk/113/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "はは…\nそう言ってもらえると嬉しいな。",
-  "en": "Haha... I'm glad to hear you say that."
+  "en": "Ha ha... I'm glad to hear you say that."
  },
  {
   "id": "usual_talk/113/7",
@@ -4199,7 +4199,7 @@
   "id": "usual_talk/167/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ちゃんと気づいてよね！",
-  "en": "You gotta notice, okay?!"
+  "en": "You gotta notice, okay!?"
  },
  {
   "id": "usual_talk/168/0",

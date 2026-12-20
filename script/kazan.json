@@ -21,7 +21,7 @@
   "id": "kazan/2/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちょっと{n30}…\nなに、ノンキに挨拶してんの！",
-  "en": "Hey, {n30}... Why are you being all chummy with them?!"
+  "en": "Hey, {n30}... Why are you being all chummy with them!?"
  },
  {
   "id": "kazan/2/2",
@@ -33,7 +33,7 @@
   "id": "kazan/2/3",
   "head": "{L03}{n21}\n{L02}",
   "jp": "お前なんかに、馴れ馴れしく\nされる筋合いはねーぞ！",
-  "en": "Who said you could get friendly with us, huh?!"
+  "en": "Who said you could get friendly with us, huh!?"
  },
  {
   "id": "kazan/2/4",
@@ -296,7 +296,7 @@
   "id": "kazan/2/47",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、はい。",
-  "en": "Oh, okay."
+  "en": "Oh, right."
  },
  {
   "id": "kazan/2/48",
@@ -986,7 +986,7 @@
   "id": "kazan/7/19",
   "head": "{L03}謎の男\n{L02}",
   "jp": "２人で１つのコンボをためると\nこの技がストックされるのだ。",
-  "en": "When the two of you build up a single combo together, you put this technique in stock."
+  "en": "When the two of you build up a single combo together, this technique gets stored, ready to use."
  },
  {
   "id": "kazan/7/20",
@@ -1646,7 +1646,7 @@
   "id": "kazan/17/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『もし、三者となるものに\n心当たりがなければ、ヒポリタの丘に\nその姿を求めよ。』",
-  "en": "'If ye know of none to be thy third, seek them upon Hippolyta Hill.'"
+  "en": "'If you know of no one who could be the third, seek that one on Hippolyta Hill.'"
  },
  {
   "id": "kazan/17/3",
@@ -1676,7 +1676,7 @@
   "id": "kazan/18/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "『２人で１つのコンボを貯めるべし。\nさすれば、おまけの一撃同様に\nこの技がストックされよう。』",
-  "en": "'Build up a single combo together, and this technique will be put in stock, just like a bonus strike.'"
+  "en": "'Build up a single combo together, and this technique will be stored, just like a bonus strike.'"
  },
  {
   "id": "kazan/19/0",

@@ -2144,7 +2144,7 @@
   "id": "usual_talk4/58/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "さっき、この納屋の前を\n妙な男が通り過ぎて行ったぞ。",
-  "en": "Some strange man just walked past this shed."
+  "en": "Some strange man just walked past this barn."
  },
  {
   "id": "usual_talk4/58/1",
@@ -2180,7 +2180,7 @@
   "id": "usual_talk4/59/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それ以外の日は、\n《スピリ迷宮》の番人を\nしなくちゃなんねえ。",
-  "en": "Every other day, I'm stuck standing guard at the Spiri Labyrinth."
+  "en": "Every other day, I'm stuck standing guard at Spiri Labyrinth."
  },
  {
   "id": "usual_talk4/59/2",
@@ -2675,13 +2675,13 @@
   "id": "usual_talk4/80/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "兄貴ならスピリ迷宮の\n入口にいるはずだぜ。",
-  "en": "He should be at the entrance to the Spiri Labyrinth."
+  "en": "He should be at the entrance to Spiri Labyrinth."
  },
  {
   "id": "usual_talk4/80/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "スピリ迷宮の場所なら\nヒポリタの丘の先にある\n穴ボコの辺りだよ。",
-  "en": "The Spiri Labyrinth? It's past Hippolyta Hill, over by that big hole in the ground."
+  "en": "Spiri Labyrinth? It's past Hippolyta Hill, over by that big hole in the ground."
  },
  {
   "id": "usual_talk4/81/0",
@@ -4180,7 +4180,7 @@
   "id": "usual_talk4/148/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんだと～！？",
-  "en": "Say WHAT?!"
+  "en": "Say WHAT!?"
  },
  {
   "id": "usual_talk4/148/8",
@@ -4563,7 +4563,7 @@
   "id": "usual_talk4/158/25",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はいっ！",
-  "en": "Yes, sir!"
+  "en": "We will!"
  },
  {
   "id": "usual_talk4/159/0",
@@ -4995,7 +4995,7 @@
   "id": "usual_talk4/173/10",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ええっ！？",
-  "en": "Whaaat?!"
+  "en": "Whaaat!?"
  },
  {
   "id": "usual_talk4/173/11",
@@ -5487,7 +5487,7 @@
   "id": "usual_talk4/181/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "女神様のおかげかもしれないな。",
-  "en": "Maybe the goddess was looking out for me."
+  "en": "Maybe the Goddess was looking out for me."
  },
  {
   "id": "usual_talk4/181/2",

@@ -33,7 +33,7 @@
   "id": "event01/3/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ドラゴンってこわいよ。\nああ、早くどっか行って\nくれないかな。",
-  "en": "Dragons are scary. Oh, I wish it would hurry up and go away."
+  "en": "That dragon's scary. Oh, I wish it would hurry up and go away."
  },
  {
   "id": "event01/4/0",
@@ -141,19 +141,19 @@
   "id": "event01/8/1",
   "head": "{L34}{n00}\n{L33}",
   "jp": "面白い話\n聞いちゃいました♪",
-  "en": "We heard a very interesting story ♪"
+  "en": "We heard a very interesting story♪"
  },
  {
   "id": "event01/8/2",
   "head": "{L35}{n00}\n{L33}",
   "jp": "本ももらっちゃった♪",
-  "en": "And I scored a book, too ♪"
+  "en": "And I scored a book, too♪"
  },
  {
   "id": "event01/8/3",
   "head": "{L34}{n00}\n{L33}",
   "jp": "それに本まで\nもらっちゃって♪",
-  "en": "And we even got a book out of it ♪"
+  "en": "And we even got a book out of it♪"
  },
  {
   "id": "event01/8/4",

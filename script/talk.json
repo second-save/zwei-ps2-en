@@ -171,7 +171,7 @@
   "id": "talk/4/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "え？\nパール姫がさらわれたの！",
-  "en": "What?! Princess Pearl's been kidnapped?!"
+  "en": "What!? Princess Pearl's been kidnapped!?"
  },
  {
   "id": "talk/4/3",
@@ -333,7 +333,7 @@
   "id": "talk/7/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "よくわかったね！",
-  "en": "How'd you know?!"
+  "en": "How'd you know!?"
  },
  {
   "id": "talk/7/7",
@@ -405,7 +405,7 @@
   "id": "talk/8/2",
   "head": "{L35}{n29}\n{L33}",
   "jp": "よくわかったね！",
-  "en": "How'd you know?!"
+  "en": "How'd you know!?"
  },
  {
   "id": "talk/8/3",
@@ -1005,7 +1005,7 @@
   "id": "talk/25/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes."
  },
  {
   "id": "talk/25/2",
@@ -1185,7 +1185,7 @@
   "id": "talk/27/21",
   "head": "{L03}{n20}\n{L02}",
   "jp": "本当ですか！\nそれじゃあもう\nすぐにでも行けます。",
-  "en": "Truly?! Then we can leave this very moment."
+  "en": "Truly!? Then we can leave this very moment."
  },
  {
   "id": "talk/27/22",
@@ -1767,7 +1767,7 @@
   "id": "talk/42/6",
   "head": "{L03}{n20}\n{L02}",
   "jp": "老人言うな！\nアタシゃまだ若いわい！！",
-  "en": "Who're you calling elderly?! I'm still in my prime!!"
+  "en": "Who're you calling elderly!? I'm still in my prime!!"
  },
  {
   "id": "talk/43/0",
@@ -1785,7 +1785,7 @@
   "id": "talk/43/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "しばらく顔も見せんで\nなにをやっとるんじゃい！",
-  "en": "You haven't shown your faces in ages! What have you been up to?!"
+  "en": "You haven't shown your faces in ages! What have you been up to!?"
  },
  {
   "id": "talk/43/3",
@@ -1905,7 +1905,7 @@
   "id": "talk/48/9",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ブー、なによぉ！",
-  "en": "Boo! What's THAT supposed to mean?!"
+  "en": "Boo! What's THAT supposed to mean!?"
  },
  {
   "id": "talk/48/10",
@@ -2065,7 +2065,7 @@
   "id": "talk/56/11",
   "head": "{L03}{n20}\n{L02}",
   "jp": "えっ、そうなの！！\nそれは大変だ！\nどうしよー！？",
-  "en": "What, he IS?! This is terrible! What do I do?!"
+  "en": "What, he IS!? This is terrible! What do I do!?"
  },
  {
   "id": "talk/56/12",
@@ -2467,7 +2467,7 @@
   "id": "talk/80/6",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なによー！！",
-  "en": "What's that supposed to mean?!"
+  "en": "What's that supposed to mean!?"
  },
  {
   "id": "talk/80/7",
@@ -2635,7 +2635,7 @@
   "id": "talk/84/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ともかく……\n今回のことをシスターに\n伝えておいてくれる？",
-  "en": "Anyway... would you let the Sister know about what happened?"
+  "en": "Anyway... would you let Sister know about what happened?"
  },
  {
   "id": "talk/84/6",
@@ -2659,7 +2659,7 @@
   "id": "talk/85/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今回のことをシスターに\n伝えておいてくれる？",
-  "en": "Would you let the Sister know about what happened?"
+  "en": "Would you let Sister know about what happened?"
  },
  {
   "id": "talk/85/1",
@@ -2767,7 +2767,7 @@
   "id": "talk/90/9",
   "head": "{L35}{n00}\n{L33}",
   "jp": "えっ、そんなに小さいの！",
-  "en": "What, it's THAT small?!"
+  "en": "What, it's THAT small!?"
  },
  {
   "id": "talk/90/10",
@@ -3259,7 +3259,7 @@
   "id": "talk/102/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "やっほー元気！！\nアタシは元気だよ！！",
-  "en": "Hiya! How are you?! I'm just great!!"
+  "en": "Hiya! How are you!? I'm just great!!"
  },
  {
   "id": "talk/102/1",
@@ -3301,7 +3301,7 @@
   "id": "talk/103/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "いらっしゃい！\nなんにしますか！",
-  "en": "Welcome! What'll it be?!"
+  "en": "Welcome! What'll it be!?"
  },
  {
   "id": "talk/103/1",
@@ -3319,7 +3319,7 @@
   "id": "talk/103/3",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ところでさー\n今、診療所に\n誰かいるでしょ！",
-  "en": "Oh, guess what! There's somebody at the clinic right now, isn't there?!"
+  "en": "Oh, guess what! There's somebody at the clinic right now, isn't there!?"
  },
  {
   "id": "talk/103/4",
@@ -3551,7 +3551,7 @@
   "id": "talk/110/7",
   "head": "{L35}{n00}\n{L33}",
   "jp": "でもシスターは\n他の大陸から来るのって\nすごく難しいって言ってたよ。",
-  "en": "But the Sister says it's super hard to get here from the other continents."
+  "en": "But Sister says it's super hard to get here from the other continents."
  },
  {
   "id": "talk/110/8",
@@ -3880,7 +3880,7 @@
   "id": "talk/117/12",
   "head": "{L35}{n00}\n{L33}",
   "jp": "値段って……\nお金取る気！？",
-  "en": "Price...? You're gonna charge us?!"
+  "en": "Price...? You're gonna charge us!?"
  },
  {
   "id": "talk/117/13",
@@ -3976,7 +3976,7 @@
   "id": "talk/123/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes."
  },
  {
   "id": "talk/123/2",

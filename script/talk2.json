@@ -531,7 +531,7 @@
   "id": "talk2/11/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ともかく……\n今回のことをシスターに\n伝えておいてくれる？",
-  "en": "Anyway... would you let the Sister know about what happened?"
+  "en": "Anyway... would you let Sister know about what happened?"
  },
  {
   "id": "talk2/11/6",
@@ -555,7 +555,7 @@
   "id": "talk2/12/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "今回のことをシスターに\n伝えておいてくれる？",
-  "en": "Would you let the Sister know about what happened?"
+  "en": "Would you let Sister know about what happened?"
  },
  {
   "id": "talk2/12/1",
@@ -969,7 +969,7 @@
   "id": "talk2/21/9",
   "head": "{L35}{n00}\n{L33}",
   "jp": "えっ、そんなに小さいの！",
-  "en": "What, it's THAT small?!"
+  "en": "What, it's THAT small!?"
  },
  {
   "id": "talk2/21/10",
@@ -1239,7 +1239,7 @@
   "id": "talk2/21/54",
   "head": "{L35}{n00}\n{L33}",
   "jp": "{n30}のことでしょ！！",
-  "en": "You mean {n30}, right?!"
+  "en": "You mean {n30}, right!?"
  },
  {
   "id": "talk2/21/55",
@@ -1287,13 +1287,13 @@
   "id": "talk2/22/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "だ、誰だっ！！",
-  "en": "Wh-who are you?!!"
+  "en": "Wh-who are you!?!"
  },
  {
   "id": "talk2/22/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "おのれ人間め……！\nお前たち何者だ！",
-  "en": "Curse you, humans...! Who are you?!"
+  "en": "Curse you, humans...! Who are you!?"
  },
  {
   "id": "talk2/22/3",
@@ -1561,7 +1561,7 @@
   "id": "talk2/28/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうだ、昔爺に教わった究極の\n「ツープラトン技」について\n教えてやるよ。",
-  "en": "Say, I'll tell you about the ultimate \"Tag-Team Attack\" that an old man taught me long ago."
+  "en": "Say, I'll tell you about the ultimate \"Double Team\" attack that an old man taught me long ago."
  },
  {
   "id": "talk2/28/3",
@@ -1578,7 +1578,7 @@
   "id": "talk2/28/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ある条件を満たすと\nさらに強力な究極の\n「ツープラトン技」が使えるんだよ。",
-  "en": "If you meet a certain condition, you can use something even stronger: the ultimate \"Tag-Team Attack\"."
+  "en": "If you meet a certain condition, you can use something even stronger: the ultimate \"Double Team\" attack."
  },
  {
   "id": "talk2/28/6",
@@ -1590,7 +1590,7 @@
   "id": "talk2/28/7",
   "head": "{L35}{n29}\n{L33}",
   "jp": "コンボって？\nコンボをためると？\n「おまけの一撃」？\n「ツープラトン技」\nもういいや",
-  "en": "What's a combo?\nWhat if I build one up?\n\"Bonus Strike\"?\n\"Tag-Team Attack\"\nThat's enough"
+  "en": "What's a combo?\nWhat if I build one up?\n\"Bonus Strike\"?\n\"Double Team\"?\nThat's enough"
  },
  {
   "id": "talk2/28/8",
@@ -1662,7 +1662,7 @@
   "id": "talk2/28/19",
   "head": "{L03}{n20}\n{L02}",
   "jp": "ある条件を満たすと\nさらに強力な究極の\n「ツープラトン技」が使えるんだ",
-  "en": "But if you meet a certain condition, you can use something even stronger: the ultimate \"Tag-Team Attack\"."
+  "en": "But if you meet a certain condition, you can use something even stronger: the ultimate \"Double Team\" attack."
  },
  {
   "id": "talk2/28/20",
@@ -2524,7 +2524,7 @@
   "id": "talk2/34/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "あ、あなたは誰……！？",
-  "en": "Wh-who are you...?!"
+  "en": "Wh-who are you...!?"
  },
  {
   "id": "talk2/34/1",
@@ -2602,7 +2602,7 @@
   "id": "talk2/35/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "国王に報告は！？",
-  "en": "Have you told the king?!"
+  "en": "Have you told the king!?"
  },
  {
   "id": "talk2/35/6",
@@ -2698,13 +2698,13 @@
   "id": "talk2/38/7",
   "head": "{L03}{n21}\n{L02}",
   "jp": "姫……！？",
-  "en": "Princess...?!"
+  "en": "Princess...!?"
  },
  {
   "id": "talk2/38/8",
   "head": "{L35}{n29}\n{L33}",
   "jp": "姫、どーしちゃったの！？",
-  "en": "Princess, what's happening to you?!"
+  "en": "Princess, what's happening to you!?"
  },
  {
   "id": "talk2/38/9",
@@ -2849,7 +2849,7 @@
  {
   "id": "talk2/43/2",
   "jp": "{n00}\n{L33}なんで！！",
-  "en": "{n00}\n{L33}How come?!"
+  "en": "{n00}\n{L33}How come!?"
  },
  {
   "id": "talk2/43/3",
@@ -2944,7 +2944,7 @@
   "id": "talk2/48/5",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんただれよ！！",
-  "en": "Who're YOU?!"
+  "en": "Who're YOU!?"
  },
  {
   "id": "talk2/48/6",
@@ -3070,7 +3070,7 @@
   "id": "talk2/49/10",
   "head": "{L03}パラディス\n{L02}",
   "jp": "そうだ、姫は！？",
-  "en": "The princess! Where is she?!"
+  "en": "The princess! Where is she!?"
  },
  {
   "id": "talk2/49/11",
@@ -3106,7 +3106,7 @@
   "id": "talk2/49/16",
   "head": "{L35}{n29}\n{L33}",
   "jp": "えっ、なになに？\n別の大陸から来たの！？",
-  "en": "Wait, what? You're from another continent?!"
+  "en": "Wait, what? You're from another continent!?"
  },
  {
   "id": "talk2/49/17",
@@ -3190,7 +3190,7 @@
   "id": "talk2/49/30",
   "head": "{L03}パラディス\n{L02}",
   "jp": "……なんだって！？",
-  "en": "...What did you say?!"
+  "en": "...What did you say!?"
  },
  {
   "id": "talk2/49/31",
@@ -3238,7 +3238,7 @@
   "id": "talk2/49/38",
   "head": "{L03}パラディス\n{L02}",
   "jp": "シルバ\n何を言うんだ！？",
-  "en": "Silva, what are you saying?!"
+  "en": "Silva, what are you saying!?"
  },
  {
   "id": "talk2/49/39",
@@ -3280,7 +3280,7 @@
   "id": "talk2/49/45",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あいつが姫を\nさらった魔物！？",
-  "en": "That's the monster who kidnapped the princess?!"
+  "en": "That's the monster who kidnapped the princess!?"
  },
  {
   "id": "talk2/49/46",
@@ -3352,7 +3352,7 @@
   "id": "talk2/49/57",
   "head": "{L03}パラディス\n{L02}",
   "jp": "なんで！！",
-  "en": "Why?!"
+  "en": "Why!?"
  },
  {
   "id": "talk2/49/58",
@@ -3364,7 +3364,7 @@
   "id": "talk2/49/59",
   "head": "{L03}{n21}\n{L02}",
   "jp": "ちょっとまった、２人とも。\nシスターに今回のことを\n報告してから行きなさい。",
-  "en": "Hold on, you two. Go and tell the Sister about all this before you leave."
+  "en": "Hold on, you two. Go and tell Sister about all this before you leave."
  },
  {
   "id": "talk2/49/60",
@@ -3726,7 +3726,7 @@
   "id": "talk2/74/0",
   "head": "{L35}{n00}\n{L33}",
   "jp": "なによこれ！\n入れないじゃない！！",
-  "en": "What gives?! We can't get in!!"
+  "en": "What gives!? We can't get in!!"
  },
  {
   "id": "talk2/74/1",
@@ -3808,7 +3808,7 @@
   "id": "talk2/79/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ちょっと！！\nまだ続くの！！！",
-  "en": "Hey!! There's MORE of this place?!"
+  "en": "Hey!! There's MORE of this place!?"
  },
  {
   "id": "talk2/79/1",
@@ -4066,7 +4066,7 @@
   "id": "talk2/93/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "どんな香りよ！！",
-  "en": "And what does danger smell like?!"
+  "en": "And what does danger smell like!?"
  },
  {
   "id": "talk2/94/0",
@@ -4575,7 +4575,7 @@
   "id": "talk2/117/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "……えっ、ピーチャムさん！？",
-  "en": "...Huh? Peacham?!"
+  "en": "...Huh? Peacham!?"
  },
  {
   "id": "talk2/117/6",
@@ -4683,7 +4683,7 @@
   "id": "talk2/122/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あれ……これって\n酒場のチェリパさんが\nほしがってたハーブかな！！",
-  "en": "Hey... Is this the herb that Cheripa at the tavern wanted?!"
+  "en": "Hey... Is this the herb that Cheripa at the tavern wanted!?"
  },
  {
   "id": "talk2/122/1",
@@ -4755,7 +4755,7 @@
   "id": "talk2/123/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes."
  },
  {
   "id": "talk2/123/9",
@@ -4923,7 +4923,7 @@
   "id": "talk2/124/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes."
  },
  {
   "id": "talk2/124/9",
@@ -5103,7 +5103,7 @@
   "id": "talk2/125/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes."
  },
  {
   "id": "talk2/125/9",
@@ -5283,7 +5283,7 @@
   "id": "talk2/126/8",
   "head": "{L34}{n30}\n{L33}",
   "jp": "はい。",
-  "en": "Yes, sir."
+  "en": "Yes."
  },
  {
   "id": "talk2/126/9",
@@ -5457,7 +5457,7 @@
   "id": "talk2/127/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "本当に火山まで行ったの！！",
-  "en": "Did he really go all the way to the volcano?!"
+  "en": "Did he really go all the way to the volcano!?"
  },
  {
   "id": "talk2/127/10",
@@ -5529,7 +5529,7 @@
   "id": "talk2/128/9",
   "head": "{L34}{n30}\n{L33}",
   "jp": "本当に火山まで行ったの！！",
-  "en": "Did he really go all the way to the volcano?!"
+  "en": "Did he really go all the way to the volcano!?"
  },
  {
   "id": "talk2/128/10",
@@ -5601,7 +5601,7 @@
   "id": "talk2/131/1",
   "head": "{L35}{n29}\n{L33}",
   "jp": "だれ！",
-  "en": "Who's there?!"
+  "en": "Who's there!?"
  },
  {
   "id": "talk2/131/2",
@@ -5823,7 +5823,7 @@
   "id": "talk2/137/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "飛行機だって！！\nシルバさんに知らせてあげよう。",
-  "en": "Did he say an airplane?! Let's go and tell Silva."
+  "en": "Did he say an airplane!? Let's go and tell Silva."
  },
  {
   "id": "talk2/137/6",
@@ -5865,7 +5865,7 @@
   "id": "talk2/138/5",
   "head": "{L34}{n30}\n{L33}",
   "jp": "飛行機だって！！\nシルバさんに知らせてあげよう。",
-  "en": "Did he say an airplane?! Let's go and tell Silva."
+  "en": "Did he say an airplane!? Let's go and tell Silva."
  },
  {
   "id": "talk2/138/6",
@@ -5883,7 +5883,7 @@
   "id": "talk2/139/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "本当ですか！！\nぜひ参加しないと！",
-  "en": "Is that true?! I simply must join him!"
+  "en": "Is that true!? I simply must join him!"
  },
  {
   "id": "talk2/139/2",
@@ -5972,7 +5972,7 @@
   "id": "talk2/143/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なんだろこれ！！",
-  "en": "What's this thing?!"
+  "en": "What's this thing!?"
  },
  {
   "id": "talk2/143/1",
@@ -6014,7 +6014,7 @@
   "id": "talk2/145/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "それはプロペラじゃないか！",
-  "en": "Hey, isn't that a propeller?!"
+  "en": "Hey, isn't that a propeller!?"
  },
  {
   "id": "talk2/145/1",
@@ -6116,7 +6116,7 @@
   "id": "talk2/151/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "もしかしてエンジンじゃないか！",
-  "en": "Wait, could that be an engine?!"
+  "en": "Wait, could that be an engine!?"
  },
  {
   "id": "talk2/151/1",
@@ -6158,7 +6158,7 @@
   "id": "talk2/154/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "なんだろこれ！！",
-  "en": "What's this thing?!"
+  "en": "What's this thing!?"
  },
  {
   "id": "talk2/154/1",
@@ -6372,7 +6372,7 @@
   "id": "talk2/164/11",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ほんとっ！？",
-  "en": "Really?!"
+  "en": "Really!?"
  },
  {
   "id": "talk2/164/12",
@@ -6738,7 +6738,7 @@
   "id": "talk2/180/0",
   "head": "{L35}{n29}\n{L33}",
   "jp": "何これ！！",
-  "en": "What is this?!"
+  "en": "What is this!?"
  },
  {
   "id": "talk2/180/1",
@@ -6840,7 +6840,7 @@
   "id": "talk2/183/12",
   "head": "{L34}{n30}\n{L33}",
   "jp": "うん。",
-  "en": "Okay."
+  "en": "Yeah."
  },
  {
   "id": "talk2/183/13",
@@ -6948,7 +6948,7 @@
   "id": "talk2/186/10",
   "head": "{L35}{n29}\n{L33}",
   "jp": "まじでか！",
-  "en": "For real?!"
+  "en": "For real!?"
  },
  {
   "id": "talk2/186/11",
@@ -7008,7 +7008,7 @@
   "id": "talk2/186/20",
   "head": "{L35}{n29}\n{L33}",
   "jp": "それのどこが\nおかしーってゆーのよ！",
-  "en": "What's so weird about that?!"
+  "en": "What's so weird about that!?"
  },
  {
   "id": "talk2/186/21",
@@ -7026,7 +7026,7 @@
   "id": "talk2/186/23",
   "head": "{L35}{n29}\n{L33}",
   "jp": "答えさせておいて\nなんて言いぐさよ！！",
-  "en": "You make me answer and that's all you've got to say?!"
+  "en": "You make me answer and that's all you've got to say!?"
  },
  {
   "id": "talk2/186/24",
@@ -7116,7 +7116,7 @@
   "id": "talk2/188/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "ぺろりん、大丈夫！？",
-  "en": "Perorin, are you all right?!"
+  "en": "Perorin, are you all right!?"
  },
  {
   "id": "talk2/188/3",
@@ -7254,7 +7254,7 @@
   "id": "talk2/188/26",
   "head": "{L35}{n00}\n{L33}",
   "jp": "なにすんのよ！！！",
-  "en": "What was that for?!!"
+  "en": "What was that for!?!"
  },
  {
   "id": "talk2/188/27",
@@ -7270,7 +7270,7 @@
  {
   "id": "talk2/188/29",
   "jp": "どうなってんの！？",
-  "en": "What is going on?!"
+  "en": "What is going on!?"
  },
  {
   "id": "talk2/188/30",
@@ -7294,7 +7294,7 @@
   "id": "talk2/188/33",
   "head": "{L35}{n29}\n{L33}",
   "jp": "あんたコルベットね！\nぺろりんを\n返しなさいよ！！",
-  "en": "You're Corvette, aren't you?! Give Perorin back!!"
+  "en": "You're Corvette, aren't you!? Give Perorin back!!"
  },
  {
   "id": "talk2/188/34",
@@ -7306,13 +7306,13 @@
   "id": "talk2/188/35",
   "head": "{L34}{n30}\n{L33}",
   "jp": "倒す……？\nまさかぺろりんと\n戦えってことか！？",
-  "en": "Defeat him...? You mean we have to fight Perorin?!"
+  "en": "Defeat him...? You mean we have to fight Perorin!?"
  },
  {
   "id": "talk2/188/36",
   "head": "{L35}{n29}\n{L33}",
   "jp": "ぺろりんと戦うの！？\nまじで！！",
-  "en": "We're fighting Perorin?! For real?!"
+  "en": "We're fighting Perorin!? For real!?"
  },
  {
   "id": "talk2/188/37",
@@ -7354,7 +7354,7 @@
   "id": "talk2/188/43",
   "head": "{L34}{n30}\n{L33}",
   "jp": "君の『騎士』としての『誇り』は\nこれぐらいのことで\nねじ伏せられてしまうのか！！",
-  "en": "Is your 'pride' as a 'knight' so weak that something like this can crush it?!"
+  "en": "Is your 'pride' as a 'knight' so weak that something like this can crush it!?"
  },
  {
   "id": "talk2/188/44",
@@ -7634,7 +7634,7 @@
   "id": "talk2/198/1",
   "head": "{L34}{n30}\n{L33}",
   "jp": "シスターのところへ行って\n相談してみよう。",
-  "en": "Let's go and ask the Sister about it."
+  "en": "Let's go and ask Sister about it."
  },
  {
   "id": "talk2/199/0",

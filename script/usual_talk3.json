@@ -675,7 +675,7 @@
   "id": "usual_talk3/23/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "アンタ達、\n今日はシスターの授業でしょ？",
-  "en": "Don't you two have a lesson with the Sister today?"
+  "en": "Don't you two have a lesson with Sister today?"
  },
  {
   "id": "usual_talk3/23/1",
@@ -905,7 +905,7 @@
   "id": "usual_talk3/28/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "よし、おじさんからのご褒美だ。",
-  "en": "All right, here's a reward from your old teacher."
+  "en": "All right, this calls for a little reward from me."
  },
  {
   "id": "usual_talk3/28/2",
@@ -1976,7 +1976,7 @@
   "id": "usual_talk3/79/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "シスターはイイ人だよ。",
-  "en": "The Sister's a good woman."
+  "en": "Sister's a good woman."
  },
  {
   "id": "usual_talk3/79/1",
@@ -2839,7 +2839,7 @@
   "id": "usual_talk3/116/5",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうだ。",
-  "en": "Oh, I know."
+  "en": "Exactly."
  },
  {
   "id": "usual_talk3/116/6",
@@ -3265,7 +3265,7 @@
   "id": "usual_talk3/132/3",
   "head": "{L34}{n30}\n{L33}",
   "jp": "あ、はい。",
-  "en": "Oh, okay."
+  "en": "Oh, it's good, thank you."
  },
  {
   "id": "usual_talk3/132/4",
@@ -3493,7 +3493,7 @@
   "id": "usual_talk3/142/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "これからはあたしが店番よ。\nよろしくね♪",
-  "en": "So I'm minding the shop from now on. Nice to have you here♪"
+  "en": "So I'm minding the shop from now on. Come by anytime♪"
  },
  {
   "id": "usual_talk3/142/3",
@@ -3625,7 +3625,7 @@
   "id": "usual_talk3/146/2",
   "head": "{L03}{n20}\n{L02}",
   "jp": "そうかもね。",
-  "en": "It could be."
+  "en": "I guess it is."
  },
  {
   "id": "usual_talk3/146/3",
@@ -3661,13 +3661,13 @@
   "id": "usual_talk3/148/0",
   "head": "{L03}{n20}\n{L02}",
   "jp": "お兄ちゃんの歳に近い独身女性は\nシスターかクライティさんくらいね。",
-  "en": "The only single women close to my brother's age are the Sister and Clytie."
+  "en": "The only single women close to my brother's age are Sister and Clytie."
  },
  {
   "id": "usual_talk3/148/1",
   "head": "{L03}{n20}\n{L02}",
   "jp": "でもシスターは聖職者だし、\nクライティさんは未亡人。",
-  "en": "But the Sister's taken holy vows, and Clytie's a widow."
+  "en": "But Sister's taken holy vows, and Clytie's a widow."
  },
  {
   "id": "usual_talk3/148/2",
@@ -4170,7 +4170,7 @@
   "id": "usual_talk3/162/2",
   "head": "{L34}{n30}\n{L33}",
   "jp": "（とてもそうは見えない…）",
-  "en": "(She really doesn't look it...)"
+  "en": "(He sure doesn't look it...)"
  },
  {
   "id": "usual_talk3/163/0",
