@@ -118,13 +118,13 @@ def build_paks(orig):
     text, problems = build_text()
     for p in problems: print('script:', p)
     if problems: raise SystemExit(f'{len(problems)} script problems')
-    edits = gfx.edits(); names = {n for n, _ in edits}
-    for path in sorted(glob.glob('work/vcd/PAK/*.pak')):     # the same picture often sits in several paks
+    edits = gfx.edits()
+    for path in sorted(glob.glob('work/vcd/PAK/*.pak')):     # the same picture often sits in several paks, once under another name
         name = os.path.basename(path); d = orig(name); new = {}
         if name == 'TEXT.pak': new = text
         for n, o, s, _ in pak.entries(d):
-            blob = d[o:o + s]; b = None
-            if n in names: b = edits.get((n, hashlib.md5(blob).hexdigest()))
+            blob = d[o:o + s]; b = edits.get(hashlib.md5(blob).hexdigest())
+            if b: pass
             elif n.endswith('.ags'): b = elfstr.rename_ags(blob)
             elif name in ('FONT.pak', 'boot1.pak', '_boot1.pak') and n == 'font20.fi': b = vwf.patch_font(blob)
             elif name in ('boot1.pak', '_boot1.pak') and n == 'font18.fi': b = vwf.patch_font(blob, 18)   # FONT.pak's is an older layout

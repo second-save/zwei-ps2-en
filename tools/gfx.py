@@ -173,7 +173,7 @@ def files(exts):
 
 
 def edits():
-    """The English graphics in gfx/ -> {(file name, md5 of the original file): new bytes}.
+    """The English graphics in gfx/ -> {md5 of the original file: new bytes}.
     gfx/png/PAK__name.ext[_n].png   picture n of a file, same size as `dump` writes it
     gfx/raw/PAK__name.ext           a whole replacement file (.mmv movies)"""
     out, files_ = {}, {}
@@ -183,12 +183,12 @@ def edits():
     for (p, n), pics in files_.items():
         old = load(f'{p}/{n}')[0]; buf = bytearray(old)
         for i, f in pics: pictures(n, old)[i].write(buf, Image.open(f))
-        out[n, hashlib.md5(old).hexdigest()] = bytes(buf)
+        out[hashlib.md5(old).hexdigest()] = bytes(buf)
     for f in sorted(glob.glob('gfx/raw/*__*')):
         p, n = os.path.basename(f).split('__')
         d = open(f'{PAKS}/{p}.pak', 'rb').read()
         old = next(d[o:o + s] for m, o, s, _ in pak.entries(d) if m == n)
-        out[n, hashlib.md5(old).hexdigest()] = open(f, 'rb').read()
+        out[hashlib.md5(old).hexdigest()] = open(f, 'rb').read()
     return out
 
 

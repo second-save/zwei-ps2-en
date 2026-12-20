@@ -229,7 +229,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 漬物 / 梅酒 / カレー | Pickles / Plum Wine / Curry | | Food items | |
 | メガネ / 時計 | Glasses / Clock | | Widgets | |
 | 花嫁ブーケ | Bridal Bouquet | | | |
-| ペアルック | Matching Outfits | | | Pair Look |
+| ペアルック | Matching Set | | | Pair Look |
 | 野球セット | Baseball Set | | | |
 | 快適スリッパ | Comfy Slippers | | | |
 | スコアブック | Scorebook | | | |

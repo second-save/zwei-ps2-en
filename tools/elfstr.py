@@ -246,6 +246,8 @@ def build_strings(entries, speakers, problems):
     """-> {addr: new bytes} for every string that has a translation."""
     import script
     refs = load_refs(); by_id = {e['id']: e for e in entries}; out = {}; keys = labels()
+    # strncpy limits of the book records (0x127070 callers, 0x3024D0), traced from the code; text past them is cut
+    limits = {k: int(n) for k, n in (l.split('\t') for l in open(os.path.join(ROOT, 'script/elf_limits.tsv')))}
     for a, r in refs.items():
         data = r['text'].encode('cp932')
         if r['kind'] == 'key':
@@ -260,6 +262,7 @@ def build_strings(entries, speakers, problems):
             except ValueError as x: problems.append(f'{e["id"]}: {x}'); continue
             for code in set(re.findall(r'%[-0-9.]*[sdcxu]', e['jp'])):
                 if e['jp'].count(code) != e['en'].count(code): problems.append(f'{e["id"]}: format {code} count differs')
+            if len(new) > limits.get(e['id'], 1 << 30): problems.append(f'{e["id"]}: {len(new)} bytes, the book record keeps {limits[e["id"]]}')
         if new != data: out[a] = new
     return out
 

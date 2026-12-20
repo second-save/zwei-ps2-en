@@ -109,6 +109,16 @@
 .org 0x15F474
     addiu   a0, s1, 3
 
+; Bestiary page: HP / Attack / Resists / Weakness values start after the longest English label
+.org 0x525838
+    addiu   a1, zero, 148           ; was 123
+.org 0x525888
+    addiu   a1, zero, 148
+.org 0x5259F0
+    addiu   a1, zero, 148
+.org 0x525B28
+    addiu   a1, zero, 148
+
 ; --- Proportional English font (VWF) ------------------------------------------------------------
 ; A single-byte character used to take half the font width. It now takes its own width from vwf_widths
 ; (tools/vwf.py: 256 bytes for the 20-px font, then 256 for the 18-px font).

@@ -52,6 +52,7 @@ def table():
         t = bytearray([font // 2] * 256)
         for ch, (adv, _) in glyphs(font).items(): t[ord(ch)] = t[ord(ch) | 0x80] = adv
         t[SPACER[0]] = 1
+        t[0x20] = t[0x30]               # plain space = number padding ("%8d"), must be as wide as a digit; text uses 0xA0
         out += bytes(t)
     return out
 
